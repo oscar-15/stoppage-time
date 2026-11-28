@@ -69,7 +69,7 @@
     "price": 4.0,
     "american": "+300",
     "book": "Hard Rock",
-    "status": "pending",
+    "status": "won",
     "created": "2026-11-28T14:03:39Z",
     "strategy": "shop",
     "p": 0.2525,
@@ -78,7 +78,10 @@
     "ev": 0.01,
     "fair_src": "Pinnacle",
     "open_fair": 0.2525,
-    "tier": "lean"
+    "tier": "lean",
+    "locked": "2026-11-28T21:40:22Z",
+    "units": 3.0,
+    "final": "2-2"
   },
   {
     "id": "80c92a163a81b69fef76530221e2edd0:totals:Over:3.5",

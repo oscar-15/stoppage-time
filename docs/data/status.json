@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T14:03:39Z",
+  "updated": "2026-11-28T21:40:22Z",
   "record": {
     "wins": 1,
     "losses": 15,
@@ -12,34 +12,25 @@
     "clv_n": 12
   },
   "lean_record": {
-    "wins": 27,
+    "wins": 28,
     "losses": 36,
     "voids": 0,
-    "units": -0.89,
-    "roi": -0.0141,
-    "graded": 63,
+    "units": 2.11,
+    "roi": 0.033,
+    "graded": 64,
     "avg_clv": -0.004,
     "beat_close": 0.617,
     "clv_n": 47
   },
-  "credits_remaining": 126,
-  "refreshed": [
-    "BUNDESLIGA",
-    "EPL",
-    "LALIGA",
-    "LIGUE1",
-    "SERIEA"
-  ],
+  "credits_remaining": 124,
+  "refreshed": [],
   "unmatched_teams": [
     "CUP: LASK",
     "CUP: Shakhtar Donetsk",
     "CUP: Viking FK"
   ],
   "log": [
-    "odds: EPL 19 games, 3 bets clear the bar (h2h 57/57 priced (0 derived), totals 42/42 priced (38 derived))",
-    "odds: LALIGA 21 games, 0 bets clear the bar (h2h 63/63 priced (0 derived), totals 44/44 priced (32 derived))",
-    "odds: BUNDESLIGA 17 games, 0 bets clear the bar (h2h 51/51 priced (0 derived), totals 34/34 priced (30 derived))",
-    "odds: SERIEA 19 games, 0 bets clear the bar (h2h 57/57 priced (0 derived), totals 42/42 priced (32 derived))",
-    "odds: LIGUE1 17 games, 0 bets clear the bar (h2h 51/51 priced (0 derived), totals 36/36 priced (30 derived))"
+    "lock: Draw (Ipswich Town v Aston Villa) @ +300",
+    "grade: Draw (Ipswich Town v Aston Villa 2-2) -> won"
   ]
 }
