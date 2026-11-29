@@ -24,7 +24,10 @@
     "ev": 0.0236,
     "fair_src": "Pinnacle",
     "open_fair": 0.4993,
-    "tier": "pick"
+    "tier": "pick",
+    "close_fair": 0.5019,
+    "clv": 0.0288,
+    "close_checked": "2026-11-29T02:57:53Z"
   },
   {
     "id": "e12585885a7f135127f276b7f1ecdf89:h2h:Away:",
@@ -51,7 +54,37 @@
     "ev": 0.0086,
     "fair_src": "Pinnacle",
     "open_fair": 0.246,
-    "tier": "lean"
+    "tier": "lean",
+    "close_fair": 0.2421,
+    "clv": -0.0075,
+    "close_checked": "2026-11-29T02:57:53Z"
+  },
+  {
+    "id": "f45e9062c2f755b977c98d496c22697b:h2h:Home:",
+    "event_id": "f45e9062c2f755b977c98d496c22697b",
+    "sport_key": "soccer_epl",
+    "comp": "EPL",
+    "comp_name": "Premier League",
+    "home": "Everton",
+    "away": "Liverpool",
+    "kickoff": "2026-11-29T12:00:00Z",
+    "market": "h2h",
+    "selection": "Home",
+    "point": null,
+    "label": "Everton to win",
+    "price": 5.0,
+    "american": "+400",
+    "book": "BetRivers",
+    "status": "pending",
+    "created": "2026-11-29T02:57:53Z",
+    "strategy": "shop",
+    "p": 0.2045,
+    "model_p": 0.2045,
+    "market_p": 0.2,
+    "ev": 0.0226,
+    "fair_src": "Pinnacle",
+    "open_fair": 0.2045,
+    "tier": "pick"
   },
   {
     "id": "9d23f6ad21946dd258869ebc22236cf0:h2h:Draw:",
