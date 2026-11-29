@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T02:57:53Z",
+  "updated": "2026-11-29T11:47:41Z",
   "record": {
     "wins": 1,
     "losses": 15,
@@ -22,7 +22,7 @@
     "beat_close": 0.617,
     "clv_n": 47
   },
-  "credits_remaining": 114,
+  "credits_remaining": 104,
   "refreshed": [
     "BUNDESLIGA",
     "EPL",
@@ -36,10 +36,10 @@
     "CUP: Viking FK"
   ],
   "log": [
-    "odds: EPL 16 games, 1 bets clear the bar (h2h 48/48 priced (0 derived), totals 32/32 priced (28 derived))",
-    "odds: LALIGA 17 games, 0 bets clear the bar (h2h 51/51 priced (0 derived), totals 38/38 priced (30 derived))",
+    "odds: EPL 16 games, 2 bets clear the bar (h2h 48/48 priced (0 derived), totals 34/34 priced (30 derived))",
+    "odds: LALIGA 17 games, 0 bets clear the bar (h2h 51/51 priced (0 derived), totals 36/36 priced (30 derived))",
     "odds: BUNDESLIGA 12 games, 0 bets clear the bar (h2h 36/36 priced (0 derived), totals 24/24 priced (20 derived))",
-    "odds: SERIEA 16 games, 0 bets clear the bar (h2h 48/48 priced (0 derived), totals 34/34 priced (28 derived))",
-    "odds: LIGUE1 12 games, 0 bets clear the bar (h2h 36/36 priced (0 derived), totals 28/28 priced (24 derived))"
+    "odds: SERIEA 16 games, 1 bets clear the bar (h2h 48/48 priced (0 derived), totals 36/36 priced (30 derived))",
+    "odds: LIGUE1 12 games, 0 bets clear the bar (h2h 36/36 priced (0 derived), totals 30/30 priced (28 derived))"
   ]
 }
