@@ -15,7 +15,7 @@
     "price": 2.05,
     "american": "+105",
     "book": "MGM",
-    "status": "pending",
+    "status": "won",
     "created": "2026-11-28T14:03:39Z",
     "strategy": "shop",
     "p": 0.4993,
@@ -27,7 +27,10 @@
     "tier": "pick",
     "close_fair": 0.4939,
     "clv": 0.0124,
-    "close_checked": "2026-11-29T11:47:41Z"
+    "close_checked": "2026-11-29T11:47:41Z",
+    "locked": "2026-11-29T20:23:43Z",
+    "units": 1.05,
+    "final": "0-2"
   },
   {
     "id": "e12585885a7f135127f276b7f1ecdf89:h2h:Away:",
@@ -45,7 +48,7 @@
     "price": 4.1,
     "american": "+310",
     "book": "BetRivers",
-    "status": "pending",
+    "status": "won",
     "created": "2026-11-28T14:03:39Z",
     "strategy": "shop",
     "p": 0.246,
@@ -57,7 +60,10 @@
     "tier": "lean",
     "close_fair": 0.258,
     "clv": 0.0578,
-    "close_checked": "2026-11-29T11:47:41Z"
+    "close_checked": "2026-11-29T11:47:41Z",
+    "locked": "2026-11-29T20:23:43Z",
+    "units": 3.1,
+    "final": "2-3"
   },
   {
     "id": "e12585885a7f135127f276b7f1ecdf89:h2h:Away:",
@@ -75,7 +81,7 @@
     "price": 4.0,
     "american": "+300",
     "book": "BetRivers",
-    "status": "pending",
+    "status": "won",
     "created": "2026-11-29T11:47:41Z",
     "strategy": "shop",
     "p": 0.258,
@@ -84,7 +90,10 @@
     "ev": 0.032,
     "fair_src": "Pinnacle",
     "open_fair": 0.258,
-    "tier": "pick"
+    "tier": "pick",
+    "locked": "2026-11-29T20:23:43Z",
+    "units": 3.0,
+    "final": "2-3"
   },
   {
     "id": "dc63586a1b1d938a461d71bf5b36d982:h2h:Away:",
@@ -102,7 +111,7 @@
     "price": 1.77,
     "american": "-130",
     "book": "MGM",
-    "status": "pending",
+    "status": "lost",
     "created": "2026-11-29T11:47:41Z",
     "strategy": "shop",
     "p": 0.5711,
@@ -111,7 +120,10 @@
     "ev": 0.0109,
     "fair_src": "Pinnacle",
     "open_fair": 0.5711,
-    "tier": "lean"
+    "tier": "lean",
+    "locked": "2026-11-29T20:23:43Z",
+    "units": -1.0,
+    "final": "0-0"
   },
   {
     "id": "f45e9062c2f755b977c98d496c22697b:h2h:Home:",
@@ -129,7 +141,7 @@
     "price": 5.0,
     "american": "+400",
     "book": "BetRivers",
-    "status": "pending",
+    "status": "lost",
     "created": "2026-11-29T02:57:53Z",
     "strategy": "shop",
     "p": 0.2045,
@@ -141,7 +153,10 @@
     "tier": "pick",
     "close_fair": 0.2028,
     "clv": 0.0141,
-    "close_checked": "2026-11-29T11:47:41Z"
+    "close_checked": "2026-11-29T11:47:41Z",
+    "locked": "2026-11-29T20:23:43Z",
+    "units": -1.0,
+    "final": "1-1"
   },
   {
     "id": "9d23f6ad21946dd258869ebc22236cf0:h2h:Draw:",

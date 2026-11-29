@@ -1,33 +1,30 @@
 {
-  "updated": "2026-11-29T11:47:41Z",
+  "updated": "2026-11-29T20:23:43Z",
   "record": {
-    "wins": 1,
-    "losses": 15,
+    "wins": 3,
+    "losses": 16,
     "voids": 0,
-    "units": -12.4,
-    "roi": -0.775,
-    "graded": 16,
-    "avg_clv": 0.0239,
-    "beat_close": 0.75,
-    "clv_n": 12
+    "units": -9.35,
+    "roi": -0.4921,
+    "graded": 19,
+    "avg_clv": 0.0224,
+    "beat_close": 0.786,
+    "clv_n": 14
   },
   "lean_record": {
-    "wins": 28,
-    "losses": 36,
+    "wins": 29,
+    "losses": 37,
     "voids": 0,
-    "units": 2.11,
-    "roi": 0.033,
-    "graded": 64,
-    "avg_clv": -0.004,
-    "beat_close": 0.617,
-    "clv_n": 47
+    "units": 4.21,
+    "roi": 0.0638,
+    "graded": 66,
+    "avg_clv": -0.0027,
+    "beat_close": 0.625,
+    "clv_n": 48
   },
-  "credits_remaining": 104,
+  "credits_remaining": 96,
   "refreshed": [
-    "BUNDESLIGA",
-    "EPL",
     "LALIGA",
-    "LIGUE1",
     "SERIEA"
   ],
   "unmatched_teams": [
@@ -36,10 +33,17 @@
     "CUP: Viking FK"
   ],
   "log": [
-    "odds: EPL 16 games, 2 bets clear the bar (h2h 48/48 priced (0 derived), totals 34/34 priced (30 derived))",
-    "odds: LALIGA 17 games, 0 bets clear the bar (h2h 51/51 priced (0 derived), totals 36/36 priced (30 derived))",
-    "odds: BUNDESLIGA 12 games, 0 bets clear the bar (h2h 36/36 priced (0 derived), totals 24/24 priced (20 derived))",
-    "odds: SERIEA 16 games, 1 bets clear the bar (h2h 48/48 priced (0 derived), totals 36/36 priced (30 derived))",
-    "odds: LIGUE1 12 games, 0 bets clear the bar (h2h 36/36 priced (0 derived), totals 30/30 priced (28 derived))"
+    "lock: Tottenham Hotspur to win (Sunderland v Tottenham Hotspur) @ +105",
+    "lock: Hull City to win (Crystal Palace v Hull City) @ +310",
+    "lock: Hull City to win (Crystal Palace v Hull City) @ +300",
+    "lock: Napoli to win (Sassuolo v Napoli) @ -130",
+    "lock: Everton to win (Everton v Liverpool) @ +400",
+    "grade: Tottenham Hotspur to win (Sunderland v Tottenham Hotspur 0-2) -> won",
+    "grade: Hull City to win (Crystal Palace v Hull City 2-3) -> won",
+    "grade: Hull City to win (Crystal Palace v Hull City 2-3) -> won",
+    "grade: Everton to win (Everton v Liverpool 1-1) -> lost",
+    "grade: Napoli to win (Sassuolo v Napoli 0-0) -> lost",
+    "odds: LALIGA 14 games, 0 bets clear the bar (h2h 42/42 priced (0 derived), totals 32/32 priced (26 derived))",
+    "odds: SERIEA 13 games, 0 bets clear the bar (h2h 39/39 priced (0 derived), totals 26/26 priced (24 derived))"
   ]
 }
