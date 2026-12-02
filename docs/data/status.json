@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T20:50:29Z",
+  "updated": "2026-12-02T16:43:12Z",
   "record": {
     "wins": 3,
     "losses": 16,
@@ -13,16 +13,16 @@
   },
   "lean_record": {
     "wins": 29,
-    "losses": 37,
+    "losses": 38,
     "voids": 0,
-    "units": 4.21,
-    "roi": 0.0638,
-    "graded": 66,
+    "units": 3.21,
+    "roi": 0.0479,
+    "graded": 67,
     "avg_clv": -0.003,
     "beat_close": 0.612,
     "clv_n": 49
   },
-  "credits_remaining": 494,
+  "credits_remaining": 488,
   "refreshed": [
     "EPL",
     "LALIGA"
@@ -33,8 +33,8 @@
     "CUP: Viking FK"
   ],
   "log": [
-    "lock: Draw (Coventry City v Ipswich Town) @ +260",
-    "odds: EPL 20 games, 0 bets clear the bar (h2h 60/60 priced (0 derived), totals 44/44 priced (30 derived))",
+    "grade: Draw (Coventry City v Ipswich Town 2-0) -> lost",
+    "odds: EPL 19 games, 3 bets clear the bar (h2h 57/57 priced (0 derived), totals 40/40 priced (30 derived))",
     "odds: LALIGA 22 games, 1 bets clear the bar (h2h 66/66 priced (0 derived), totals 50/50 priced (40 derived))"
   ]
 }
