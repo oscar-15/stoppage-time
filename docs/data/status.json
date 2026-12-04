@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T18:44:49Z",
+  "updated": "2026-12-04T09:54:28Z",
   "record": {
     "wins": 5,
     "losses": 17,
@@ -22,7 +22,7 @@
     "beat_close": 0.62,
     "clv_n": 50
   },
-  "credits_remaining": 474,
+  "credits_remaining": 464,
   "refreshed": [
     "BUNDESLIGA",
     "EPL",
@@ -36,20 +36,10 @@
     "CUP: Viking FK"
   ],
   "log": [
-    "lock: Brentford to win (Brentford v Arsenal) @ +310",
-    "lock: Draw (Bournemouth v Brighton and Hove Albion) @ +280",
-    "lock: Draw (Hull City v Nottingham Forest) @ +275",
-    "lock: Real Madrid to win (Real Sociedad v Real Madrid) @ -222",
-    "lock: Real Madrid to win (Real Sociedad v Real Madrid) @ -208",
-    "grade: Brentford to win (Brentford v Arsenal 1-1) -> lost",
-    "grade: Draw (Bournemouth v Brighton and Hove Albion 0-0) -> won",
-    "grade: Draw (Hull City v Nottingham Forest 1-1) -> won",
-    "grade: Real Madrid to win (Real Sociedad v Real Madrid 0-4) -> won",
-    "grade: Real Madrid to win (Real Sociedad v Real Madrid 0-4) -> won",
-    "odds: EPL 21 games, 0 bets clear the bar (h2h 63/63 priced (0 derived), totals 44/44 priced (34 derived))",
-    "odds: LALIGA 20 games, 0 bets clear the bar (h2h 60/60 priced (0 derived), totals 44/44 priced (36 derived))",
-    "odds: BUNDESLIGA 18 games, 0 bets clear the bar (h2h 54/54 priced (0 derived), totals 42/42 priced (32 derived))",
-    "odds: SERIEA 20 games, 0 bets clear the bar (h2h 60/60 priced (0 derived), totals 42/42 priced (36 derived))",
+    "odds: EPL 20 games, 1 bets clear the bar (h2h 60/60 priced (0 derived), totals 42/42 priced (34 derived))",
+    "odds: LALIGA 20 games, 0 bets clear the bar (h2h 60/60 priced (0 derived), totals 42/42 priced (34 derived))",
+    "odds: BUNDESLIGA 18 games, 0 bets clear the bar (h2h 54/54 priced (0 derived), totals 40/40 priced (30 derived))",
+    "odds: SERIEA 20 games, 0 bets clear the bar (h2h 60/60 priced (0 derived), totals 42/42 priced (34 derived))",
     "odds: LIGUE1 18 games, 0 bets clear the bar (h2h 54/54 priced (0 derived), totals 36/36 priced (26 derived))"
   ]
 }
