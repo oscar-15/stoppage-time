@@ -1,28 +1,28 @@
 {
-  "updated": "2026-12-05T10:31:05Z",
+  "updated": "2026-12-05T18:54:11Z",
   "record": {
-    "wins": 5,
-    "losses": 17,
+    "wins": 6,
+    "losses": 18,
     "voids": 0,
-    "units": -7.07,
-    "roi": -0.3214,
-    "graded": 22,
+    "units": -4.67,
+    "roi": -0.1946,
+    "graded": 24,
     "avg_clv": 0.0224,
     "beat_close": 0.786,
     "clv_n": 14
   },
   "lean_record": {
-    "wins": 32,
-    "losses": 39,
+    "wins": 33,
+    "losses": 41,
     "voids": 0,
-    "units": 5.89,
-    "roi": 0.083,
-    "graded": 71,
-    "avg_clv": -0.003,
-    "beat_close": 0.62,
-    "clv_n": 50
+    "units": 4.76,
+    "roi": 0.0643,
+    "graded": 74,
+    "avg_clv": -0.0028,
+    "beat_close": 0.615,
+    "clv_n": 52
   },
-  "credits_remaining": 440,
+  "credits_remaining": 422,
   "refreshed": [
     "BUNDESLIGA",
     "EPL",
@@ -36,10 +36,22 @@
     "CUP: Viking FK"
   ],
   "log": [
-    "odds: EPL 20 games, 5 bets clear the bar (h2h 60/60 priced (0 derived), totals 42/42 priced (34 derived))",
-    "odds: LALIGA 19 games, 2 bets clear the bar (h2h 57/57 priced (0 derived), totals 40/40 priced (30 derived))",
-    "odds: BUNDESLIGA 17 games, 1 bets clear the bar (h2h 51/51 priced (0 derived), totals 36/36 priced (26 derived))",
-    "odds: SERIEA 19 games, 1 bets clear the bar (h2h 57/57 priced (0 derived), totals 42/42 priced (36 derived))",
-    "odds: LIGUE1 17 games, 0 bets clear the bar (h2h 51/51 priced (0 derived), totals 34/34 priced (24 derived))"
+    "lock: Draw (Nottingham Forest v Brighton and Hove Albion) @ +260",
+    "lock: Draw (Nottingham Forest v Brighton and Hove Albion) @ +260",
+    "lock: Rayo Vallecano to win (Rayo Vallecano v Levante) @ -115",
+    "lock: Draw (Manchester United v Coventry City) @ +400",
+    "lock: Draw (Aston Villa v Crystal Palace) @ +340",
+    "lock: Under 3.5 goals (RB Leipzig v FSV Mainz 05) @ -108",
+    "lock: Draw (Monza v Como) @ +400",
+    "grade: Draw (Manchester United v Coventry City 3-1) -> lost",
+    "grade: Draw (Aston Villa v Crystal Palace 3-3) -> won",
+    "grade: Under 3.5 goals (RB Leipzig v FSV Mainz 05 1-3) -> lost",
+    "grade: Draw (Monza v Como 2-0) -> lost",
+    "grade: Rayo Vallecano to win (Rayo Vallecano v Levante 2-1) -> won",
+    "odds: EPL 19 games, 3 bets clear the bar (h2h 51/57 priced (0 derived), totals 30/38 priced (24 derived))",
+    "odds: LALIGA 17 games, 1 bets clear the bar (h2h 51/51 priced (0 derived), totals 36/36 priced (26 derived))",
+    "odds: BUNDESLIGA 12 games, 0 bets clear the bar (h2h 36/36 priced (0 derived), totals 24/26 priced (16 derived))",
+    "odds: SERIEA 18 games, 0 bets clear the bar (h2h 54/54 priced (0 derived), totals 34/36 priced (28 derived))",
+    "odds: LIGUE1 16 games, 1 bets clear the bar (h2h 48/48 priced (0 derived), totals 34/34 priced (26 derived))"
   ]
 }
