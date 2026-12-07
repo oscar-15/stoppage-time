@@ -1,5 +1,32 @@
 [
   {
+    "id": "9aeb221243f84003c1857479e76c7c09:h2h:Draw:",
+    "event_id": "9aeb221243f84003c1857479e76c7c09",
+    "sport_key": "soccer_uefa_champs_league",
+    "comp": "UCL",
+    "comp_name": "Champions League",
+    "home": "AEK Athens",
+    "away": "Galatasaray",
+    "kickoff": "2026-12-08T20:00:00Z",
+    "market": "h2h",
+    "selection": "Draw",
+    "point": null,
+    "label": "Draw",
+    "price": 3.8,
+    "american": "+280",
+    "book": "MGM",
+    "status": "pending",
+    "created": "2026-12-07T21:43:31Z",
+    "strategy": "shop",
+    "p": 0.2671,
+    "model_p": 0.2671,
+    "market_p": 0.2632,
+    "ev": 0.015,
+    "fair_src": "Pinnacle",
+    "open_fair": 0.2671,
+    "tier": "lean"
+  },
+  {
     "id": "dce7c3c907eb304c1884dc9f87ecda2f:h2h:Home:",
     "event_id": "dce7c3c907eb304c1884dc9f87ecda2f",
     "sport_key": "soccer_spain_la_liga",
@@ -15,7 +42,7 @@
     "price": 1.5,
     "american": "-200",
     "book": "Hard Rock",
-    "status": "pending",
+    "status": "locked",
     "created": "2026-12-06T17:47:52Z",
     "strategy": "shop",
     "p": 0.6701,
@@ -27,7 +54,8 @@
     "tier": "lean",
     "close_fair": 0.665,
     "clv": -0.0025,
-    "close_checked": "2026-12-07T07:54:27Z"
+    "close_checked": "2026-12-07T07:54:27Z",
+    "locked": "2026-12-07T21:43:31Z"
   },
   {
     "id": "24d5861f7f820bd4e070deaaa063fac9:h2h:Home:",
