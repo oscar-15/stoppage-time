@@ -42,7 +42,7 @@
     "price": 1.65,
     "american": "-154",
     "book": "MGM",
-    "status": "pending",
+    "status": "lost",
     "created": "2026-12-05T10:31:05Z",
     "strategy": "shop",
     "p": 0.6147,
@@ -54,7 +54,10 @@
     "tier": "lean",
     "close_fair": 0.6395,
     "clv": 0.0551,
-    "close_checked": "2026-12-06T17:47:52Z"
+    "close_checked": "2026-12-06T17:47:52Z",
+    "locked": "2026-12-07T00:05:42Z",
+    "units": -1.0,
+    "final": "5-6"
   },
   {
     "id": "cd691e8b28d5b604d02299341205b52c:h2h:Draw:",
@@ -72,7 +75,7 @@
     "price": 3.6,
     "american": "+260",
     "book": "MGM",
-    "status": "locked",
+    "status": "won",
     "created": "2026-12-06T08:44:09Z",
     "strategy": "shop",
     "p": 0.2803,
@@ -82,7 +85,9 @@
     "fair_src": "Pinnacle",
     "open_fair": 0.2803,
     "tier": "lean",
-    "locked": "2026-12-06T17:47:52Z"
+    "locked": "2026-12-06T17:47:52Z",
+    "units": 2.6,
+    "final": "1-1"
   },
   {
     "id": "59e9722830fbf906910c1526eddf110c:h2h:Away:",
