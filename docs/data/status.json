@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T21:43:31Z",
+  "updated": "2026-12-08T07:33:52Z",
   "record": {
     "wins": 8,
     "losses": 19,
@@ -12,17 +12,17 @@
     "clv_n": 14
   },
   "lean_record": {
-    "wins": 36,
+    "wins": 37,
     "losses": 45,
     "voids": 0,
-    "units": 8.36,
-    "roi": 0.1032,
-    "graded": 81,
+    "units": 8.86,
+    "roi": 0.108,
+    "graded": 82,
     "avg_clv": -0.0014,
     "beat_close": 0.607,
     "clv_n": 56
   },
-  "credits_remaining": 384,
+  "credits_remaining": 380,
   "refreshed": [
     "UCL"
   ],
@@ -32,7 +32,7 @@
     "CUP: Viking FK"
   ],
   "log": [
-    "lock: Sevilla to win (Sevilla v Málaga) @ -200",
-    "odds: UCL 18 games, 1 bets clear the bar (h2h 54/54 priced (0 derived), totals 40/40 priced (32 derived))"
+    "grade: Sevilla to win (Sevilla v Málaga 6-1) -> won",
+    "odds: UCL 18 games, 1 bets clear the bar (h2h 54/54 priced (0 derived), totals 40/40 priced (30 derived))"
   ]
 }
