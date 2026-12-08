@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T07:33:52Z",
+  "updated": "2026-12-08T19:44:16Z",
   "record": {
     "wins": 8,
     "losses": 19,
@@ -22,7 +22,7 @@
     "beat_close": 0.607,
     "clv_n": 56
   },
-  "credits_remaining": 380,
+  "credits_remaining": 378,
   "refreshed": [
     "UCL"
   ],
@@ -32,7 +32,6 @@
     "CUP: Viking FK"
   ],
   "log": [
-    "grade: Sevilla to win (Sevilla v Málaga 6-1) -> won",
-    "odds: UCL 18 games, 1 bets clear the bar (h2h 54/54 priced (0 derived), totals 40/40 priced (30 derived))"
+    "odds: UCL 18 games, 1 bets clear the bar (h2h 54/54 priced (0 derived), totals 34/36 priced (28 derived))"
   ]
 }
