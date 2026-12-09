@@ -1,28 +1,28 @@
 {
-  "updated": "2026-12-08T19:44:16Z",
+  "updated": "2026-12-09T04:41:22Z",
   "record": {
-    "wins": 8,
+    "wins": 9,
     "losses": 19,
     "voids": 0,
-    "units": -0.57,
-    "roi": -0.0211,
-    "graded": 27,
-    "avg_clv": 0.0224,
-    "beat_close": 0.786,
-    "clv_n": 14
+    "units": 2.18,
+    "roi": 0.0779,
+    "graded": 28,
+    "avg_clv": 0.0235,
+    "beat_close": 0.8,
+    "clv_n": 15
   },
   "lean_record": {
-    "wins": 37,
+    "wins": 38,
     "losses": 45,
     "voids": 0,
-    "units": 8.86,
-    "roi": 0.108,
-    "graded": 82,
-    "avg_clv": -0.0014,
-    "beat_close": 0.607,
-    "clv_n": 56
+    "units": 11.66,
+    "roi": 0.1405,
+    "graded": 83,
+    "avg_clv": -0.0005,
+    "beat_close": 0.614,
+    "clv_n": 57
   },
-  "credits_remaining": 378,
+  "credits_remaining": 374,
   "refreshed": [
     "UCL"
   ],
@@ -32,6 +32,10 @@
     "CUP: Viking FK"
   ],
   "log": [
-    "odds: UCL 18 games, 1 bets clear the bar (h2h 54/54 priced (0 derived), totals 34/36 priced (28 derived))"
+    "lock: Draw (AEK Athens v Galatasaray) @ +280",
+    "lock: Draw (AEK Athens v Galatasaray) @ +275",
+    "grade: Draw (AEK Athens v Galatasaray 3-3) -> won",
+    "grade: Draw (AEK Athens v Galatasaray 3-3) -> won",
+    "odds: UCL 9 games, 3 bets clear the bar (h2h 27/27 priced (0 derived), totals 20/20 priced (20 derived))"
   ]
 }
