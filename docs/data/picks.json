@@ -1,5 +1,32 @@
 [
   {
+    "id": "53e8fe5cddc0274fa5b093aa1c31b239:h2h:Home:",
+    "event_id": "53e8fe5cddc0274fa5b093aa1c31b239",
+    "sport_key": "soccer_uefa_europa_league",
+    "comp": "UEL",
+    "comp_name": "Europa League",
+    "home": "AC Milan",
+    "away": "Sunderland",
+    "kickoff": "2026-12-10T20:00:00Z",
+    "market": "h2h",
+    "selection": "Home",
+    "point": null,
+    "label": "AC Milan to win",
+    "price": 1.95,
+    "american": "-105",
+    "book": "theScore Bet",
+    "status": "pending",
+    "created": "2026-12-10T08:11:54Z",
+    "strategy": "shop",
+    "p": 0.5159,
+    "model_p": 0.5159,
+    "market_p": 0.5128,
+    "ev": 0.0059,
+    "fair_src": "Pinnacle",
+    "open_fair": 0.5159,
+    "tier": "lean"
+  },
+  {
     "id": "2e5ea90c709ce99730ba75eede871274:h2h:Away:",
     "event_id": "2e5ea90c709ce99730ba75eede871274",
     "sport_key": "soccer_uefa_europa_league",
@@ -24,7 +51,10 @@
     "ev": 0.0186,
     "fair_src": "Pinnacle",
     "open_fair": 0.3395,
-    "tier": "lean"
+    "tier": "lean",
+    "close_fair": 0.308,
+    "clv": -0.0759,
+    "close_checked": "2026-12-10T08:11:54Z"
   },
   {
     "id": "035ff956c73ea2a9700fef5aaa880268:h2h:Draw:",
@@ -42,7 +72,7 @@
     "price": 4.1,
     "american": "+310",
     "book": "MGM",
-    "status": "pending",
+    "status": "lost",
     "created": "2026-12-08T19:44:16Z",
     "strategy": "shop",
     "p": 0.2477,
@@ -54,7 +84,10 @@
     "tier": "lean",
     "close_fair": 0.2571,
     "clv": 0.0541,
-    "close_checked": "2026-12-09T18:48:28Z"
+    "close_checked": "2026-12-09T18:48:28Z",
+    "locked": "2026-12-10T08:11:54Z",
+    "units": -1.0,
+    "final": "2-1"
   },
   {
     "id": "90941f0ac4b961cf3e119d5dce65ccfa:h2h:Away:",
@@ -72,7 +105,7 @@
     "price": 3.1,
     "american": "+210",
     "book": "Hard Rock",
-    "status": "pending",
+    "status": "won",
     "created": "2026-12-09T04:41:22Z",
     "strategy": "shop",
     "p": 0.327,
@@ -84,7 +117,10 @@
     "tier": "lean",
     "close_fair": 0.3221,
     "clv": -0.0016,
-    "close_checked": "2026-12-09T18:48:28Z"
+    "close_checked": "2026-12-09T18:48:28Z",
+    "locked": "2026-12-10T08:11:54Z",
+    "units": 2.1,
+    "final": "2-4"
   },
   {
     "id": "30e99708798a975dc6d3c7ae8f72062f:h2h:Away:",
@@ -102,7 +138,7 @@
     "price": 1.93,
     "american": "-108",
     "book": "BetRivers",
-    "status": "pending",
+    "status": "lost",
     "created": "2026-12-09T04:41:22Z",
     "strategy": "shop",
     "p": 0.5209,
@@ -114,7 +150,10 @@
     "tier": "lean",
     "close_fair": 0.5388,
     "clv": 0.0398,
-    "close_checked": "2026-12-09T18:48:28Z"
+    "close_checked": "2026-12-09T18:48:28Z",
+    "locked": "2026-12-10T08:11:54Z",
+    "units": -1.0,
+    "final": "1-1"
   },
   {
     "id": "d4ac366d8f949adc772695474ea5487e:h2h:Home:",
@@ -132,7 +171,7 @@
     "price": 1.67,
     "american": "-149",
     "book": "FanDuel",
-    "status": "pending",
+    "status": "lost",
     "created": "2026-12-09T18:48:28Z",
     "strategy": "shop",
     "p": 0.6039,
@@ -141,7 +180,10 @@
     "ev": 0.0084,
     "fair_src": "Pinnacle",
     "open_fair": 0.6039,
-    "tier": "lean"
+    "tier": "lean",
+    "locked": "2026-12-10T08:11:54Z",
+    "units": -1.0,
+    "final": "1-2"
   },
   {
     "id": "a0b196dc9126e2ff5b24e07f0b7cbad1:h2h:Draw:",
@@ -159,7 +201,7 @@
     "price": 4.0,
     "american": "+300",
     "book": "MGM",
-    "status": "pending",
+    "status": "lost",
     "created": "2026-12-09T18:48:28Z",
     "strategy": "shop",
     "p": 0.2515,
@@ -168,7 +210,10 @@
     "ev": 0.006,
     "fair_src": "Pinnacle",
     "open_fair": 0.2515,
-    "tier": "lean"
+    "tier": "lean",
+    "locked": "2026-12-10T08:11:54Z",
+    "units": -1.0,
+    "final": "4-0"
   },
   {
     "id": "9aeb221243f84003c1857479e76c7c09:h2h:Draw:",
