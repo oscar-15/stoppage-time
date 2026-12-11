@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T08:11:54Z",
+  "updated": "2026-12-11T01:56:02Z",
   "record": {
     "wins": 9,
     "losses": 19,
@@ -12,23 +12,22 @@
     "clv_n": 15
   },
   "lean_record": {
-    "wins": 39,
-    "losses": 49,
+    "wins": 40,
+    "losses": 50,
     "voids": 0,
-    "units": 9.76,
-    "roi": 0.1109,
-    "graded": 88,
-    "avg_clv": 0.0011,
-    "beat_close": 0.617,
-    "clv_n": 60
+    "units": 9.71,
+    "roi": 0.1079,
+    "graded": 90,
+    "avg_clv": -0.0002,
+    "beat_close": 0.607,
+    "clv_n": 61
   },
-  "credits_remaining": 358,
+  "credits_remaining": 348,
   "refreshed": [
     "BUNDESLIGA",
     "LALIGA",
     "LIGUE1",
-    "SERIEA",
-    "UEL"
+    "SERIEA"
   ],
   "unmatched_teams": [
     "CUP: LASK",
@@ -36,20 +35,13 @@
     "CUP: Viking FK"
   ],
   "log": [
-    "lock: Draw (Borussia Dortmund v Inter Milan) @ +310",
-    "lock: Real Madrid to win (Arsenal v Real Madrid) @ +210",
-    "lock: Atlético Madrid to win (PSV Eindhoven v Atlético Madrid) @ -108",
-    "lock: Liverpool to win (Liverpool v Porto) @ -149",
-    "lock: Draw (RC Lens v Bodø/Glimt) @ +300",
-    "grade: Draw (Borussia Dortmund v Inter Milan 2-1) -> lost",
-    "grade: Real Madrid to win (Arsenal v Real Madrid 2-4) -> won",
-    "grade: Atlético Madrid to win (PSV Eindhoven v Atlético Madrid 1-1) -> lost",
-    "grade: Liverpool to win (Liverpool v Porto 1-2) -> lost",
-    "grade: Draw (RC Lens v Bodø/Glimt 4-0) -> lost",
-    "odds: LALIGA 20 games, 0 bets clear the bar (h2h 60/60 priced (0 derived), totals 42/42 priced (30 derived))",
+    "lock: AC Milan to win (AC Milan v Sunderland) @ -105",
+    "lock: Celta Vigo to win (Marseille v Celta Vigo) @ +200",
+    "grade: AC Milan to win (AC Milan v Sunderland 3-0) -> won",
+    "grade: Celta Vigo to win (Marseille v Celta Vigo 1-1) -> lost",
+    "odds: LALIGA 20 games, 1 bets clear the bar (h2h 60/60 priced (0 derived), totals 42/42 priced (30 derived))",
     "odds: BUNDESLIGA 18 games, 0 bets clear the bar (h2h 54/54 priced (0 derived), totals 36/36 priced (26 derived))",
-    "odds: SERIEA 20 games, 0 bets clear the bar (h2h 60/60 priced (0 derived), totals 38/40 priced (28 derived))",
-    "odds: LIGUE1 18 games, 0 bets clear the bar (h2h 27/27 priced (0 derived), totals 18/18 priced (14 derived))",
-    "odds: UEL 18 games, 1 bets clear the bar (h2h 54/54 priced (0 derived), totals 40/40 priced (32 derived))"
+    "odds: SERIEA 20 games, 0 bets clear the bar (h2h 60/60 priced (0 derived), totals 40/40 priced (28 derived))",
+    "odds: LIGUE1 18 games, 0 bets clear the bar (h2h 27/27 priced (0 derived), totals 18/18 priced (16 derived))"
   ]
 }

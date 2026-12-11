@@ -1,5 +1,32 @@
 [
   {
+    "id": "47bfe91f9fbf172b58a05ba2416f2f32:h2h:Home:",
+    "event_id": "47bfe91f9fbf172b58a05ba2416f2f32",
+    "sport_key": "soccer_spain_la_liga",
+    "comp": "LALIGA",
+    "comp_name": "La Liga",
+    "home": "Elche CF",
+    "away": "Sevilla",
+    "kickoff": "2026-12-11T20:00:00Z",
+    "market": "h2h",
+    "selection": "Home",
+    "point": null,
+    "label": "Elche CF to win",
+    "price": 4.25,
+    "american": "+325",
+    "book": "Hard Rock",
+    "status": "pending",
+    "created": "2026-12-11T01:56:02Z",
+    "strategy": "shop",
+    "p": 0.2378,
+    "model_p": 0.2378,
+    "market_p": 0.2353,
+    "ev": 0.0108,
+    "fair_src": "Pinnacle",
+    "open_fair": 0.2378,
+    "tier": "lean"
+  },
+  {
     "id": "53e8fe5cddc0274fa5b093aa1c31b239:h2h:Home:",
     "event_id": "53e8fe5cddc0274fa5b093aa1c31b239",
     "sport_key": "soccer_uefa_europa_league",
@@ -15,7 +42,7 @@
     "price": 1.95,
     "american": "-105",
     "book": "theScore Bet",
-    "status": "pending",
+    "status": "won",
     "created": "2026-12-10T08:11:54Z",
     "strategy": "shop",
     "p": 0.5159,
@@ -24,7 +51,10 @@
     "ev": 0.0059,
     "fair_src": "Pinnacle",
     "open_fair": 0.5159,
-    "tier": "lean"
+    "tier": "lean",
+    "locked": "2026-12-11T01:56:02Z",
+    "units": 0.95,
+    "final": "3-0"
   },
   {
     "id": "2e5ea90c709ce99730ba75eede871274:h2h:Away:",
@@ -42,7 +72,7 @@
     "price": 3.0,
     "american": "+200",
     "book": "betPARX",
-    "status": "pending",
+    "status": "lost",
     "created": "2026-12-09T18:48:28Z",
     "strategy": "shop",
     "p": 0.3395,
@@ -54,7 +84,10 @@
     "tier": "lean",
     "close_fair": 0.308,
     "clv": -0.0759,
-    "close_checked": "2026-12-10T08:11:54Z"
+    "close_checked": "2026-12-10T08:11:54Z",
+    "locked": "2026-12-11T01:56:02Z",
+    "units": -1.0,
+    "final": "1-1"
   },
   {
     "id": "035ff956c73ea2a9700fef5aaa880268:h2h:Draw:",
