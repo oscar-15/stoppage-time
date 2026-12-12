@@ -1,689 +1,5 @@
 [
   {
-    "id": "dd58d91fd38ea068041fc37be366c5eb",
-    "comp": "BUNDESLIGA",
-    "comp_name": "Bundesliga",
-    "kickoff": "2026-12-11T19:30:00Z",
-    "home": "Hamburger SV",
-    "away": "FC Schalke 04",
-    "source": "Pinnacle",
-    "result": {
-      "home": {
-        "p": 0.4401,
-        "fair": "+127",
-        "us": {
-          "price": 2.2,
-          "american": "+120",
-          "book": "MGM"
-        },
-        "edge": -0.0317
-      },
-      "draw": {
-        "p": 0.2696,
-        "fair": "+271",
-        "us": {
-          "price": 3.6,
-          "american": "+260",
-          "book": "MGM"
-        },
-        "edge": -0.0294
-      },
-      "away": {
-        "p": 0.2902,
-        "fair": "+245",
-        "us": {
-          "price": 3.2,
-          "american": "+220",
-          "book": "FanDuel"
-        },
-        "edge": -0.0713
-      }
-    },
-    "xg": [
-      1.66,
-      1.32
-    ],
-    "pinnacle_total_line": 2.75,
-    "totals": [
-      {
-        "line": 1.5,
-        "over": {
-          "p": 0.8039,
-          "fair": "-410"
-        },
-        "under": {
-          "p": 0.1961,
-          "fair": "+410"
-        }
-      },
-      {
-        "line": 2.5,
-        "over": {
-          "p": 0.573,
-          "fair": "-134",
-          "us": {
-            "price": 1.71,
-            "american": "-141",
-            "book": "betPARX"
-          },
-          "edge": -0.0201
-        },
-        "under": {
-          "p": 0.427,
-          "fair": "+134",
-          "us": {
-            "price": 2.1,
-            "american": "+110",
-            "book": "MGM"
-          },
-          "edge": -0.1034
-        }
-      },
-      {
-        "line": 3.5,
-        "over": {
-          "p": 0.349,
-          "fair": "+187"
-        },
-        "under": {
-          "p": 0.651,
-          "fair": "-187"
-        }
-      }
-    ],
-    "btts": {
-      "yes": {
-        "p": 0.5996,
-        "fair": "-150"
-      },
-      "no": {
-        "p": 0.4004,
-        "fair": "+150"
-      }
-    },
-    "handicaps": [
-      {
-        "line": -1.5,
-        "home": {
-          "p": 0.2377,
-          "fair": "+321"
-        },
-        "away": {
-          "p": 0.7623,
-          "fair": "-321"
-        }
-      },
-      {
-        "line": -0.5,
-        "home": {
-          "p": 0.4494,
-          "fair": "+123"
-        },
-        "away": {
-          "p": 0.5506,
-          "fair": "-123"
-        }
-      },
-      {
-        "line": 0.5,
-        "home": {
-          "p": 0.7005,
-          "fair": "-234"
-        },
-        "away": {
-          "p": 0.2995,
-          "fair": "+234"
-        }
-      },
-      {
-        "line": 1.5,
-        "home": {
-          "p": 0.8676,
-          "fair": "-655"
-        },
-        "away": {
-          "p": 0.1324,
-          "fair": "+655"
-        }
-      }
-    ],
-    "scores": [
-      {
-        "score": "1-1",
-        "p": 0.1167
-      },
-      {
-        "score": "2-1",
-        "p": 0.0924
-      },
-      {
-        "score": "1-0",
-        "p": 0.0786
-      },
-      {
-        "score": "1-2",
-        "p": 0.0734
-      }
-    ],
-    "updated": "2026-12-11T17:58:23Z"
-  },
-  {
-    "id": "1b63a3566be0565c98f62582f98a34e3",
-    "comp": "SERIEA",
-    "comp_name": "Serie A",
-    "kickoff": "2026-12-11T19:45:00Z",
-    "home": "Udinese",
-    "away": "Frosinone",
-    "source": "Pinnacle",
-    "result": {
-      "home": {
-        "p": 0.3107,
-        "fair": "+222",
-        "us": {
-          "price": 3.1,
-          "american": "+210",
-          "book": "Hard Rock"
-        },
-        "edge": -0.0367
-      },
-      "draw": {
-        "p": 0.267,
-        "fair": "+275",
-        "us": {
-          "price": 3.6,
-          "american": "+260",
-          "book": "MGM"
-        },
-        "edge": -0.0389
-      },
-      "away": {
-        "p": 0.4223,
-        "fair": "+137",
-        "us": {
-          "price": 2.25,
-          "american": "+125",
-          "book": "DK"
-        },
-        "edge": -0.0498
-      }
-    },
-    "xg": [
-      1.42,
-      1.68
-    ],
-    "pinnacle_total_line": 3.0,
-    "totals": [
-      {
-        "line": 1.5,
-        "over": {
-          "p": 0.8207,
-          "fair": "-458"
-        },
-        "under": {
-          "p": 0.1793,
-          "fair": "+458"
-        }
-      },
-      {
-        "line": 2.5,
-        "over": {
-          "p": 0.5989,
-          "fair": "-149",
-          "us": {
-            "price": 1.63,
-            "american": "-159",
-            "book": "BetRivers"
-          },
-          "edge": -0.0237
-        },
-        "under": {
-          "p": 0.4011,
-          "fair": "+149",
-          "us": {
-            "price": 2.25,
-            "american": "+125",
-            "book": "MGM"
-          },
-          "edge": -0.0976
-        }
-      },
-      {
-        "line": 3.5,
-        "over": {
-          "p": 0.3753,
-          "fair": "+166",
-          "us": {
-            "price": 2.6,
-            "american": "+160",
-            "book": "betPARX"
-          },
-          "edge": -0.0243
-        },
-        "under": {
-          "p": 0.6247,
-          "fair": "-166",
-          "us": {
-            "price": 1.48,
-            "american": "-208",
-            "book": "betPARX"
-          },
-          "edge": -0.0754
-        }
-      }
-    ],
-    "btts": {
-      "yes": {
-        "p": 0.6225,
-        "fair": "-165"
-      },
-      "no": {
-        "p": 0.3775,
-        "fair": "+165"
-      }
-    },
-    "handicaps": [
-      {
-        "line": -1.5,
-        "home": {
-          "p": 0.1485,
-          "fair": "+574"
-        },
-        "away": {
-          "p": 0.8515,
-          "fair": "-574"
-        }
-      },
-      {
-        "line": -0.5,
-        "home": {
-          "p": 0.3206,
-          "fair": "+212"
-        },
-        "away": {
-          "p": 0.6794,
-          "fair": "-212"
-        }
-      },
-      {
-        "line": 0.5,
-        "home": {
-          "p": 0.5678,
-          "fair": "-131"
-        },
-        "away": {
-          "p": 0.4322,
-          "fair": "+131"
-        }
-      },
-      {
-        "line": 1.5,
-        "home": {
-          "p": 0.7722,
-          "fair": "-339"
-        },
-        "away": {
-          "p": 0.2278,
-          "fair": "+339"
-        }
-      }
-    ],
-    "scores": [
-      {
-        "score": "1-1",
-        "p": 0.1128
-      },
-      {
-        "score": "1-2",
-        "p": 0.0902
-      },
-      {
-        "score": "2-1",
-        "p": 0.0764
-      },
-      {
-        "score": "0-1",
-        "p": 0.0702
-      }
-    ],
-    "updated": "2026-12-11T17:58:23Z"
-  },
-  {
-    "id": "04006bf5491b1c28063fcc8f2dfeda90",
-    "comp": "LIGUE1",
-    "comp_name": "Ligue 1",
-    "kickoff": "2026-12-11T19:45:00Z",
-    "home": "Auxerre",
-    "away": "Toulouse",
-    "source": "Pinnacle",
-    "result": {
-      "home": {
-        "p": 0.221,
-        "fair": "+352",
-        "us": {
-          "price": 4.2,
-          "american": "+320",
-          "book": "DK"
-        },
-        "edge": -0.0716
-      },
-      "draw": {
-        "p": 0.2507,
-        "fair": "+299",
-        "us": {
-          "price": 3.8,
-          "american": "+280",
-          "book": "DK"
-        },
-        "edge": -0.0474
-      },
-      "away": {
-        "p": 0.5283,
-        "fair": "-112",
-        "us": {
-          "price": 1.85,
-          "american": "-118",
-          "book": "MGM"
-        },
-        "edge": -0.0227
-      }
-    },
-    "xg": [
-      1.07,
-      1.76
-    ],
-    "pinnacle_total_line": 2.75,
-    "totals": [
-      {
-        "line": 1.5,
-        "over": {
-          "p": 0.7803,
-          "fair": "-355"
-        },
-        "under": {
-          "p": 0.2197,
-          "fair": "+355"
-        }
-      },
-      {
-        "line": 2.5,
-        "over": {
-          "p": 0.5387,
-          "fair": "-117",
-          "us": {
-            "price": 1.74,
-            "american": "-135",
-            "book": "MGM"
-          },
-          "edge": -0.0627
-        },
-        "under": {
-          "p": 0.4613,
-          "fair": "+117",
-          "us": {
-            "price": 2.08,
-            "american": "+108",
-            "book": "BetRivers"
-          },
-          "edge": -0.0405
-        }
-      },
-      {
-        "line": 3.5,
-        "over": {
-          "p": 0.3157,
-          "fair": "+217"
-        },
-        "under": {
-          "p": 0.6843,
-          "fair": "-217"
-        }
-      }
-    ],
-    "btts": {
-      "yes": {
-        "p": 0.55,
-        "fair": "-122"
-      },
-      "no": {
-        "p": 0.45,
-        "fair": "+122"
-      }
-    },
-    "handicaps": [
-      {
-        "line": -1.5,
-        "home": {
-          "p": 0.0851,
-          "fair": "+1076"
-        },
-        "away": {
-          "p": 0.9149,
-          "fair": "-1076"
-        }
-      },
-      {
-        "line": -0.5,
-        "home": {
-          "p": 0.2236,
-          "fair": "+347"
-        },
-        "away": {
-          "p": 0.7764,
-          "fair": "-347"
-        }
-      },
-      {
-        "line": 0.5,
-        "home": {
-          "p": 0.4691,
-          "fair": "+113"
-        },
-        "away": {
-          "p": 0.5309,
-          "fair": "-113"
-        }
-      },
-      {
-        "line": 1.5,
-        "home": {
-          "p": 0.7012,
-          "fair": "-235"
-        },
-        "away": {
-          "p": 0.2988,
-          "fair": "+235"
-        }
-      }
-    ],
-    "scores": [
-      {
-        "score": "1-1",
-        "p": 0.1165
-      },
-      {
-        "score": "0-1",
-        "p": 0.0981
-      },
-      {
-        "score": "1-2",
-        "p": 0.0979
-      },
-      {
-        "score": "0-2",
-        "p": 0.0915
-      }
-    ],
-    "updated": "2026-12-11T17:58:23Z"
-  },
-  {
-    "id": "47bfe91f9fbf172b58a05ba2416f2f32",
-    "comp": "LALIGA",
-    "comp_name": "La Liga",
-    "kickoff": "2026-12-11T20:00:00Z",
-    "home": "Elche CF",
-    "away": "Sevilla",
-    "source": "Pinnacle",
-    "result": {
-      "home": {
-        "p": 0.2272,
-        "fair": "+340",
-        "us": {
-          "price": 4.2,
-          "american": "+320",
-          "book": "theScore Bet"
-        },
-        "edge": -0.0457
-      },
-      "draw": {
-        "p": 0.2666,
-        "fair": "+275",
-        "us": {
-          "price": 3.6,
-          "american": "+260",
-          "book": "DK"
-        },
-        "edge": -0.0401
-      },
-      "away": {
-        "p": 0.5062,
-        "fair": "-102",
-        "us": {
-          "price": 1.95,
-          "american": "-105",
-          "book": "MGM"
-        },
-        "edge": -0.013
-      }
-    },
-    "xg": [
-      1.01,
-      1.61
-    ],
-    "pinnacle_total_line": 2.5,
-    "totals": [
-      {
-        "line": 1.5,
-        "over": {
-          "p": 0.7419,
-          "fair": "-287"
-        },
-        "under": {
-          "p": 0.2581,
-          "fair": "+287"
-        }
-      },
-      {
-        "line": 2.5,
-        "over": {
-          "p": 0.4859,
-          "fair": "+106",
-          "us": {
-            "price": 1.91,
-            "american": "-110",
-            "book": "MGM"
-          },
-          "edge": -0.0719
-        },
-        "under": {
-          "p": 0.5141,
-          "fair": "-106",
-          "us": {
-            "price": 1.85,
-            "american": "-118",
-            "book": "Bally Bet"
-          },
-          "edge": -0.049
-        }
-      },
-      {
-        "line": 3.5,
-        "over": {
-          "p": 0.2678,
-          "fair": "+273"
-        },
-        "under": {
-          "p": 0.7322,
-          "fair": "-273"
-        }
-      }
-    ],
-    "btts": {
-      "yes": {
-        "p": 0.5135,
-        "fair": "-106"
-      },
-      "no": {
-        "p": 0.4865,
-        "fair": "+106"
-      }
-    },
-    "handicaps": [
-      {
-        "line": -1.5,
-        "home": {
-          "p": 0.0848,
-          "fair": "+1079"
-        },
-        "away": {
-          "p": 0.9152,
-          "fair": "-1079"
-        }
-      },
-      {
-        "line": -0.5,
-        "home": {
-          "p": 0.2302,
-          "fair": "+334"
-        },
-        "away": {
-          "p": 0.7698,
-          "fair": "-334"
-        }
-      },
-      {
-        "line": 0.5,
-        "home": {
-          "p": 0.4908,
-          "fair": "+104"
-        },
-        "away": {
-          "p": 0.5092,
-          "fair": "-104"
-        }
-      },
-      {
-        "line": 1.5,
-        "home": {
-          "p": 0.7275,
-          "fair": "-267"
-        },
-        "away": {
-          "p": 0.2725,
-          "fair": "+267"
-        }
-      }
-    ],
-    "scores": [
-      {
-        "score": "1-1",
-        "p": 0.1242
-      },
-      {
-        "score": "0-1",
-        "p": 0.1117
-      },
-      {
-        "score": "1-2",
-        "p": 0.0953
-      },
-      {
-        "score": "0-2",
-        "p": 0.0948
-      }
-    ],
-    "updated": "2026-12-11T17:58:23Z"
-  },
-  {
     "id": "1f5686124b17d6802d5f8ed5cbbfa1b1",
     "comp": "LALIGA",
     "comp_name": "La Liga",
@@ -693,119 +9,119 @@
     "source": "Pinnacle",
     "result": {
       "home": {
-        "p": 0.3408,
-        "fair": "+193",
+        "p": 0.3471,
+        "fair": "+188",
         "us": {
-          "price": 2.85,
-          "american": "+185",
-          "book": "FanDuel"
-        },
-        "edge": -0.0287
-      },
-      "draw": {
-        "p": 0.2817,
-        "fair": "+255",
-        "us": {
-          "price": 3.4,
-          "american": "+240",
-          "book": "MGM"
-        },
-        "edge": -0.0422
-      },
-      "away": {
-        "p": 0.3775,
-        "fair": "+165",
-        "us": {
-          "price": 2.6,
-          "american": "+160",
+          "price": 2.75,
+          "american": "+175",
           "book": "DK"
         },
-        "edge": -0.0185
+        "edge": -0.0454
+      },
+      "draw": {
+        "p": 0.2768,
+        "fair": "+261",
+        "us": {
+          "price": 3.5,
+          "american": "+250",
+          "book": "DK"
+        },
+        "edge": -0.0312
+      },
+      "away": {
+        "p": 0.3761,
+        "fair": "+166",
+        "us": {
+          "price": 2.5,
+          "american": "+150",
+          "book": "DK"
+        },
+        "edge": -0.0598
       }
     },
     "xg": [
-      1.3,
-      1.38
+      1.37,
+      1.44
     ],
-    "pinnacle_total_line": 2.5,
+    "pinnacle_total_line": 2.75,
     "totals": [
       {
         "line": 1.5,
         "over": {
-          "p": 0.7528,
-          "fair": "-304"
+          "p": 0.7765,
+          "fair": "-347"
         },
         "under": {
-          "p": 0.2472,
-          "fair": "+304"
+          "p": 0.2235,
+          "fair": "+347"
         }
       },
       {
         "line": 2.5,
         "over": {
-          "p": 0.5,
-          "fair": "+100",
+          "p": 0.5329,
+          "fair": "-114",
           "us": {
-            "price": 1.93,
-            "american": "-108",
+            "price": 1.75,
+            "american": "-133",
             "book": "BetRivers"
           },
-          "edge": -0.035
+          "edge": -0.0675
         },
         "under": {
-          "p": 0.5,
-          "fair": "-100",
+          "p": 0.4671,
+          "fair": "+114",
           "us": {
-            "price": 1.83,
-            "american": "-120",
-            "book": "MGM"
+            "price": 2.02,
+            "american": "+102",
+            "book": "BetRivers"
           },
-          "edge": -0.085
+          "edge": -0.0564
         }
       },
       {
         "line": 3.5,
         "over": {
-          "p": 0.2802,
-          "fair": "+257"
+          "p": 0.3102,
+          "fair": "+222"
         },
         "under": {
-          "p": 0.7198,
-          "fair": "-257"
+          "p": 0.6898,
+          "fair": "-222"
         }
       }
     ],
     "btts": {
       "yes": {
-        "p": 0.5495,
-        "fair": "-122"
+        "p": 0.5751,
+        "fair": "-135"
       },
       "no": {
-        "p": 0.4505,
-        "fair": "+122"
+        "p": 0.4249,
+        "fair": "+135"
       }
     },
     "handicaps": [
       {
         "line": -1.5,
         "home": {
-          "p": 0.1549,
-          "fair": "+546"
+          "p": 0.1635,
+          "fair": "+511"
         },
         "away": {
-          "p": 0.8451,
-          "fair": "-546"
+          "p": 0.8365,
+          "fair": "-511"
         }
       },
       {
         "line": -0.5,
         "home": {
-          "p": 0.3458,
-          "fair": "+189"
+          "p": 0.3535,
+          "fair": "+183"
         },
         "away": {
-          "p": 0.6542,
-          "fair": "-189"
+          "p": 0.6465,
+          "fair": "-183"
         }
       },
       {
@@ -822,34 +138,34 @@
       {
         "line": 1.5,
         "home": {
-          "p": 0.8204,
-          "fair": "-457"
+          "p": 0.8166,
+          "fair": "-445"
         },
         "away": {
-          "p": 0.1796,
-          "fair": "+457"
+          "p": 0.1834,
+          "fair": "+445"
         }
       }
     ],
     "scores": [
       {
         "score": "1-1",
-        "p": 0.1293
-      },
-      {
-        "score": "0-1",
-        "p": 0.0888
+        "p": 0.1247
       },
       {
         "score": "1-2",
-        "p": 0.0848
+        "p": 0.0853
       },
       {
-        "score": "1-0",
-        "p": 0.0833
+        "score": "2-1",
+        "p": 0.0815
+      },
+      {
+        "score": "0-1",
+        "p": 0.0806
       }
     ],
-    "updated": "2026-12-11T17:58:23Z"
+    "updated": "2026-12-12T09:23:23Z"
   },
   {
     "id": "e7d99229906cb5415e41b96f3e1319bc",
@@ -861,163 +177,163 @@
     "source": "Pinnacle",
     "result": {
       "home": {
-        "p": 0.3288,
-        "fair": "+204",
+        "p": 0.3175,
+        "fair": "+215",
         "us": {
-          "price": 2.9,
-          "american": "+190",
+          "price": 2.95,
+          "american": "+195",
           "book": "FanDuel"
         },
-        "edge": -0.0464
+        "edge": -0.0635
       },
       "draw": {
-        "p": 0.2967,
-        "fair": "+237",
+        "p": 0.3062,
+        "fair": "+227",
         "us": {
           "price": 3.2,
           "american": "+220",
           "book": "betPARX"
         },
-        "edge": -0.0505
+        "edge": -0.02
       },
       "away": {
-        "p": 0.3744,
-        "fair": "+167",
+        "p": 0.3763,
+        "fair": "+166",
         "us": {
           "price": 2.55,
           "american": "+155",
-          "book": "FanDuel"
+          "book": "betPARX"
         },
-        "edge": -0.0452
+        "edge": -0.0405
       }
     },
     "xg": [
-      1.2,
-      1.29
+      1.16,
+      1.28
     ],
     "pinnacle_total_line": 2.25,
     "totals": [
       {
         "line": 1.5,
         "over": {
-          "p": 0.7166,
-          "fair": "-253"
+          "p": 0.7062,
+          "fair": "-240"
         },
         "under": {
-          "p": 0.2834,
-          "fair": "+253"
+          "p": 0.2938,
+          "fair": "+240"
         }
       },
       {
         "line": 2.5,
         "over": {
-          "p": 0.4531,
-          "fair": "+121",
+          "p": 0.4402,
+          "fair": "+127",
           "us": {
-            "price": 2.0,
-            "american": "+100",
+            "price": 2.05,
+            "american": "+105",
             "book": "MGM"
           },
-          "edge": -0.0938
+          "edge": -0.0977
         },
         "under": {
-          "p": 0.5469,
-          "fair": "-121",
+          "p": 0.5598,
+          "fair": "-127",
           "us": {
-            "price": 1.81,
-            "american": "-123",
+            "price": 1.8,
+            "american": "-125",
             "book": "betPARX"
           },
-          "edge": -0.0101
+          "edge": 0.0077
         }
       },
       {
         "line": 3.5,
         "over": {
-          "p": 0.2398,
-          "fair": "+317"
+          "p": 0.2292,
+          "fair": "+336"
         },
         "under": {
-          "p": 0.7602,
-          "fair": "-317"
+          "p": 0.7708,
+          "fair": "-336"
         }
       }
     ],
     "btts": {
       "yes": {
-        "p": 0.5124,
-        "fair": "-105"
+        "p": 0.5016,
+        "fair": "-101"
       },
       "no": {
-        "p": 0.4876,
-        "fair": "+105"
+        "p": 0.4984,
+        "fair": "+101"
       }
     },
     "handicaps": [
       {
         "line": -1.5,
         "home": {
-          "p": 0.1433,
-          "fair": "+598"
+          "p": 0.1368,
+          "fair": "+631"
         },
         "away": {
-          "p": 0.8567,
-          "fair": "-598"
+          "p": 0.8632,
+          "fair": "-631"
         }
       },
       {
         "line": -0.5,
         "home": {
-          "p": 0.3356,
-          "fair": "+198"
+          "p": 0.3274,
+          "fair": "+205"
         },
         "away": {
-          "p": 0.6644,
-          "fair": "-198"
+          "p": 0.6726,
+          "fair": "-205"
         }
       },
       {
         "line": 0.5,
         "home": {
-          "p": 0.6188,
-          "fair": "-162"
+          "p": 0.6138,
+          "fair": "-159"
         },
         "away": {
-          "p": 0.3812,
-          "fair": "+162"
+          "p": 0.3862,
+          "fair": "+159"
         }
       },
       {
         "line": 1.5,
         "home": {
-          "p": 0.827,
-          "fair": "-478"
+          "p": 0.8252,
+          "fair": "-472"
         },
         "away": {
-          "p": 0.173,
-          "fair": "+478"
+          "p": 0.1748,
+          "fair": "+472"
         }
       }
     ],
     "scores": [
       {
         "score": "1-1",
-        "p": 0.1348
+        "p": 0.1359
       },
       {
         "score": "0-1",
-        "p": 0.1009
+        "p": 0.1053
       },
       {
         "score": "1-0",
-        "p": 0.093
+        "p": 0.0947
       },
       {
         "score": "0-0",
-        "p": 0.0895
+        "p": 0.0938
       }
     ],
-    "updated": "2026-12-11T17:58:23Z"
+    "updated": "2026-12-12T09:23:23Z"
   },
   {
     "id": "3baadc83020fffc88db62884a1069b73",
@@ -1029,163 +345,163 @@
     "source": "Pinnacle",
     "result": {
       "home": {
-        "p": 0.2516,
-        "fair": "+297",
+        "p": 0.2441,
+        "fair": "+310",
         "us": {
-          "price": 3.75,
-          "american": "+275",
-          "book": "Bally Bet"
+          "price": 3.7,
+          "american": "+270",
+          "book": "FanDuel"
         },
-        "edge": -0.0566
+        "edge": -0.0969
       },
       "draw": {
-        "p": 0.2219,
-        "fair": "+351",
+        "p": 0.2267,
+        "fair": "+341",
         "us": {
-          "price": 4.1,
-          "american": "+310",
+          "price": 4.2,
+          "american": "+320",
           "book": "MGM"
         },
-        "edge": -0.0901
+        "edge": -0.048
       },
       "away": {
-        "p": 0.5265,
-        "fair": "-111",
+        "p": 0.5293,
+        "fair": "-112",
         "us": {
-          "price": 1.87,
-          "american": "-115",
+          "price": 1.85,
+          "american": "-118",
           "book": "MGM"
         },
-        "edge": -0.0154
+        "edge": -0.0209
       }
     },
     "xg": [
-      1.45,
-      2.14
+      1.47,
+      2.19
     ],
     "pinnacle_total_line": 3.5,
     "totals": [
       {
         "line": 1.5,
         "over": {
-          "p": 0.8785,
-          "fair": "-723"
+          "p": 0.8842,
+          "fair": "-764"
         },
         "under": {
-          "p": 0.1215,
-          "fair": "+723"
+          "p": 0.1158,
+          "fair": "+764"
         }
       },
       {
         "line": 2.5,
         "over": {
-          "p": 0.697,
-          "fair": "-230"
+          "p": 0.7077,
+          "fair": "-242"
         },
         "under": {
-          "p": 0.303,
-          "fair": "+230"
+          "p": 0.2923,
+          "fair": "+242"
         }
       },
       {
         "line": 3.5,
         "over": {
-          "p": 0.4845,
-          "fair": "+106",
+          "p": 0.4974,
+          "fair": "+101",
           "us": {
             "price": 1.94,
             "american": "-106",
             "book": "Bally Bet"
           },
-          "edge": -0.06
+          "edge": -0.035
         },
         "under": {
-          "p": 0.5155,
-          "fair": "-106",
+          "p": 0.5026,
+          "fair": "-101",
           "us": {
-            "price": 1.83,
-            "american": "-120",
+            "price": 1.85,
+            "american": "-118",
             "book": "MGM"
           },
-          "edge": -0.0567
+          "edge": -0.0702
         }
       }
     ],
     "btts": {
       "yes": {
-        "p": 0.6809,
-        "fair": "-213"
+        "p": 0.6879,
+        "fair": "-220"
       },
       "no": {
-        "p": 0.3191,
-        "fair": "+213"
+        "p": 0.3121,
+        "fair": "+220"
       }
     },
     "handicaps": [
       {
         "line": -1.5,
         "home": {
-          "p": 0.1149,
-          "fair": "+770"
+          "p": 0.1136,
+          "fair": "+780"
         },
         "away": {
-          "p": 0.8851,
-          "fair": "-770"
+          "p": 0.8864,
+          "fair": "-780"
         }
       },
       {
         "line": -0.5,
         "home": {
-          "p": 0.2546,
-          "fair": "+293"
+          "p": 0.251,
+          "fair": "+298"
         },
         "away": {
-          "p": 0.7454,
-          "fair": "-293"
+          "p": 0.749,
+          "fair": "-298"
         }
       },
       {
         "line": 0.5,
         "home": {
-          "p": 0.4705,
-          "fair": "+113"
+          "p": 0.4638,
+          "fair": "+116"
         },
         "away": {
-          "p": 0.5295,
-          "fair": "-113"
+          "p": 0.5362,
+          "fair": "-116"
         }
       },
       {
         "line": 1.5,
         "home": {
-          "p": 0.6784,
-          "fair": "-211"
+          "p": 0.6709,
+          "fair": "-204"
         },
         "away": {
-          "p": 0.3216,
-          "fair": "+211"
+          "p": 0.3291,
+          "fair": "+204"
         }
       }
     ],
     "scores": [
       {
         "score": "1-2",
-        "p": 0.0915
+        "p": 0.0907
       },
       {
         "score": "1-1",
-        "p": 0.0896
+        "p": 0.087
       },
       {
         "score": "2-2",
-        "p": 0.0665
+        "p": 0.0666
       },
       {
         "score": "1-3",
-        "p": 0.0654
+        "p": 0.0663
       }
     ],
-    "updated": "2026-12-11T17:58:23Z"
+    "updated": "2026-12-12T09:23:23Z"
   },
   {
     "id": "d8cb57580af2597eaa8fff65dce6c22f",
@@ -1197,387 +513,51 @@
     "source": "Pinnacle",
     "result": {
       "home": {
-        "p": 0.6386,
-        "fair": "-177",
+        "p": 0.5953,
+        "fair": "-147",
         "us": {
-          "price": 1.54,
-          "american": "-185",
+          "price": 1.67,
+          "american": "-149",
           "book": "MGM"
         },
-        "edge": -0.0166
+        "edge": -0.0059
       },
       "draw": {
-        "p": 0.1903,
-        "fair": "+426",
+        "p": 0.2021,
+        "fair": "+395",
         "us": {
-          "price": 4.8,
-          "american": "+380",
+          "price": 4.5,
+          "american": "+350",
           "book": "FanDuel"
         },
-        "edge": -0.0867
+        "edge": -0.0903
       },
       "away": {
-        "p": 0.1712,
-        "fair": "+484",
+        "p": 0.2026,
+        "fair": "+394",
         "us": {
-          "price": 5.2,
-          "american": "+420",
+          "price": 4.9,
+          "american": "+390",
           "book": "betPARX"
         },
-        "edge": -0.11
+        "edge": -0.0073
       }
     },
     "xg": [
-      2.45,
-      1.22
+      2.31,
+      1.31
     ],
     "pinnacle_total_line": 3.5,
     "totals": [
       {
         "line": 1.5,
         "over": {
-          "p": 0.885,
-          "fair": "-770"
+          "p": 0.88,
+          "fair": "-734"
         },
         "under": {
-          "p": 0.115,
-          "fair": "+770"
-        }
-      },
-      {
-        "line": 2.5,
-        "over": {
-          "p": 0.7098,
-          "fair": "-245"
-        },
-        "under": {
-          "p": 0.2902,
-          "fair": "+245"
-        }
-      },
-      {
-        "line": 3.5,
-        "over": {
-          "p": 0.5,
-          "fair": "+100",
-          "us": {
-            "price": 1.91,
-            "american": "-110",
-            "book": "MGM"
-          },
-          "edge": -0.045
-        },
-        "under": {
-          "p": 0.5,
-          "fair": "-100",
-          "us": {
-            "price": 1.85,
-            "american": "-118",
-            "book": "betPARX"
-          },
-          "edge": -0.075
-        }
-      }
-    ],
-    "btts": {
-      "yes": {
-        "p": 0.6486,
-        "fair": "-185"
-      },
-      "no": {
-        "p": 0.3514,
-        "fair": "+185"
-      }
-    },
-    "handicaps": [
-      {
-        "line": -1.5,
-        "home": {
-          "p": 0.4273,
-          "fair": "+134"
-        },
-        "away": {
-          "p": 0.5727,
-          "fair": "-134"
-        }
-      },
-      {
-        "line": -0.5,
-        "home": {
-          "p": 0.6391,
-          "fair": "-177"
-        },
-        "away": {
-          "p": 0.3609,
-          "fair": "+177"
-        }
-      },
-      {
-        "line": 0.5,
-        "home": {
-          "p": 0.8283,
-          "fair": "-483"
-        },
-        "away": {
-          "p": 0.1717,
-          "fair": "+483"
-        }
-      },
-      {
-        "line": 1.5,
-        "home": {
-          "p": 0.9322,
-          "fair": "-1376"
-        },
-        "away": {
-          "p": 0.0678,
-          "fair": "+1376"
-        }
-      }
-    ],
-    "scores": [
-      {
-        "score": "2-1",
-        "p": 0.0933
-      },
-      {
-        "score": "1-1",
-        "p": 0.08
-      },
-      {
-        "score": "2-0",
-        "p": 0.0762
-      },
-      {
-        "score": "3-1",
-        "p": 0.0761
-      }
-    ],
-    "updated": "2026-12-11T17:58:23Z"
-  },
-  {
-    "id": "d99f5a9ff1888d50bbdd89c9f4ea22b2",
-    "comp": "BUNDESLIGA",
-    "comp_name": "Bundesliga",
-    "kickoff": "2026-12-12T14:30:00Z",
-    "home": "SC Paderborn",
-    "away": "Elversberg",
-    "source": "Pinnacle",
-    "result": {
-      "home": {
-        "p": 0.3997,
-        "fair": "+150",
-        "us": {
-          "price": 2.35,
-          "american": "+135",
-          "book": "theScore Bet"
-        },
-        "edge": -0.0608
-      },
-      "draw": {
-        "p": 0.2521,
-        "fair": "+297",
-        "us": {
-          "price": 3.75,
-          "american": "+275",
-          "book": "MGM"
-        },
-        "edge": -0.0546
-      },
-      "away": {
-        "p": 0.3482,
-        "fair": "+187",
-        "us": {
-          "price": 2.85,
-          "american": "+185",
-          "book": "Bally Bet"
-        },
-        "edge": -0.0076
-      }
-    },
-    "xg": [
-      1.71,
-      1.58
-    ],
-    "pinnacle_total_line": 3.0,
-    "totals": [
-      {
-        "line": 1.5,
-        "over": {
-          "p": 0.8452,
-          "fair": "-546"
-        },
-        "under": {
-          "p": 0.1548,
-          "fair": "+546"
-        }
-      },
-      {
-        "line": 2.5,
-        "over": {
-          "p": 0.6385,
-          "fair": "-177"
-        },
-        "under": {
-          "p": 0.3615,
-          "fair": "+177"
-        }
-      },
-      {
-        "line": 3.5,
-        "over": {
-          "p": 0.4174,
-          "fair": "+140",
-          "us": {
-            "price": 2.25,
-            "american": "+125",
-            "book": "Bally Bet"
-          },
-          "edge": -0.0608
-        },
-        "under": {
-          "p": 0.5826,
-          "fair": "-140",
-          "us": {
-            "price": 1.61,
-            "american": "-164",
-            "book": "MGM"
-          },
-          "edge": -0.062
-        }
-      }
-    ],
-    "btts": {
-      "yes": {
-        "p": 0.6555,
-        "fair": "-190"
-      },
-      "no": {
-        "p": 0.3445,
-        "fair": "+190"
-      }
-    },
-    "handicaps": [
-      {
-        "line": -1.5,
-        "home": {
-          "p": 0.2125,
-          "fair": "+371"
-        },
-        "away": {
-          "p": 0.7875,
-          "fair": "-371"
-        }
-      },
-      {
-        "line": -0.5,
-        "home": {
-          "p": 0.4056,
-          "fair": "+147"
-        },
-        "away": {
-          "p": 0.5944,
-          "fair": "-147"
-        }
-      },
-      {
-        "line": 0.5,
-        "home": {
-          "p": 0.6459,
-          "fair": "-182"
-        },
-        "away": {
-          "p": 0.3541,
-          "fair": "+182"
-        }
-      },
-      {
-        "line": 1.5,
-        "home": {
-          "p": 0.8248,
-          "fair": "-471"
-        },
-        "away": {
-          "p": 0.1752,
-          "fair": "+471"
-        }
-      }
-    ],
-    "scores": [
-      {
-        "score": "1-1",
-        "p": 0.1057
-      },
-      {
-        "score": "2-1",
-        "p": 0.0859
-      },
-      {
-        "score": "1-2",
-        "p": 0.0797
-      },
-      {
-        "score": "2-2",
-        "p": 0.068
-      }
-    ],
-    "updated": "2026-12-11T17:58:23Z"
-  },
-  {
-    "id": "86f732609723b7b8d7aceda97a57073f",
-    "comp": "BUNDESLIGA",
-    "comp_name": "Bundesliga",
-    "kickoff": "2026-12-12T14:30:00Z",
-    "home": "VfB Stuttgart",
-    "away": "Union Berlin",
-    "source": "Pinnacle",
-    "result": {
-      "home": {
-        "p": 0.6935,
-        "fair": "-226",
-        "us": {
-          "price": 1.43,
-          "american": "-233",
-          "book": "MGM"
-        },
-        "edge": -0.0083
-      },
-      "draw": {
-        "p": 0.1704,
-        "fair": "+487",
-        "us": {
-          "price": 5.4,
-          "american": "+440",
-          "book": "BetRivers"
-        },
-        "edge": -0.0799
-      },
-      "away": {
-        "p": 0.1361,
-        "fair": "+635",
-        "us": {
-          "price": 7.5,
-          "american": "+650",
-          "book": "BetRivers"
-        },
-        "edge": 0.0206
-      }
-    },
-    "xg": [
-      2.55,
-      1.07
-    ],
-    "pinnacle_total_line": 3.5,
-    "totals": [
-      {
-        "line": 1.5,
-        "over": {
-          "p": 0.8797,
-          "fair": "-731"
-        },
-        "under": {
-          "p": 0.1203,
-          "fair": "+731"
+          "p": 0.12,
+          "fair": "+734"
         }
       },
       {
@@ -1597,99 +577,435 @@
           "p": 0.4884,
           "fair": "+105",
           "us": {
-            "price": 1.91,
-            "american": "-110",
-            "book": "MGM"
+            "price": 1.92,
+            "american": "-109",
+            "book": "betPARX"
           },
-          "edge": -0.0671
+          "edge": -0.0622
         },
         "under": {
           "p": 0.5116,
           "fair": "-105",
           "us": {
-            "price": 1.91,
-            "american": "-110",
-            "book": "BetRivers"
+            "price": 1.83,
+            "american": "-120",
+            "book": "betPARX"
           },
-          "edge": -0.0229
+          "edge": -0.0638
         }
       }
     ],
     "btts": {
       "yes": {
-        "p": 0.6079,
-        "fair": "-155"
+        "p": 0.6608,
+        "fair": "-195"
       },
       "no": {
-        "p": 0.3921,
-        "fair": "+155"
+        "p": 0.3392,
+        "fair": "+195"
       }
     },
     "handicaps": [
       {
         "line": -1.5,
         "home": {
-          "p": 0.4802,
-          "fair": "+108"
+          "p": 0.3826,
+          "fair": "+161"
         },
         "away": {
-          "p": 0.5198,
-          "fair": "-108"
+          "p": 0.6174,
+          "fair": "-161"
         }
       },
       {
         "line": -0.5,
         "home": {
-          "p": 0.6914,
-          "fair": "-224"
+          "p": 0.5953,
+          "fair": "-147"
         },
         "away": {
-          "p": 0.3086,
-          "fair": "+224"
+          "p": 0.4047,
+          "fair": "+147"
         }
       },
       {
         "line": 0.5,
         "home": {
-          "p": 0.866,
-          "fair": "-646"
+          "p": 0.7974,
+          "fair": "-393"
         },
         "away": {
-          "p": 0.134,
-          "fair": "+646"
+          "p": 0.2026,
+          "fair": "+393"
         }
       },
       {
         "line": 1.5,
         "home": {
-          "p": 0.9521,
-          "fair": "-1986"
+          "p": 0.9157,
+          "fair": "-1087"
         },
         "away": {
-          "p": 0.0479,
-          "fair": "+1986"
+          "p": 0.0843,
+          "fair": "+1087"
         }
       }
     ],
     "scores": [
       {
         "score": "2-1",
-        "p": 0.0932
-      },
-      {
-        "score": "2-0",
-        "p": 0.0875
-      },
-      {
-        "score": "3-1",
-        "p": 0.0793
+        "p": 0.0937
       },
       {
         "score": "1-1",
-        "p": 0.0767
+        "p": 0.0851
+      },
+      {
+        "score": "3-1",
+        "p": 0.0722
+      },
+      {
+        "score": "2-0",
+        "p": 0.0718
       }
     ],
-    "updated": "2026-12-11T17:58:23Z"
+    "updated": "2026-12-12T09:23:23Z"
+  },
+  {
+    "id": "d99f5a9ff1888d50bbdd89c9f4ea22b2",
+    "comp": "BUNDESLIGA",
+    "comp_name": "Bundesliga",
+    "kickoff": "2026-12-12T14:30:00Z",
+    "home": "SC Paderborn",
+    "away": "Elversberg",
+    "source": "Pinnacle",
+    "result": {
+      "home": {
+        "p": 0.4064,
+        "fair": "+146",
+        "us": {
+          "price": 2.35,
+          "american": "+135",
+          "book": "MGM"
+        },
+        "edge": -0.045
+      },
+      "draw": {
+        "p": 0.2506,
+        "fair": "+299",
+        "us": {
+          "price": 3.8,
+          "american": "+280",
+          "book": "MGM"
+        },
+        "edge": -0.0477
+      },
+      "away": {
+        "p": 0.343,
+        "fair": "+192",
+        "us": {
+          "price": 2.75,
+          "american": "+175",
+          "book": "FanDuel"
+        },
+        "edge": -0.0567
+      }
+    },
+    "xg": [
+      1.78,
+      1.63
+    ],
+    "pinnacle_total_line": 3.25,
+    "totals": [
+      {
+        "line": 1.5,
+        "over": {
+          "p": 0.8587,
+          "fair": "-608"
+        },
+        "under": {
+          "p": 0.1413,
+          "fair": "+608"
+        }
+      },
+      {
+        "line": 2.5,
+        "over": {
+          "p": 0.6615,
+          "fair": "-195"
+        },
+        "under": {
+          "p": 0.3385,
+          "fair": "+195"
+        }
+      },
+      {
+        "line": 3.5,
+        "over": {
+          "p": 0.4431,
+          "fair": "+126",
+          "us": {
+            "price": 2.17,
+            "american": "+117",
+            "book": "Bally Bet"
+          },
+          "edge": -0.0385
+        },
+        "under": {
+          "p": 0.5569,
+          "fair": "-126",
+          "us": {
+            "price": 1.69,
+            "american": "-145",
+            "book": "MGM"
+          },
+          "edge": -0.0588
+        }
+      }
+    ],
+    "btts": {
+      "yes": {
+        "p": 0.6727,
+        "fair": "-206"
+      },
+      "no": {
+        "p": 0.3273,
+        "fair": "+206"
+      }
+    },
+    "handicaps": [
+      {
+        "line": -1.5,
+        "home": {
+          "p": 0.2217,
+          "fair": "+351"
+        },
+        "away": {
+          "p": 0.7783,
+          "fair": "-351"
+        }
+      },
+      {
+        "line": -0.5,
+        "home": {
+          "p": 0.4141,
+          "fair": "+141"
+        },
+        "away": {
+          "p": 0.5859,
+          "fair": "-141"
+        }
+      },
+      {
+        "line": 0.5,
+        "home": {
+          "p": 0.6493,
+          "fair": "-185"
+        },
+        "away": {
+          "p": 0.3507,
+          "fair": "+185"
+        }
+      },
+      {
+        "line": 1.5,
+        "home": {
+          "p": 0.8247,
+          "fair": "-470"
+        },
+        "away": {
+          "p": 0.1753,
+          "fair": "+470"
+        }
+      }
+    ],
+    "scores": [
+      {
+        "score": "1-1",
+        "p": 0.1008
+      },
+      {
+        "score": "2-1",
+        "p": 0.0854
+      },
+      {
+        "score": "1-2",
+        "p": 0.0781
+      },
+      {
+        "score": "2-2",
+        "p": 0.0695
+      }
+    ],
+    "updated": "2026-12-12T09:23:23Z"
+  },
+  {
+    "id": "86f732609723b7b8d7aceda97a57073f",
+    "comp": "BUNDESLIGA",
+    "comp_name": "Bundesliga",
+    "kickoff": "2026-12-12T14:30:00Z",
+    "home": "VfB Stuttgart",
+    "away": "Union Berlin",
+    "source": "Pinnacle",
+    "result": {
+      "home": {
+        "p": 0.6833,
+        "fair": "-216",
+        "us": {
+          "price": 1.45,
+          "american": "-222",
+          "book": "MGM"
+        },
+        "edge": -0.0092
+      },
+      "draw": {
+        "p": 0.1746,
+        "fair": "+473",
+        "us": {
+          "price": 5.25,
+          "american": "+425",
+          "book": "MGM"
+        },
+        "edge": -0.0835
+      },
+      "away": {
+        "p": 0.1421,
+        "fair": "+604",
+        "us": {
+          "price": 6.75,
+          "american": "+575",
+          "book": "BetRivers"
+        },
+        "edge": -0.0409
+      }
+    },
+    "xg": [
+      2.55,
+      1.11
+    ],
+    "pinnacle_total_line": 3.5,
+    "totals": [
+      {
+        "line": 1.5,
+        "over": {
+          "p": 0.8837,
+          "fair": "-760"
+        },
+        "under": {
+          "p": 0.1163,
+          "fair": "+760"
+        }
+      },
+      {
+        "line": 2.5,
+        "over": {
+          "p": 0.7077,
+          "fair": "-242"
+        },
+        "under": {
+          "p": 0.2923,
+          "fair": "+242"
+        }
+      },
+      {
+        "line": 3.5,
+        "over": {
+          "p": 0.4974,
+          "fair": "+101",
+          "us": {
+            "price": 1.89,
+            "american": "-112",
+            "book": "MGM"
+          },
+          "edge": -0.0599
+        },
+        "under": {
+          "p": 0.5026,
+          "fair": "-101",
+          "us": {
+            "price": 1.85,
+            "american": "-118",
+            "book": "BetRivers"
+          },
+          "edge": -0.0702
+        }
+      }
+    ],
+    "btts": {
+      "yes": {
+        "p": 0.6211,
+        "fair": "-164"
+      },
+      "no": {
+        "p": 0.3789,
+        "fair": "+164"
+      }
+    },
+    "handicaps": [
+      {
+        "line": -1.5,
+        "home": {
+          "p": 0.4718,
+          "fair": "+112"
+        },
+        "away": {
+          "p": 0.5282,
+          "fair": "-112"
+        }
+      },
+      {
+        "line": -0.5,
+        "home": {
+          "p": 0.6824,
+          "fair": "-215"
+        },
+        "away": {
+          "p": 0.3176,
+          "fair": "+215"
+        }
+      },
+      {
+        "line": 0.5,
+        "home": {
+          "p": 0.8589,
+          "fair": "-609"
+        },
+        "away": {
+          "p": 0.1411,
+          "fair": "+609"
+        }
+      },
+      {
+        "line": 1.5,
+        "home": {
+          "p": 0.9482,
+          "fair": "-1831"
+        },
+        "away": {
+          "p": 0.0518,
+          "fair": "+1831"
+        }
+      }
+    ],
+    "scores": [
+      {
+        "score": "2-1",
+        "p": 0.0928
+      },
+      {
+        "score": "2-0",
+        "p": 0.0838
+      },
+      {
+        "score": "3-1",
+        "p": 0.079
+      },
+      {
+        "score": "1-1",
+        "p": 0.0764
+      }
+    ],
+    "updated": "2026-12-12T09:23:23Z"
   },
   {
     "id": "801891db3ea7475f18fd0a6454759397",
@@ -1701,39 +1017,5439 @@
     "source": "Pinnacle",
     "result": {
       "home": {
-        "p": 0.3003,
-        "fair": "+233",
+        "p": 0.2877,
+        "fair": "+248",
         "us": {
-          "price": 3.2,
-          "american": "+220",
-          "book": "Hard Rock"
+          "price": 3.4,
+          "american": "+240",
+          "book": "FanDuel"
         },
-        "edge": -0.039
+        "edge": -0.0218
       },
       "draw": {
-        "p": 0.2655,
-        "fair": "+277",
+        "p": 0.272,
+        "fair": "+268",
+        "us": {
+          "price": 3.6,
+          "american": "+260",
+          "book": "MGM"
+        },
+        "edge": -0.0206
+      },
+      "away": {
+        "p": 0.4403,
+        "fair": "+127",
+        "us": {
+          "price": 2.25,
+          "american": "+125",
+          "book": "DK"
+        },
+        "edge": -0.0094
+      }
+    },
+    "xg": [
+      1.25,
+      1.59
+    ],
+    "pinnacle_total_line": 2.75,
+    "totals": [
+      {
+        "line": 1.5,
+        "over": {
+          "p": 0.7821,
+          "fair": "-359"
+        },
+        "under": {
+          "p": 0.2179,
+          "fair": "+359"
+        }
+      },
+      {
+        "line": 2.5,
+        "over": {
+          "p": 0.541,
+          "fair": "-118",
+          "us": {
+            "price": 1.77,
+            "american": "-130",
+            "book": "MGM"
+          },
+          "edge": -0.0424
+        },
+        "under": {
+          "p": 0.459,
+          "fair": "+118",
+          "us": {
+            "price": 2.1,
+            "american": "+110",
+            "book": "Bally Bet"
+          },
+          "edge": -0.0361
+        }
+      },
+      {
+        "line": 3.5,
+        "over": {
+          "p": 0.3179,
+          "fair": "+215"
+        },
+        "under": {
+          "p": 0.6821,
+          "fair": "-215"
+        }
+      }
+    ],
+    "btts": {
+      "yes": {
+        "p": 0.5746,
+        "fair": "-135"
+      },
+      "no": {
+        "p": 0.4254,
+        "fair": "+135"
+      }
+    },
+    "handicaps": [
+      {
+        "line": -1.5,
+        "home": {
+          "p": 0.1265,
+          "fair": "+691"
+        },
+        "away": {
+          "p": 0.8735,
+          "fair": "-691"
+        }
+      },
+      {
+        "line": -0.5,
+        "home": {
+          "p": 0.2947,
+          "fair": "+239"
+        },
+        "away": {
+          "p": 0.7053,
+          "fair": "-239"
+        }
+      },
+      {
+        "line": 0.5,
+        "home": {
+          "p": 0.5528,
+          "fair": "-124"
+        },
+        "away": {
+          "p": 0.4472,
+          "fair": "+124"
+        }
+      },
+      {
+        "line": 1.5,
+        "home": {
+          "p": 0.7683,
+          "fair": "-332"
+        },
+        "away": {
+          "p": 0.2317,
+          "fair": "+332"
+        }
+      }
+    ],
+    "scores": [
+      {
+        "score": "1-1",
+        "p": 0.1218
+      },
+      {
+        "score": "1-2",
+        "p": 0.0923
+      },
+      {
+        "score": "0-1",
+        "p": 0.0868
+      },
+      {
+        "score": "0-2",
+        "p": 0.0738
+      }
+    ],
+    "updated": "2026-12-12T09:23:23Z"
+  },
+  {
+    "id": "719efb642d4e7a8c77f8eb9bd37e0039",
+    "comp": "EPL",
+    "comp_name": "Premier League",
+    "kickoff": "2026-12-12T15:00:00Z",
+    "home": "Ipswich Town",
+    "away": "Newcastle United",
+    "source": "Pinnacle",
+    "result": {
+      "home": {
+        "p": 0.2578,
+        "fair": "+288",
+        "us": {
+          "price": 3.75,
+          "american": "+275",
+          "book": "Hard Rock"
+        },
+        "edge": -0.0331
+      },
+      "draw": {
+        "p": 0.2696,
+        "fair": "+271",
         "us": {
           "price": 3.7,
           "american": "+270",
           "book": "MGM"
         },
-        "edge": -0.0177
+        "edge": -0.0026
       },
       "away": {
-        "p": 0.4342,
-        "fair": "+130",
+        "p": 0.4726,
+        "fair": "+112",
         "us": {
-          "price": 2.28,
-          "american": "+128",
-          "book": "Bally Bet"
+          "price": 2.05,
+          "american": "+105",
+          "book": "FanDuel"
         },
-        "edge": -0.01
+        "edge": -0.0312
       }
     },
     "xg": [
-      1.3,
-      1.6
+      1.25,
+      1.75
+    ],
+    "pinnacle_total_line": 2.75,
+    "totals": [
+      {
+        "line": 1.5,
+        "over": {
+          "p": 0.806,
+          "fair": "-416"
+        },
+        "under": {
+          "p": 0.194,
+          "fair": "+416"
+        }
+      },
+      {
+        "line": 2.5,
+        "over": {
+          "p": 0.5764,
+          "fair": "-136",
+          "us": {
+            "price": 1.65,
+            "american": "-154",
+            "book": "betPARX"
+          },
+          "edge": -0.0489
+        },
+        "under": {
+          "p": 0.4236,
+          "fair": "+136",
+          "us": {
+            "price": 2.2,
+            "american": "+120",
+            "book": "betPARX"
+          },
+          "edge": -0.0681
+        }
+      },
+      {
+        "line": 3.5,
+        "over": {
+          "p": 0.3524,
+          "fair": "+184"
+        },
+        "under": {
+          "p": 0.6476,
+          "fair": "-184"
+        }
+      }
+    ],
+    "btts": {
+      "yes": {
+        "p": 0.595,
+        "fair": "-147"
+      },
+      "no": {
+        "p": 0.405,
+        "fair": "+147"
+      }
+    },
+    "handicaps": [
+      {
+        "line": -1.5,
+        "home": {
+          "p": 0.1143,
+          "fair": "+775"
+        },
+        "away": {
+          "p": 0.8857,
+          "fair": "-775"
+        }
+      },
+      {
+        "line": -0.5,
+        "home": {
+          "p": 0.2696,
+          "fair": "+271"
+        },
+        "away": {
+          "p": 0.7304,
+          "fair": "-271"
+        }
+      },
+      {
+        "line": 0.5,
+        "home": {
+          "p": 0.5157,
+          "fair": "-106"
+        },
+        "away": {
+          "p": 0.4843,
+          "fair": "+106"
+        }
+      },
+      {
+        "line": 1.5,
+        "home": {
+          "p": 0.7342,
+          "fair": "-276"
+        },
+        "away": {
+          "p": 0.2658,
+          "fair": "+276"
+        }
+      }
+    ],
+    "scores": [
+      {
+        "score": "1-1",
+        "p": 0.1145
+      },
+      {
+        "score": "1-2",
+        "p": 0.0952
+      },
+      {
+        "score": "0-1",
+        "p": 0.0816
+      },
+      {
+        "score": "0-2",
+        "p": 0.076
+      }
+    ],
+    "updated": "2026-12-12T09:23:23Z"
+  },
+  {
+    "id": "6531f078db2bf0b53d3ea3c067f0ea9d",
+    "comp": "EPL",
+    "comp_name": "Premier League",
+    "kickoff": "2026-12-12T15:00:00Z",
+    "home": "Liverpool",
+    "away": "Leeds United",
+    "source": "Pinnacle",
+    "result": {
+      "home": {
+        "p": 0.4888,
+        "fair": "+105",
+        "us": {
+          "price": 2.0,
+          "american": "+100",
+          "book": "DK"
+        },
+        "edge": -0.0224
+      },
+      "draw": {
+        "p": 0.2615,
+        "fair": "+282",
+        "us": {
+          "price": 3.8,
+          "american": "+280",
+          "book": "BetRivers"
+        },
+        "edge": -0.0064
+      },
+      "away": {
+        "p": 0.2497,
+        "fair": "+300",
+        "us": {
+          "price": 3.7,
+          "american": "+270",
+          "book": "FanDuel"
+        },
+        "edge": -0.0761
+      }
+    },
+    "xg": [
+      1.76,
+      1.21
+    ],
+    "pinnacle_total_line": 2.75,
+    "totals": [
+      {
+        "line": 1.5,
+        "over": {
+          "p": 0.8007,
+          "fair": "-402"
+        },
+        "under": {
+          "p": 0.1993,
+          "fair": "+402"
+        }
+      },
+      {
+        "line": 2.5,
+        "over": {
+          "p": 0.5685,
+          "fair": "-132",
+          "us": {
+            "price": 1.72,
+            "american": "-139",
+            "book": "BetRivers"
+          },
+          "edge": -0.0222
+        },
+        "under": {
+          "p": 0.4315,
+          "fair": "+132",
+          "us": {
+            "price": 2.1,
+            "american": "+110",
+            "book": "BetRivers"
+          },
+          "edge": -0.0938
+        }
+      },
+      {
+        "line": 3.5,
+        "over": {
+          "p": 0.3445,
+          "fair": "+190"
+        },
+        "under": {
+          "p": 0.6555,
+          "fair": "-190"
+        }
+      }
+    ],
+    "btts": {
+      "yes": {
+        "p": 0.5855,
+        "fair": "-141"
+      },
+      "no": {
+        "p": 0.4145,
+        "fair": "+141"
+      }
+    },
+    "handicaps": [
+      {
+        "line": -1.5,
+        "home": {
+          "p": 0.2747,
+          "fair": "+264"
+        },
+        "away": {
+          "p": 0.7253,
+          "fair": "-264"
+        }
+      },
+      {
+        "line": -0.5,
+        "home": {
+          "p": 0.4966,
+          "fair": "+101"
+        },
+        "away": {
+          "p": 0.5034,
+          "fair": "-101"
+        }
+      },
+      {
+        "line": 0.5,
+        "home": {
+          "p": 0.7425,
+          "fair": "-288"
+        },
+        "away": {
+          "p": 0.2575,
+          "fair": "+288"
+        }
+      },
+      {
+        "line": 1.5,
+        "home": {
+          "p": 0.8935,
+          "fair": "-839"
+        },
+        "away": {
+          "p": 0.1065,
+          "fair": "+839"
+        }
+      }
+    ],
+    "scores": [
+      {
+        "score": "1-1",
+        "p": 0.115
+      },
+      {
+        "score": "2-1",
+        "p": 0.0961
+      },
+      {
+        "score": "1-0",
+        "p": 0.0852
+      },
+      {
+        "score": "2-0",
+        "p": 0.0796
+      }
+    ],
+    "updated": "2026-12-12T09:23:23Z"
+  },
+  {
+    "id": "b98705db1a69c7166527803c3fb333fb",
+    "comp": "LALIGA",
+    "comp_name": "La Liga",
+    "kickoff": "2026-12-12T15:15:00Z",
+    "home": "Villarreal",
+    "away": "Rayo Vallecano",
+    "source": "Pinnacle",
+    "result": {
+      "home": {
+        "p": 0.5743,
+        "fair": "-135",
+        "us": {
+          "price": 1.69,
+          "american": "-145",
+          "book": "FanDuel"
+        },
+        "edge": -0.0295
+      },
+      "draw": {
+        "p": 0.2198,
+        "fair": "+355",
+        "us": {
+          "price": 4.5,
+          "american": "+350",
+          "book": "Hard Rock"
+        },
+        "edge": -0.0111
+      },
+      "away": {
+        "p": 0.206,
+        "fair": "+385",
+        "us": {
+          "price": 4.75,
+          "american": "+375",
+          "book": "Hard Rock"
+        },
+        "edge": -0.0216
+      }
+    },
+    "xg": [
+      2.16,
+      1.25
+    ],
+    "pinnacle_total_line": 3.25,
+    "totals": [
+      {
+        "line": 1.5,
+        "over": {
+          "p": 0.8584,
+          "fair": "-606"
+        },
+        "under": {
+          "p": 0.1416,
+          "fair": "+606"
+        }
+      },
+      {
+        "line": 2.5,
+        "over": {
+          "p": 0.6615,
+          "fair": "-195",
+          "us": {
+            "price": 1.51,
+            "american": "-196",
+            "book": "Bally Bet"
+          },
+          "edge": -0.0011
+        },
+        "under": {
+          "p": 0.3385,
+          "fair": "+195",
+          "us": {
+            "price": 2.48,
+            "american": "+148",
+            "book": "Bally Bet"
+          },
+          "edge": -0.1606
+        }
+      },
+      {
+        "line": 3.5,
+        "over": {
+          "p": 0.4431,
+          "fair": "+126",
+          "us": {
+            "price": 2.28,
+            "american": "+128",
+            "book": "BetRivers"
+          },
+          "edge": 0.0103
+        },
+        "under": {
+          "p": 0.5569,
+          "fair": "-126",
+          "us": {
+            "price": 1.69,
+            "american": "-145",
+            "book": "MGM"
+          },
+          "edge": -0.0588
+        }
+      }
+    ],
+    "btts": {
+      "yes": {
+        "p": 0.6348,
+        "fair": "-174"
+      },
+      "no": {
+        "p": 0.3652,
+        "fair": "+174"
+      }
+    },
+    "handicaps": [
+      {
+        "line": -1.5,
+        "home": {
+          "p": 0.3598,
+          "fair": "+178"
+        },
+        "away": {
+          "p": 0.6402,
+          "fair": "-178"
+        }
+      },
+      {
+        "line": -0.5,
+        "home": {
+          "p": 0.5777,
+          "fair": "-137"
+        },
+        "away": {
+          "p": 0.4223,
+          "fair": "+137"
+        }
+      },
+      {
+        "line": 0.5,
+        "home": {
+          "p": 0.7905,
+          "fair": "-377"
+        },
+        "away": {
+          "p": 0.2095,
+          "fair": "+377"
+        }
+      },
+      {
+        "line": 1.5,
+        "home": {
+          "p": 0.9144,
+          "fair": "-1069"
+        },
+        "away": {
+          "p": 0.0856,
+          "fair": "+1069"
+        }
+      }
+    ],
+    "scores": [
+      {
+        "score": "2-1",
+        "p": 0.0964
+      },
+      {
+        "score": "1-1",
+        "p": 0.0937
+      },
+      {
+        "score": "2-0",
+        "p": 0.0773
+      },
+      {
+        "score": "3-1",
+        "p": 0.0694
+      }
+    ],
+    "updated": "2026-12-12T09:23:23Z"
+  },
+  {
+    "id": "8355d2b362515c39c6512b7ae68a9ee1",
+    "comp": "LIGUE1",
+    "comp_name": "Ligue 1",
+    "kickoff": "2026-12-12T16:15:00Z",
+    "home": "Paris Saint Germain",
+    "away": "Paris FC",
+    "source": "Pinnacle",
+    "result": {
+      "home": {
+        "p": 0.6513,
+        "fair": "-187",
+        "us": {
+          "price": 1.53,
+          "american": "-189",
+          "book": "MGM"
+        },
+        "edge": -0.0036
+      },
+      "draw": {
+        "p": 0.1921,
+        "fair": "+420",
+        "us": {
+          "price": 5.0,
+          "american": "+400",
+          "book": "Hard Rock"
+        },
+        "edge": -0.0393
+      },
+      "away": {
+        "p": 0.1566,
+        "fair": "+539",
+        "us": {
+          "price": 6.5,
+          "american": "+550",
+          "book": "Hard Rock"
+        },
+        "edge": 0.0179
+      }
+    },
+    "xg": [
+      2.33,
+      1.07
+    ],
+    "pinnacle_total_line": 3.25,
+    "totals": [
+      {
+        "line": 1.5,
+        "over": {
+          "p": 0.8581,
+          "fair": "-605"
+        },
+        "under": {
+          "p": 0.1419,
+          "fair": "+605"
+        }
+      },
+      {
+        "line": 2.5,
+        "over": {
+          "p": 0.6615,
+          "fair": "-195"
+        },
+        "under": {
+          "p": 0.3385,
+          "fair": "+195"
+        }
+      },
+      {
+        "line": 3.5,
+        "over": {
+          "p": 0.4431,
+          "fair": "+126",
+          "us": {
+            "price": 2.1,
+            "american": "+110",
+            "book": "betPARX"
+          },
+          "edge": -0.0695
+        },
+        "under": {
+          "p": 0.5569,
+          "fair": "-126",
+          "us": {
+            "price": 1.71,
+            "american": "-141",
+            "book": "betPARX"
+          },
+          "edge": -0.0477
+        }
+      }
+    ],
+    "btts": {
+      "yes": {
+        "p": 0.5984,
+        "fair": "-149"
+      },
+      "no": {
+        "p": 0.4016,
+        "fair": "+149"
+      }
+    },
+    "handicaps": [
+      {
+        "line": -1.5,
+        "home": {
+          "p": 0.4305,
+          "fair": "+132"
+        },
+        "away": {
+          "p": 0.5695,
+          "fair": "-132"
+        }
+      },
+      {
+        "line": -0.5,
+        "home": {
+          "p": 0.6506,
+          "fair": "-186"
+        },
+        "away": {
+          "p": 0.3494,
+          "fair": "+186"
+        }
+      },
+      {
+        "line": 0.5,
+        "home": {
+          "p": 0.844,
+          "fair": "-541"
+        },
+        "away": {
+          "p": 0.156,
+          "fair": "+541"
+        }
+      },
+      {
+        "line": 1.5,
+        "home": {
+          "p": 0.943,
+          "fair": "-1655"
+        },
+        "away": {
+          "p": 0.057,
+          "fair": "+1655"
+        }
+      }
+    ],
+    "scores": [
+      {
+        "score": "2-1",
+        "p": 0.0969
+      },
+      {
+        "score": "2-0",
+        "p": 0.0903
+      },
+      {
+        "score": "1-1",
+        "p": 0.0872
+      },
+      {
+        "score": "3-1",
+        "p": 0.0753
+      }
+    ],
+    "updated": "2026-12-12T09:23:23Z"
+  },
+  {
+    "id": "56d607f7a2c1f59158ac8ebddcad0d49",
+    "comp": "SERIEA",
+    "comp_name": "Serie A",
+    "kickoff": "2026-12-12T17:00:00Z",
+    "home": "Lecce",
+    "away": "Sassuolo",
+    "source": "Pinnacle",
+    "result": {
+      "home": {
+        "p": 0.3392,
+        "fair": "+195",
+        "us": {
+          "price": 2.75,
+          "american": "+175",
+          "book": "FanDuel"
+        },
+        "edge": -0.0672
+      },
+      "draw": {
+        "p": 0.2915,
+        "fair": "+243",
+        "us": {
+          "price": 3.4,
+          "american": "+240",
+          "book": "betPARX"
+        },
+        "edge": -0.0089
+      },
+      "away": {
+        "p": 0.3693,
+        "fair": "+171",
+        "us": {
+          "price": 2.6,
+          "american": "+160",
+          "book": "betPARX"
+        },
+        "edge": -0.0398
+      }
+    },
+    "xg": [
+      1.33,
+      1.4
+    ],
+    "pinnacle_total_line": 2.5,
+    "totals": [
+      {
+        "line": 1.5,
+        "over": {
+          "p": 0.7631,
+          "fair": "-322"
+        },
+        "under": {
+          "p": 0.2369,
+          "fair": "+322"
+        }
+      },
+      {
+        "line": 2.5,
+        "over": {
+          "p": 0.5141,
+          "fair": "-106",
+          "us": {
+            "price": 1.79,
+            "american": "-127",
+            "book": "betPARX"
+          },
+          "edge": -0.0798
+        },
+        "under": {
+          "p": 0.4859,
+          "fair": "+106",
+          "us": {
+            "price": 1.97,
+            "american": "-103",
+            "book": "betPARX"
+          },
+          "edge": -0.0427
+        }
+      },
+      {
+        "line": 3.5,
+        "over": {
+          "p": 0.2929,
+          "fair": "+241"
+        },
+        "under": {
+          "p": 0.7071,
+          "fair": "-241"
+        }
+      }
+    ],
+    "btts": {
+      "yes": {
+        "p": 0.5605,
+        "fair": "-128"
+      },
+      "no": {
+        "p": 0.4395,
+        "fair": "+128"
+      }
+    },
+    "handicaps": [
+      {
+        "line": -1.5,
+        "home": {
+          "p": 0.1597,
+          "fair": "+526"
+        },
+        "away": {
+          "p": 0.8403,
+          "fair": "-526"
+        }
+      },
+      {
+        "line": -0.5,
+        "home": {
+          "p": 0.3507,
+          "fair": "+185"
+        },
+        "away": {
+          "p": 0.6493,
+          "fair": "-185"
+        }
+      },
+      {
+        "line": 0.5,
+        "home": {
+          "p": 0.6192,
+          "fair": "-163"
+        },
+        "away": {
+          "p": 0.3808,
+          "fair": "+163"
+        }
+      },
+      {
+        "line": 1.5,
+        "home": {
+          "p": 0.8199,
+          "fair": "-455"
+        },
+        "away": {
+          "p": 0.1801,
+          "fair": "+455"
+        }
+      }
+    ],
+    "scores": [
+      {
+        "score": "1-1",
+        "p": 0.1275
+      },
+      {
+        "score": "0-1",
+        "p": 0.085
+      },
+      {
+        "score": "1-2",
+        "p": 0.0849
+      },
+      {
+        "score": "2-1",
+        "p": 0.0809
+      }
+    ],
+    "updated": "2026-12-12T09:23:23Z"
+  },
+  {
+    "id": "6f104e29ae14ebba34d3b1059afbb51b",
+    "comp": "EPL",
+    "comp_name": "Premier League",
+    "kickoff": "2026-12-12T17:30:00Z",
+    "home": "Manchester City",
+    "away": "Chelsea",
+    "source": "Pinnacle",
+    "result": {
+      "home": {
+        "p": 0.5996,
+        "fair": "-150",
+        "us": {
+          "price": 1.62,
+          "american": "-161",
+          "book": "theScore Bet"
+        },
+        "edge": -0.0286
+      },
+      "draw": {
+        "p": 0.2102,
+        "fair": "+376",
+        "us": {
+          "price": 4.6,
+          "american": "+360",
+          "book": "MGM"
+        },
+        "edge": -0.033
+      },
+      "away": {
+        "p": 0.1902,
+        "fair": "+426",
+        "us": {
+          "price": 5.1,
+          "american": "+410",
+          "book": "BetRivers"
+        },
+        "edge": -0.0301
+      }
+    },
+    "xg": [
+      2.21,
+      1.19
+    ],
+    "pinnacle_total_line": 3.25,
+    "totals": [
+      {
+        "line": 1.5,
+        "over": {
+          "p": 0.8583,
+          "fair": "-606"
+        },
+        "under": {
+          "p": 0.1417,
+          "fair": "+606"
+        }
+      },
+      {
+        "line": 2.5,
+        "over": {
+          "p": 0.6616,
+          "fair": "-195"
+        },
+        "under": {
+          "p": 0.3384,
+          "fair": "+195"
+        }
+      },
+      {
+        "line": 3.5,
+        "over": {
+          "p": 0.4431,
+          "fair": "+126",
+          "us": {
+            "price": 2.16,
+            "american": "+116",
+            "book": "BetRivers"
+          },
+          "edge": -0.0429
+        },
+        "under": {
+          "p": 0.5569,
+          "fair": "-126",
+          "us": {
+            "price": 1.69,
+            "american": "-145",
+            "book": "MGM"
+          },
+          "edge": -0.0588
+        }
+      }
+    ],
+    "btts": {
+      "yes": {
+        "p": 0.6247,
+        "fair": "-166"
+      },
+      "no": {
+        "p": 0.3753,
+        "fair": "+166"
+      }
+    },
+    "handicaps": [
+      {
+        "line": -1.5,
+        "home": {
+          "p": 0.3818,
+          "fair": "+162"
+        },
+        "away": {
+          "p": 0.6182,
+          "fair": "-162"
+        }
+      },
+      {
+        "line": -0.5,
+        "home": {
+          "p": 0.6011,
+          "fair": "-151"
+        },
+        "away": {
+          "p": 0.3989,
+          "fair": "+151"
+        }
+      },
+      {
+        "line": 0.5,
+        "home": {
+          "p": 0.8083,
+          "fair": "-422"
+        },
+        "away": {
+          "p": 0.1917,
+          "fair": "+422"
+        }
+      },
+      {
+        "line": 1.5,
+        "home": {
+          "p": 0.9243,
+          "fair": "-1221"
+        },
+        "away": {
+          "p": 0.0757,
+          "fair": "+1221"
+        }
+      }
+    ],
+    "scores": [
+      {
+        "score": "2-1",
+        "p": 0.0969
+      },
+      {
+        "score": "1-1",
+        "p": 0.0919
+      },
+      {
+        "score": "2-0",
+        "p": 0.0813
+      },
+      {
+        "score": "3-1",
+        "p": 0.0716
+      }
+    ],
+    "updated": "2026-12-12T09:23:23Z"
+  },
+  {
+    "id": "a0779dbc294bff027431b9ab20c1ef45",
+    "comp": "LALIGA",
+    "comp_name": "La Liga",
+    "kickoff": "2026-12-12T17:30:00Z",
+    "home": "Málaga",
+    "away": "Barcelona",
+    "source": "Pinnacle",
+    "result": {
+      "home": {
+        "p": 0.0604,
+        "fair": "+1556",
+        "us": {
+          "price": 14.0,
+          "american": "+1300",
+          "book": "FanDuel"
+        },
+        "edge": -0.1546
+      },
+      "draw": {
+        "p": 0.0939,
+        "fair": "+965",
+        "us": {
+          "price": 9.0,
+          "american": "+800",
+          "book": "FanDuel"
+        },
+        "edge": -0.1548
+      },
+      "away": {
+        "p": 0.8457,
+        "fair": "-548",
+        "us": {
+          "price": 1.19,
+          "american": "-526",
+          "book": "MGM"
+        },
+        "edge": 0.0064
+      }
+    },
+    "xg": [
+      0.86,
+      3.37
+    ],
+    "pinnacle_total_line": 4.0,
+    "totals": [
+      {
+        "line": 1.5,
+        "over": {
+          "p": 0.9259,
+          "fair": "-1249"
+        },
+        "under": {
+          "p": 0.0741,
+          "fair": "+1249"
+        }
+      },
+      {
+        "line": 2.5,
+        "over": {
+          "p": 0.7934,
+          "fair": "-384"
+        },
+        "under": {
+          "p": 0.2066,
+          "fair": "+384"
+        }
+      },
+      {
+        "line": 3.5,
+        "over": {
+          "p": 0.6096,
+          "fair": "-156",
+          "us": {
+            "price": 1.54,
+            "american": "-185",
+            "book": "betPARX"
+          },
+          "edge": -0.0612
+        },
+        "under": {
+          "p": 0.3904,
+          "fair": "+156",
+          "us": {
+            "price": 2.4,
+            "american": "+140",
+            "book": "betPARX"
+          },
+          "edge": -0.063
+        }
+      }
+    ],
+    "btts": {
+      "yes": {
+        "p": 0.5574,
+        "fair": "-126"
+      },
+      "no": {
+        "p": 0.4426,
+        "fair": "+126"
+      }
+    },
+    "handicaps": [
+      {
+        "line": -1.5,
+        "home": {
+          "p": 0.0164,
+          "fair": "+5999"
+        },
+        "away": {
+          "p": 0.9836,
+          "fair": "-5999"
+        }
+      },
+      {
+        "line": -0.5,
+        "home": {
+          "p": 0.0559,
+          "fair": "+1690"
+        },
+        "away": {
+          "p": 0.9441,
+          "fair": "-1690"
+        }
+      },
+      {
+        "line": 0.5,
+        "home": {
+          "p": 0.1588,
+          "fair": "+530"
+        },
+        "away": {
+          "p": 0.8412,
+          "fair": "-530"
+        }
+      },
+      {
+        "line": 1.5,
+        "home": {
+          "p": 0.3206,
+          "fair": "+212"
+        },
+        "away": {
+          "p": 0.6794,
+          "fair": "-212"
+        }
+      }
+    ],
+    "scores": [
+      {
+        "score": "0-3",
+        "p": 0.0933
+      },
+      {
+        "score": "0-2",
+        "p": 0.0829
+      },
+      {
+        "score": "1-3",
+        "p": 0.0798
+      },
+      {
+        "score": "0-4",
+        "p": 0.0786
+      }
+    ],
+    "updated": "2026-12-12T09:23:23Z"
+  },
+  {
+    "id": "0ee7d2de961840b4b4d87dbb1ba3655f",
+    "comp": "BUNDESLIGA",
+    "comp_name": "Bundesliga",
+    "kickoff": "2026-12-12T17:30:00Z",
+    "home": "Borussia Monchengladbach",
+    "away": "Eintracht Frankfurt",
+    "source": "Pinnacle",
+    "result": {
+      "home": {
+        "p": 0.3201,
+        "fair": "+212",
+        "us": {
+          "price": 2.95,
+          "american": "+195",
+          "book": "FanDuel"
+        },
+        "edge": -0.0558
+      },
+      "draw": {
+        "p": 0.2383,
+        "fair": "+320",
+        "us": {
+          "price": 3.9,
+          "american": "+290",
+          "book": "MGM"
+        },
+        "edge": -0.0705
+      },
+      "away": {
+        "p": 0.4416,
+        "fair": "+126",
+        "us": {
+          "price": 2.25,
+          "american": "+125",
+          "book": "MGM"
+        },
+        "edge": -0.0064
+      }
+    },
+    "xg": [
+      1.65,
+      1.95
+    ],
+    "pinnacle_total_line": 3.25,
+    "totals": [
+      {
+        "line": 1.5,
+        "over": {
+          "p": 0.8786,
+          "fair": "-724"
+        },
+        "under": {
+          "p": 0.1214,
+          "fair": "+724"
+        }
+      },
+      {
+        "line": 2.5,
+        "over": {
+          "p": 0.6971,
+          "fair": "-230"
+        },
+        "under": {
+          "p": 0.3029,
+          "fair": "+230"
+        }
+      },
+      {
+        "line": 3.5,
+        "over": {
+          "p": 0.4846,
+          "fair": "+106",
+          "us": {
+            "price": 2.0,
+            "american": "+100",
+            "book": "BetRivers"
+          },
+          "edge": -0.0308
+        },
+        "under": {
+          "p": 0.5154,
+          "fair": "-106",
+          "us": {
+            "price": 1.8,
+            "american": "-125",
+            "book": "MGM"
+          },
+          "edge": -0.0723
+        }
+      }
+    ],
+    "btts": {
+      "yes": {
+        "p": 0.6972,
+        "fair": "-230"
+      },
+      "no": {
+        "p": 0.3028,
+        "fair": "+230"
+      }
+    },
+    "handicaps": [
+      {
+        "line": -1.5,
+        "home": {
+          "p": 0.162,
+          "fair": "+517"
+        },
+        "away": {
+          "p": 0.838,
+          "fair": "-517"
+        }
+      },
+      {
+        "line": -0.5,
+        "home": {
+          "p": 0.3263,
+          "fair": "+206"
+        },
+        "away": {
+          "p": 0.6737,
+          "fair": "-206"
+        }
+      },
+      {
+        "line": 0.5,
+        "home": {
+          "p": 0.5522,
+          "fair": "-123"
+        },
+        "away": {
+          "p": 0.4478,
+          "fair": "+123"
+        }
+      },
+      {
+        "line": 1.5,
+        "home": {
+          "p": 0.7473,
+          "fair": "-296"
+        },
+        "away": {
+          "p": 0.2527,
+          "fair": "+296"
+        }
+      }
+    ],
+    "scores": [
+      {
+        "score": "1-1",
+        "p": 0.0923
+      },
+      {
+        "score": "1-2",
+        "p": 0.0857
+      },
+      {
+        "score": "2-1",
+        "p": 0.0725
+      },
+      {
+        "score": "2-2",
+        "p": 0.0707
+      }
+    ],
+    "updated": "2026-12-12T09:23:23Z"
+  },
+  {
+    "id": "2b8890e5bd604e0c0a81a306d2e26db5",
+    "comp": "SERIEA",
+    "comp_name": "Serie A",
+    "kickoff": "2026-12-12T19:45:00Z",
+    "home": "Como",
+    "away": "Bologna",
+    "source": "Pinnacle",
+    "result": {
+      "home": {
+        "p": 0.6189,
+        "fair": "-162",
+        "us": {
+          "price": 1.62,
+          "american": "-161",
+          "book": "MGM"
+        },
+        "edge": 0.0027
+      },
+      "draw": {
+        "p": 0.2294,
+        "fair": "+336",
+        "us": {
+          "price": 4.0,
+          "american": "+300",
+          "book": "BetRivers"
+        },
+        "edge": -0.0824
+      },
+      "away": {
+        "p": 0.1517,
+        "fair": "+559",
+        "us": {
+          "price": 5.9,
+          "american": "+490",
+          "book": "FanDuel"
+        },
+        "edge": -0.1051
+      }
+    },
+    "xg": [
+      1.99,
+      0.9
+    ],
+    "pinnacle_total_line": 2.75,
+    "totals": [
+      {
+        "line": 1.5,
+        "over": {
+          "p": 0.7885,
+          "fair": "-373"
+        },
+        "under": {
+          "p": 0.2115,
+          "fair": "+373"
+        }
+      },
+      {
+        "line": 2.5,
+        "over": {
+          "p": 0.5513,
+          "fair": "-123",
+          "us": {
+            "price": 1.73,
+            "american": "-137",
+            "book": "BetRivers"
+          },
+          "edge": -0.0462
+        },
+        "under": {
+          "p": 0.4487,
+          "fair": "+123",
+          "us": {
+            "price": 2.06,
+            "american": "+106",
+            "book": "BetRivers"
+          },
+          "edge": -0.0758
+        }
+      },
+      {
+        "line": 3.5,
+        "over": {
+          "p": 0.3278,
+          "fair": "+205"
+        },
+        "under": {
+          "p": 0.6722,
+          "fair": "-205"
+        }
+      }
+    ],
+    "btts": {
+      "yes": {
+        "p": 0.5162,
+        "fair": "-107"
+      },
+      "no": {
+        "p": 0.4838,
+        "fair": "+107"
+      }
+    },
+    "handicaps": [
+      {
+        "line": -1.5,
+        "home": {
+          "p": 0.3848,
+          "fair": "+160"
+        },
+        "away": {
+          "p": 0.6152,
+          "fair": "-160"
+        }
+      },
+      {
+        "line": -0.5,
+        "home": {
+          "p": 0.624,
+          "fair": "-166"
+        },
+        "away": {
+          "p": 0.376,
+          "fair": "+166"
+        }
+      },
+      {
+        "line": 0.5,
+        "home": {
+          "p": 0.8432,
+          "fair": "-538"
+        },
+        "away": {
+          "p": 0.1568,
+          "fair": "+538"
+        }
+      },
+      {
+        "line": 1.5,
+        "home": {
+          "p": 0.9482,
+          "fair": "-1829"
+        },
+        "away": {
+          "p": 0.0518,
+          "fair": "+1829"
+        }
+      }
+    ],
+    "scores": [
+      {
+        "score": "2-0",
+        "p": 0.1104
+      },
+      {
+        "score": "1-0",
+        "p": 0.1059
+      },
+      {
+        "score": "1-1",
+        "p": 0.1044
+      },
+      {
+        "score": "2-1",
+        "p": 0.099
+      }
+    ],
+    "updated": "2026-12-12T09:23:23Z"
+  },
+  {
+    "id": "937d5d2a271843f9e36240ad5adde19d",
+    "comp": "LIGUE1",
+    "comp_name": "Ligue 1",
+    "kickoff": "2026-12-12T19:45:00Z",
+    "home": "Angers",
+    "away": "Strasbourg",
+    "source": "Pinnacle",
+    "result": {
+      "home": {
+        "p": 0.244,
+        "fair": "+310",
+        "us": {
+          "price": 3.85,
+          "american": "+285",
+          "book": "BetRivers"
+        },
+        "edge": -0.0606
+      },
+      "draw": {
+        "p": 0.2568,
+        "fair": "+289",
+        "us": {
+          "price": 3.75,
+          "american": "+275",
+          "book": "DK"
+        },
+        "edge": -0.0368
+      },
+      "away": {
+        "p": 0.4991,
+        "fair": "+100",
+        "us": {
+          "price": 1.95,
+          "american": "-105",
+          "book": "DK"
+        },
+        "edge": -0.0267
+      }
+    },
+    "xg": [
+      1.18,
+      1.77
+    ],
+    "pinnacle_total_line": 2.75,
+    "totals": [
+      {
+        "line": 1.5,
+        "over": {
+          "p": 0.7992,
+          "fair": "-398"
+        },
+        "under": {
+          "p": 0.2008,
+          "fair": "+398"
+        }
+      },
+      {
+        "line": 2.5,
+        "over": {
+          "p": 0.5663,
+          "fair": "-131",
+          "us": {
+            "price": 1.64,
+            "american": "-156",
+            "book": "BetRivers"
+          },
+          "edge": -0.0713
+        },
+        "under": {
+          "p": 0.4337,
+          "fair": "+131",
+          "us": {
+            "price": 2.2,
+            "american": "+120",
+            "book": "BetRivers"
+          },
+          "edge": -0.0458
+        }
+      },
+      {
+        "line": 3.5,
+        "over": {
+          "p": 0.3423,
+          "fair": "+192"
+        },
+        "under": {
+          "p": 0.6577,
+          "fair": "-192"
+        }
+      }
+    ],
+    "btts": {
+      "yes": {
+        "p": 0.5812,
+        "fair": "-139"
+      },
+      "no": {
+        "p": 0.4188,
+        "fair": "+139"
+      }
+    },
+    "handicaps": [
+      {
+        "line": -1.5,
+        "home": {
+          "p": 0.1019,
+          "fair": "+881"
+        },
+        "away": {
+          "p": 0.8981,
+          "fair": "-881"
+        }
+      },
+      {
+        "line": -0.5,
+        "home": {
+          "p": 0.25,
+          "fair": "+300"
+        },
+        "away": {
+          "p": 0.75,
+          "fair": "-300"
+        }
+      },
+      {
+        "line": 0.5,
+        "home": {
+          "p": 0.4949,
+          "fair": "+102"
+        },
+        "away": {
+          "p": 0.5051,
+          "fair": "-102"
+        }
+      },
+      {
+        "line": 1.5,
+        "home": {
+          "p": 0.7186,
+          "fair": "-255"
+        },
+        "away": {
+          "p": 0.2814,
+          "fair": "+255"
+        }
+      }
+    ],
+    "scores": [
+      {
+        "score": "1-1",
+        "p": 0.1148
+      },
+      {
+        "score": "1-2",
+        "p": 0.0967
+      },
+      {
+        "score": "0-1",
+        "p": 0.0868
+      },
+      {
+        "score": "0-2",
+        "p": 0.0816
+      }
+    ],
+    "updated": "2026-12-12T09:23:23Z"
+  },
+  {
+    "id": "a8e014bd2e0d084e5f8aacd32f7e046f",
+    "comp": "LIGUE1",
+    "comp_name": "Ligue 1",
+    "kickoff": "2026-12-12T19:45:00Z",
+    "home": "Brest",
+    "away": "Troyes",
+    "source": "Pinnacle",
+    "result": {
+      "home": {
+        "p": 0.5578,
+        "fair": "-126",
+        "us": {
+          "price": 1.74,
+          "american": "-135",
+          "book": "DK"
+        },
+        "edge": -0.0294
+      },
+      "draw": {
+        "p": 0.2408,
+        "fair": "+315",
+        "us": {
+          "price": 3.9,
+          "american": "+290",
+          "book": "DK"
+        },
+        "edge": -0.0609
+      },
+      "away": {
+        "p": 0.2014,
+        "fair": "+397",
+        "us": {
+          "price": 4.7,
+          "american": "+370",
+          "book": "FanDuel"
+        },
+        "edge": -0.0534
+      }
+    },
+    "xg": [
+      1.86,
+      1.04
+    ],
+    "pinnacle_total_line": 2.75,
+    "totals": [
+      {
+        "line": 1.5,
+        "over": {
+          "p": 0.7897,
+          "fair": "-375"
+        },
+        "under": {
+          "p": 0.2103,
+          "fair": "+375"
+        }
+      },
+      {
+        "line": 2.5,
+        "over": {
+          "p": 0.5525,
+          "fair": "-123",
+          "us": {
+            "price": 1.77,
+            "american": "-130",
+            "book": "BetRivers"
+          },
+          "edge": -0.0221
+        },
+        "under": {
+          "p": 0.4475,
+          "fair": "+123",
+          "us": {
+            "price": 2.0,
+            "american": "+100",
+            "book": "BetRivers"
+          },
+          "edge": -0.105
+        }
+      },
+      {
+        "line": 3.5,
+        "over": {
+          "p": 0.3289,
+          "fair": "+204"
+        },
+        "under": {
+          "p": 0.6711,
+          "fair": "-204"
+        }
+      }
+    ],
+    "btts": {
+      "yes": {
+        "p": 0.55,
+        "fair": "-122"
+      },
+      "no": {
+        "p": 0.45,
+        "fair": "+122"
+      }
+    },
+    "handicaps": [
+      {
+        "line": -1.5,
+        "home": {
+          "p": 0.3262,
+          "fair": "+207"
+        },
+        "away": {
+          "p": 0.6738,
+          "fair": "-207"
+        }
+      },
+      {
+        "line": -0.5,
+        "home": {
+          "p": 0.56,
+          "fair": "-127"
+        },
+        "away": {
+          "p": 0.44,
+          "fair": "+127"
+        }
+      },
+      {
+        "line": 0.5,
+        "home": {
+          "p": 0.7964,
+          "fair": "-391"
+        },
+        "away": {
+          "p": 0.2036,
+          "fair": "+391"
+        }
+      },
+      {
+        "line": 1.5,
+        "home": {
+          "p": 0.9247,
+          "fair": "-1229"
+        },
+        "away": {
+          "p": 0.0753,
+          "fair": "+1229"
+        }
+      }
+    ],
+    "scores": [
+      {
+        "score": "1-1",
+        "p": 0.112
+      },
+      {
+        "score": "2-1",
+        "p": 0.099
+      },
+      {
+        "score": "1-0",
+        "p": 0.0975
+      },
+      {
+        "score": "2-0",
+        "p": 0.0954
+      }
+    ],
+    "updated": "2026-12-12T09:23:23Z"
+  },
+  {
+    "id": "3a0779ac46ba3e73bb7dda80861e555d",
+    "comp": "LIGUE1",
+    "comp_name": "Ligue 1",
+    "kickoff": "2026-12-12T19:45:00Z",
+    "home": "Le Havre",
+    "away": "Le Mans FC",
+    "source": "Pinnacle",
+    "result": {
+      "home": {
+        "p": 0.3629,
+        "fair": "+176",
+        "us": {
+          "price": 2.65,
+          "american": "+165",
+          "book": "DK"
+        },
+        "edge": -0.0384
+      },
+      "draw": {
+        "p": 0.2902,
+        "fair": "+245",
+        "us": {
+          "price": 3.3,
+          "american": "+230",
+          "book": "DK"
+        },
+        "edge": -0.0422
+      },
+      "away": {
+        "p": 0.3469,
+        "fair": "+188",
+        "us": {
+          "price": 2.75,
+          "american": "+175",
+          "book": "DK"
+        },
+        "edge": -0.0461
+      }
+    },
+    "xg": [
+      1.33,
+      1.29
+    ],
+    "pinnacle_total_line": 2.5,
+    "totals": [
+      {
+        "line": 1.5,
+        "over": {
+          "p": 0.7422,
+          "fair": "-288"
+        },
+        "under": {
+          "p": 0.2578,
+          "fair": "+288"
+        }
+      },
+      {
+        "line": 2.5,
+        "over": {
+          "p": 0.4859,
+          "fair": "+106",
+          "us": {
+            "price": 1.91,
+            "american": "-110",
+            "book": "Bally Bet"
+          },
+          "edge": -0.072
+        },
+        "under": {
+          "p": 0.5141,
+          "fair": "-106",
+          "us": {
+            "price": 1.85,
+            "american": "-118",
+            "book": "Bally Bet"
+          },
+          "edge": -0.0488
+        }
+      },
+      {
+        "line": 3.5,
+        "over": {
+          "p": 0.2677,
+          "fair": "+274"
+        },
+        "under": {
+          "p": 0.7323,
+          "fair": "-274"
+        }
+      }
+    ],
+    "btts": {
+      "yes": {
+        "p": 0.5388,
+        "fair": "-117"
+      },
+      "no": {
+        "p": 0.4612,
+        "fair": "+117"
+      }
+    },
+    "handicaps": [
+      {
+        "line": -1.5,
+        "home": {
+          "p": 0.1696,
+          "fair": "+490"
+        },
+        "away": {
+          "p": 0.8304,
+          "fair": "-490"
+        }
+      },
+      {
+        "line": -0.5,
+        "home": {
+          "p": 0.3703,
+          "fair": "+170"
+        },
+        "away": {
+          "p": 0.6297,
+          "fair": "-170"
+        }
+      },
+      {
+        "line": 0.5,
+        "home": {
+          "p": 0.6457,
+          "fair": "-182"
+        },
+        "away": {
+          "p": 0.3543,
+          "fair": "+182"
+        }
+      },
+      {
+        "line": 1.5,
+        "home": {
+          "p": 0.841,
+          "fair": "-529"
+        },
+        "away": {
+          "p": 0.159,
+          "fair": "+529"
+        }
+      }
+    ],
+    "scores": [
+      {
+        "score": "1-1",
+        "p": 0.1313
+      },
+      {
+        "score": "1-0",
+        "p": 0.0905
+      },
+      {
+        "score": "0-1",
+        "p": 0.088
+      },
+      {
+        "score": "2-1",
+        "p": 0.0829
+      }
+    ],
+    "updated": "2026-12-12T09:23:23Z"
+  },
+  {
+    "id": "bec1ad503aced23244a12656112a1292",
+    "comp": "LIGUE1",
+    "comp_name": "Ligue 1",
+    "kickoff": "2026-12-12T19:45:00Z",
+    "home": "Nice",
+    "away": "RC Lens",
+    "source": "Pinnacle",
+    "result": {
+      "home": {
+        "p": 0.4078,
+        "fair": "+145",
+        "us": {
+          "price": 2.38,
+          "american": "+138",
+          "book": "MGM"
+        },
+        "edge": -0.0294
+      },
+      "draw": {
+        "p": 0.2615,
+        "fair": "+282",
+        "us": {
+          "price": 3.65,
+          "american": "+265",
+          "book": "DK"
+        },
+        "edge": -0.0455
+      },
+      "away": {
+        "p": 0.3307,
+        "fair": "+202",
+        "us": {
+          "price": 2.9,
+          "american": "+190",
+          "book": "DK"
+        },
+        "edge": -0.0411
+      }
+    },
+    "xg": [
+      1.64,
+      1.46
+    ],
+    "pinnacle_total_line": 3.0,
+    "totals": [
+      {
+        "line": 1.5,
+        "over": {
+          "p": 0.8201,
+          "fair": "-456"
+        },
+        "under": {
+          "p": 0.1799,
+          "fair": "+456"
+        }
+      },
+      {
+        "line": 2.5,
+        "over": {
+          "p": 0.5979,
+          "fair": "-149",
+          "us": {
+            "price": 1.57,
+            "american": "-175",
+            "book": "BetRivers"
+          },
+          "edge": -0.0613
+        },
+        "under": {
+          "p": 0.4021,
+          "fair": "+149",
+          "us": {
+            "price": 2.3,
+            "american": "+130",
+            "book": "BetRivers"
+          },
+          "edge": -0.0752
+        }
+      },
+      {
+        "line": 3.5,
+        "over": {
+          "p": 0.3742,
+          "fair": "+167"
+        },
+        "under": {
+          "p": 0.6258,
+          "fair": "-167"
+        }
+      }
+    ],
+    "btts": {
+      "yes": {
+        "p": 0.6236,
+        "fair": "-166"
+      },
+      "no": {
+        "p": 0.3764,
+        "fair": "+166"
+      }
+    },
+    "handicaps": [
+      {
+        "line": -1.5,
+        "home": {
+          "p": 0.2141,
+          "fair": "+367"
+        },
+        "away": {
+          "p": 0.7859,
+          "fair": "-367"
+        }
+      },
+      {
+        "line": -0.5,
+        "home": {
+          "p": 0.4143,
+          "fair": "+141"
+        },
+        "away": {
+          "p": 0.5857,
+          "fair": "-141"
+        }
+      },
+      {
+        "line": 0.5,
+        "home": {
+          "p": 0.6628,
+          "fair": "-197"
+        },
+        "away": {
+          "p": 0.3372,
+          "fair": "+197"
+        }
+      },
+      {
+        "line": 1.5,
+        "home": {
+          "p": 0.8406,
+          "fair": "-527"
+        },
+        "away": {
+          "p": 0.1594,
+          "fair": "+527"
+        }
+      }
+    ],
+    "scores": [
+      {
+        "score": "1-1",
+        "p": 0.1134
+      },
+      {
+        "score": "2-1",
+        "p": 0.0884
+      },
+      {
+        "score": "1-2",
+        "p": 0.0788
+      },
+      {
+        "score": "1-0",
+        "p": 0.0687
+      }
+    ],
+    "updated": "2026-12-12T09:23:23Z"
+  },
+  {
+    "id": "52a005e23716872fc40b6471bdfcc80f",
+    "comp": "LALIGA",
+    "comp_name": "La Liga",
+    "kickoff": "2026-12-12T20:00:00Z",
+    "home": "Real Betis",
+    "away": "Real Racing Club de Santander",
+    "source": "Pinnacle",
+    "result": {
+      "home": {
+        "p": 0.6602,
+        "fair": "-194",
+        "us": {
+          "price": 1.48,
+          "american": "-208",
+          "book": "DK"
+        },
+        "edge": -0.0229
+      },
+      "draw": {
+        "p": 0.1779,
+        "fair": "+462",
+        "us": {
+          "price": 5.25,
+          "american": "+425",
+          "book": "DK"
+        },
+        "edge": -0.0659
+      },
+      "away": {
+        "p": 0.1618,
+        "fair": "+518",
+        "us": {
+          "price": 6.0,
+          "american": "+500",
+          "book": "betPARX"
+        },
+        "edge": -0.0289
+      }
+    },
+    "xg": [
+      2.64,
+      1.28
+    ],
+    "pinnacle_total_line": 3.75,
+    "totals": [
+      {
+        "line": 1.5,
+        "over": {
+          "p": 0.9059,
+          "fair": "-963"
+        },
+        "under": {
+          "p": 0.0941,
+          "fair": "+963"
+        }
+      },
+      {
+        "line": 2.5,
+        "over": {
+          "p": 0.7502,
+          "fair": "-300"
+        },
+        "under": {
+          "p": 0.2498,
+          "fair": "+300"
+        }
+      },
+      {
+        "line": 3.5,
+        "over": {
+          "p": 0.5511,
+          "fair": "-123",
+          "us": {
+            "price": 1.76,
+            "american": "-132",
+            "book": "betPARX"
+          },
+          "edge": -0.03
+        },
+        "under": {
+          "p": 0.4489,
+          "fair": "+123",
+          "us": {
+            "price": 2.05,
+            "american": "+105",
+            "book": "MGM"
+          },
+          "edge": -0.0798
+        }
+      }
+    ],
+    "btts": {
+      "yes": {
+        "p": 0.6743,
+        "fair": "-207"
+      },
+      "no": {
+        "p": 0.3257,
+        "fair": "+207"
+      }
+    },
+    "handicaps": [
+      {
+        "line": -1.5,
+        "home": {
+          "p": 0.4568,
+          "fair": "+119"
+        },
+        "away": {
+          "p": 0.5432,
+          "fair": "-119"
+        }
+      },
+      {
+        "line": -0.5,
+        "home": {
+          "p": 0.6608,
+          "fair": "-195"
+        },
+        "away": {
+          "p": 0.3392,
+          "fair": "+195"
+        }
+      },
+      {
+        "line": 0.5,
+        "home": {
+          "p": 0.8376,
+          "fair": "-516"
+        },
+        "away": {
+          "p": 0.1624,
+          "fair": "+516"
+        }
+      },
+      {
+        "line": 1.5,
+        "home": {
+          "p": 0.9349,
+          "fair": "-1436"
+        },
+        "away": {
+          "p": 0.0651,
+          "fair": "+1436"
+        }
+      }
+    ],
+    "scores": [
+      {
+        "score": "2-1",
+        "p": 0.0885
+      },
+      {
+        "score": "3-1",
+        "p": 0.0779
+      },
+      {
+        "score": "1-1",
+        "p": 0.0704
+      },
+      {
+        "score": "2-0",
+        "p": 0.069
+      }
+    ],
+    "updated": "2026-12-12T09:23:23Z"
+  },
+  {
+    "id": "e13b3fcbc90c658c72551d15ac24dbff",
+    "comp": "SERIEA",
+    "comp_name": "Serie A",
+    "kickoff": "2026-12-13T11:30:00Z",
+    "home": "Lazio",
+    "away": "AS Roma",
+    "source": "Pinnacle",
+    "result": {
+      "home": {
+        "p": 0.2757,
+        "fair": "+263",
+        "us": {
+          "price": 3.5,
+          "american": "+250",
+          "book": "FanDuel"
+        },
+        "edge": -0.035
+      },
+      "draw": {
+        "p": 0.2648,
+        "fair": "+278",
+        "us": {
+          "price": 3.75,
+          "american": "+275",
+          "book": "Hard Rock"
+        },
+        "edge": -0.007
+      },
+      "away": {
+        "p": 0.4595,
+        "fair": "+118",
+        "us": {
+          "price": 2.05,
+          "american": "+105",
+          "book": "DK"
+        },
+        "edge": -0.0581
+      }
+    },
+    "xg": [
+      1.35,
+      1.78
+    ],
+    "pinnacle_total_line": 3.0,
+    "totals": [
+      {
+        "line": 1.5,
+        "over": {
+          "p": 0.8243,
+          "fair": "-469"
+        },
+        "under": {
+          "p": 0.1757,
+          "fair": "+469"
+        }
+      },
+      {
+        "line": 2.5,
+        "over": {
+          "p": 0.6047,
+          "fair": "-153",
+          "us": {
+            "price": 1.62,
+            "american": "-161",
+            "book": "BetRivers"
+          },
+          "edge": -0.0203
+        },
+        "under": {
+          "p": 0.3953,
+          "fair": "+153",
+          "us": {
+            "price": 2.25,
+            "american": "+125",
+            "book": "BetRivers"
+          },
+          "edge": -0.1107
+        }
+      },
+      {
+        "line": 3.5,
+        "over": {
+          "p": 0.3813,
+          "fair": "+162"
+        },
+        "under": {
+          "p": 0.6187,
+          "fair": "-162"
+        }
+      }
+    ],
+    "btts": {
+      "yes": {
+        "p": 0.6207,
+        "fair": "-164"
+      },
+      "no": {
+        "p": 0.3793,
+        "fair": "+164"
+      }
+    },
+    "handicaps": [
+      {
+        "line": -1.5,
+        "home": {
+          "p": 0.1274,
+          "fair": "+685"
+        },
+        "away": {
+          "p": 0.8726,
+          "fair": "-685"
+        }
+      },
+      {
+        "line": -0.5,
+        "home": {
+          "p": 0.287,
+          "fair": "+248"
+        },
+        "away": {
+          "p": 0.713,
+          "fair": "-248"
+        }
+      },
+      {
+        "line": 0.5,
+        "home": {
+          "p": 0.5292,
+          "fair": "-112"
+        },
+        "away": {
+          "p": 0.4708,
+          "fair": "+112"
+        }
+      },
+      {
+        "line": 1.5,
+        "home": {
+          "p": 0.7412,
+          "fair": "-286"
+        },
+        "away": {
+          "p": 0.2588,
+          "fair": "+286"
+        }
+      }
+    ],
+    "scores": [
+      {
+        "score": "1-1",
+        "p": 0.1104
+      },
+      {
+        "score": "1-2",
+        "p": 0.0935
+      },
+      {
+        "score": "0-1",
+        "p": 0.0727
+      },
+      {
+        "score": "2-1",
+        "p": 0.0709
+      }
+    ],
+    "updated": "2026-12-12T09:23:23Z"
+  },
+  {
+    "id": "6bcb14fbbc5d27f1c5554eacb02fb46e",
+    "comp": "LALIGA",
+    "comp_name": "La Liga",
+    "kickoff": "2026-12-13T13:00:00Z",
+    "home": "Atlético Madrid",
+    "away": "Valencia",
+    "source": "Pinnacle",
+    "result": {
+      "home": {
+        "p": 0.7416,
+        "fair": "-287",
+        "us": {
+          "price": 1.34,
+          "american": "-294",
+          "book": "MGM"
+        },
+        "edge": -0.0063
+      },
+      "draw": {
+        "p": 0.1625,
+        "fair": "+515",
+        "us": {
+          "price": 5.5,
+          "american": "+450",
+          "book": "DK"
+        },
+        "edge": -0.1063
+      },
+      "away": {
+        "p": 0.0959,
+        "fair": "+943",
+        "us": {
+          "price": 9.5,
+          "american": "+850",
+          "book": "BetRivers"
+        },
+        "edge": -0.0889
+      }
+    },
+    "xg": [
+      2.3,
+      0.68
+    ],
+    "pinnacle_total_line": 2.75,
+    "totals": [
+      {
+        "line": 1.5,
+        "over": {
+          "p": 0.8016,
+          "fair": "-404"
+        },
+        "under": {
+          "p": 0.1984,
+          "fair": "+404"
+        }
+      },
+      {
+        "line": 2.5,
+        "over": {
+          "p": 0.5719,
+          "fair": "-134",
+          "us": {
+            "price": 1.65,
+            "american": "-154",
+            "book": "MGM"
+          },
+          "edge": -0.0563
+        },
+        "under": {
+          "p": 0.4281,
+          "fair": "+134",
+          "us": {
+            "price": 2.25,
+            "american": "+125",
+            "book": "BetRivers"
+          },
+          "edge": -0.0369
+        }
+      },
+      {
+        "line": 3.5,
+        "over": {
+          "p": 0.3479,
+          "fair": "+187"
+        },
+        "under": {
+          "p": 0.6521,
+          "fair": "-187"
+        }
+      }
+    ],
+    "btts": {
+      "yes": {
+        "p": 0.4478,
+        "fair": "+123"
+      },
+      "no": {
+        "p": 0.5522,
+        "fair": "-123"
+      }
+    },
+    "handicaps": [
+      {
+        "line": -1.5,
+        "home": {
+          "p": 0.5037,
+          "fair": "-101"
+        },
+        "away": {
+          "p": 0.4963,
+          "fair": "+101"
+        }
+      },
+      {
+        "line": -0.5,
+        "home": {
+          "p": 0.7352,
+          "fair": "-278"
+        },
+        "away": {
+          "p": 0.2648,
+          "fair": "+278"
+        }
+      },
+      {
+        "line": 0.5,
+        "home": {
+          "p": 0.9105,
+          "fair": "-1018"
+        },
+        "away": {
+          "p": 0.0895,
+          "fair": "+1018"
+        }
+      },
+      {
+        "line": 1.5,
+        "home": {
+          "p": 0.9762,
+          "fair": "-4101"
+        },
+        "away": {
+          "p": 0.0238,
+          "fair": "+4101"
+        }
+      }
+    ],
+    "scores": [
+      {
+        "score": "2-0",
+        "p": 0.1344
+      },
+      {
+        "score": "1-0",
+        "p": 0.113
+      },
+      {
+        "score": "3-0",
+        "p": 0.103
+      },
+      {
+        "score": "2-1",
+        "p": 0.0914
+      }
+    ],
+    "updated": "2026-12-12T09:23:23Z"
+  },
+  {
+    "id": "2c8e89da011b4cea07b855999e1af51d",
+    "comp": "EPL",
+    "comp_name": "Premier League",
+    "kickoff": "2026-12-13T14:00:00Z",
+    "home": "Arsenal",
+    "away": "Bournemouth",
+    "source": "Pinnacle",
+    "result": {
+      "home": {
+        "p": 0.5958,
+        "fair": "-147",
+        "us": {
+          "price": 1.62,
+          "american": "-161",
+          "book": "FanDuel"
+        },
+        "edge": -0.0347
+      },
+      "draw": {
+        "p": 0.2296,
+        "fair": "+336",
+        "us": {
+          "price": 4.33,
+          "american": "+333",
+          "book": "MGM"
+        },
+        "edge": -0.0058
+      },
+      "away": {
+        "p": 0.1745,
+        "fair": "+473",
+        "us": {
+          "price": 5.5,
+          "american": "+450",
+          "book": "DK"
+        },
+        "edge": -0.04
+      }
+    },
+    "xg": [
+      1.9,
+      0.93
+    ],
+    "pinnacle_total_line": 2.75,
+    "totals": [
+      {
+        "line": 1.5,
+        "over": {
+          "p": 0.7791,
+          "fair": "-353"
+        },
+        "under": {
+          "p": 0.2209,
+          "fair": "+353"
+        }
+      },
+      {
+        "line": 2.5,
+        "over": {
+          "p": 0.5375,
+          "fair": "-116",
+          "us": {
+            "price": 1.8,
+            "american": "-125",
+            "book": "Bally Bet"
+          },
+          "edge": -0.0325
+        },
+        "under": {
+          "p": 0.4625,
+          "fair": "+116",
+          "us": {
+            "price": 2.0,
+            "american": "+100",
+            "book": "MGM"
+          },
+          "edge": -0.075
+        }
+      },
+      {
+        "line": 3.5,
+        "over": {
+          "p": 0.3146,
+          "fair": "+218"
+        },
+        "under": {
+          "p": 0.6854,
+          "fair": "-218"
+        }
+      }
+    ],
+    "btts": {
+      "yes": {
+        "p": 0.5201,
+        "fair": "-108"
+      },
+      "no": {
+        "p": 0.4799,
+        "fair": "+108"
+      }
+    },
+    "handicaps": [
+      {
+        "line": -1.5,
+        "home": {
+          "p": 0.3558,
+          "fair": "+181"
+        },
+        "away": {
+          "p": 0.6442,
+          "fair": "-181"
+        }
+      },
+      {
+        "line": -0.5,
+        "home": {
+          "p": 0.5957,
+          "fair": "-147"
+        },
+        "away": {
+          "p": 0.4043,
+          "fair": "+147"
+        }
+      },
+      {
+        "line": 0.5,
+        "home": {
+          "p": 0.8256,
+          "fair": "-474"
+        },
+        "away": {
+          "p": 0.1744,
+          "fair": "+474"
+        }
+      },
+      {
+        "line": 1.5,
+        "home": {
+          "p": 0.9404,
+          "fair": "-1579"
+        },
+        "away": {
+          "p": 0.0596,
+          "fair": "+1579"
+        }
+      }
+    ],
+    "scores": [
+      {
+        "score": "1-1",
+        "p": 0.1095
+      },
+      {
+        "score": "1-0",
+        "p": 0.1069
+      },
+      {
+        "score": "2-0",
+        "p": 0.1065
+      },
+      {
+        "score": "2-1",
+        "p": 0.0991
+      }
+    ],
+    "updated": "2026-12-12T09:23:23Z"
+  },
+  {
+    "id": "4ca33aecfb8b326b3972b8d72f3ee179",
+    "comp": "EPL",
+    "comp_name": "Premier League",
+    "kickoff": "2026-12-13T14:00:00Z",
+    "home": "Brighton and Hove Albion",
+    "away": "Everton",
+    "source": "Pinnacle",
+    "result": {
+      "home": {
+        "p": 0.5771,
+        "fair": "-136",
+        "us": {
+          "price": 1.72,
+          "american": "-139",
+          "book": "Bally Bet"
+        },
+        "edge": -0.0074
+      },
+      "draw": {
+        "p": 0.2306,
+        "fair": "+334",
+        "us": {
+          "price": 4.2,
+          "american": "+320",
+          "book": "MGM"
+        },
+        "edge": -0.0314
+      },
+      "away": {
+        "p": 0.1923,
+        "fair": "+420",
+        "us": {
+          "price": 5.0,
+          "american": "+400",
+          "book": "Hard Rock"
+        },
+        "edge": -0.0385
+      }
+    },
+    "xg": [
+      1.92,
+      1.03
+    ],
+    "pinnacle_total_line": 2.75,
+    "totals": [
+      {
+        "line": 1.5,
+        "over": {
+          "p": 0.7982,
+          "fair": "-395"
+        },
+        "under": {
+          "p": 0.2018,
+          "fair": "+395"
+        }
+      },
+      {
+        "line": 2.5,
+        "over": {
+          "p": 0.5651,
+          "fair": "-130",
+          "us": {
+            "price": 1.73,
+            "american": "-137",
+            "book": "Bally Bet"
+          },
+          "edge": -0.0223
+        },
+        "under": {
+          "p": 0.4349,
+          "fair": "+130",
+          "us": {
+            "price": 2.1,
+            "american": "+110",
+            "book": "MGM"
+          },
+          "edge": -0.0868
+        }
+      },
+      {
+        "line": 3.5,
+        "over": {
+          "p": 0.3412,
+          "fair": "+193"
+        },
+        "under": {
+          "p": 0.6588,
+          "fair": "-193"
+        }
+      }
+    ],
+    "btts": {
+      "yes": {
+        "p": 0.553,
+        "fair": "-124"
+      },
+      "no": {
+        "p": 0.447,
+        "fair": "+124"
+      }
+    },
+    "handicaps": [
+      {
+        "line": -1.5,
+        "home": {
+          "p": 0.3439,
+          "fair": "+191"
+        },
+        "away": {
+          "p": 0.6561,
+          "fair": "-191"
+        }
+      },
+      {
+        "line": -0.5,
+        "home": {
+          "p": 0.5775,
+          "fair": "-137"
+        },
+        "away": {
+          "p": 0.4225,
+          "fair": "+137"
+        }
+      },
+      {
+        "line": 0.5,
+        "home": {
+          "p": 0.8073,
+          "fair": "-419"
+        },
+        "away": {
+          "p": 0.1927,
+          "fair": "+419"
+        }
+      },
+      {
+        "line": 1.5,
+        "home": {
+          "p": 0.9296,
+          "fair": "-1321"
+        },
+        "away": {
+          "p": 0.0704,
+          "fair": "+1321"
+        }
+      }
+    ],
+    "scores": [
+      {
+        "score": "1-1",
+        "p": 0.1086
+      },
+      {
+        "score": "2-1",
+        "p": 0.0994
+      },
+      {
+        "score": "2-0",
+        "p": 0.0968
+      },
+      {
+        "score": "1-0",
+        "p": 0.0956
+      }
+    ],
+    "updated": "2026-12-12T09:23:23Z"
+  },
+  {
+    "id": "34d1c7380c6c304f12e434c3c87e430f",
+    "comp": "EPL",
+    "comp_name": "Premier League",
+    "kickoff": "2026-12-13T14:00:00Z",
+    "home": "Sunderland",
+    "away": "Nottingham Forest",
+    "source": "Pinnacle",
+    "result": {
+      "home": {
+        "p": 0.2489,
+        "fair": "+302",
+        "us": {
+          "price": 3.8,
+          "american": "+280",
+          "book": "Bally Bet"
+        },
+        "edge": -0.0542
+      },
+      "draw": {
+        "p": 0.3029,
+        "fair": "+230",
+        "us": {
+          "price": 3.2,
+          "american": "+220",
+          "book": "Hard Rock"
+        },
+        "edge": -0.0308
+      },
+      "away": {
+        "p": 0.4482,
+        "fair": "+123",
+        "us": {
+          "price": 2.15,
+          "american": "+115",
+          "book": "DK"
+        },
+        "edge": -0.0363
+      }
+    },
+    "xg": [
+      0.92,
+      1.32
+    ],
+    "pinnacle_total_line": 2.0,
+    "totals": [
+      {
+        "line": 1.5,
+        "over": {
+          "p": 0.6628,
+          "fair": "-197"
+        },
+        "under": {
+          "p": 0.3372,
+          "fair": "+197"
+        }
+      },
+      {
+        "line": 2.5,
+        "over": {
+          "p": 0.3894,
+          "fair": "+157",
+          "us": {
+            "price": 2.33,
+            "american": "+133",
+            "book": "Bally Bet"
+          },
+          "edge": -0.0927
+        },
+        "under": {
+          "p": 0.6106,
+          "fair": "-157",
+          "us": {
+            "price": 1.6,
+            "american": "-167",
+            "book": "Bally Bet"
+          },
+          "edge": -0.023
+        }
+      },
+      {
+        "line": 3.5,
+        "over": {
+          "p": 0.1896,
+          "fair": "+427"
+        },
+        "under": {
+          "p": 0.8104,
+          "fair": "-427"
+        }
+      }
+    ],
+    "btts": {
+      "yes": {
+        "p": 0.4483,
+        "fair": "+123"
+      },
+      "no": {
+        "p": 0.5517,
+        "fair": "-123"
+      }
+    },
+    "handicaps": [
+      {
+        "line": -1.5,
+        "home": {
+          "p": 0.0897,
+          "fair": "+1015"
+        },
+        "away": {
+          "p": 0.9103,
+          "fair": "-1015"
+        }
+      },
+      {
+        "line": -0.5,
+        "home": {
+          "p": 0.2538,
+          "fair": "+294"
+        },
+        "away": {
+          "p": 0.7462,
+          "fair": "-294"
+        }
+      },
+      {
+        "line": 0.5,
+        "home": {
+          "p": 0.5469,
+          "fair": "-121"
+        },
+        "away": {
+          "p": 0.4531,
+          "fair": "+121"
+        }
+      },
+      {
+        "line": 1.5,
+        "home": {
+          "p": 0.7854,
+          "fair": "-366"
+        },
+        "away": {
+          "p": 0.2146,
+          "fair": "+366"
+        }
+      }
+    ],
+    "scores": [
+      {
+        "score": "1-1",
+        "p": 0.1356
+      },
+      {
+        "score": "0-1",
+        "p": 0.1337
+      },
+      {
+        "score": "0-0",
+        "p": 0.1124
+      },
+      {
+        "score": "0-2",
+        "p": 0.0928
+      }
+    ],
+    "updated": "2026-12-12T09:23:23Z"
+  },
+  {
+    "id": "a58eaac8980a07528ed33f8cca1c581b",
+    "comp": "SERIEA",
+    "comp_name": "Serie A",
+    "kickoff": "2026-12-13T14:00:00Z",
+    "home": "Inter Milan",
+    "away": "Torino",
+    "source": "Pinnacle",
+    "result": {
+      "home": {
+        "p": 0.7953,
+        "fair": "-389",
+        "us": {
+          "price": 1.27,
+          "american": "-370",
+          "book": "MGM"
+        },
+        "edge": 0.0101
+      },
+      "draw": {
+        "p": 0.1252,
+        "fair": "+698",
+        "us": {
+          "price": 7.0,
+          "american": "+600",
+          "book": "FanDuel"
+        },
+        "edge": -0.1233
+      },
+      "away": {
+        "p": 0.0794,
+        "fair": "+1159",
+        "us": {
+          "price": 11.0,
+          "american": "+1000",
+          "book": "Hard Rock"
+        },
+        "edge": -0.1264
+      }
+    },
+    "xg": [
+      2.79,
+      0.77
+    ],
+    "pinnacle_total_line": 3.25,
+    "totals": [
+      {
+        "line": 1.5,
+        "over": {
+          "p": 0.874,
+          "fair": "-694"
+        },
+        "under": {
+          "p": 0.126,
+          "fair": "+694"
+        }
+      },
+      {
+        "line": 2.5,
+        "over": {
+          "p": 0.6912,
+          "fair": "-224"
+        },
+        "under": {
+          "p": 0.3088,
+          "fair": "+224"
+        }
+      },
+      {
+        "line": 3.5,
+        "over": {
+          "p": 0.4776,
+          "fair": "+109",
+          "us": {
+            "price": 2.0,
+            "american": "+100",
+            "book": "betPARX"
+          },
+          "edge": -0.0448
+        },
+        "under": {
+          "p": 0.5224,
+          "fair": "-109",
+          "us": {
+            "price": 1.78,
+            "american": "-128",
+            "book": "betPARX"
+          },
+          "edge": -0.0701
+        }
+      }
+    ],
+    "btts": {
+      "yes": {
+        "p": 0.5084,
+        "fair": "-103"
+      },
+      "no": {
+        "p": 0.4916,
+        "fair": "+103"
+      }
+    },
+    "handicaps": [
+      {
+        "line": -1.5,
+        "home": {
+          "p": 0.5913,
+          "fair": "-145"
+        },
+        "away": {
+          "p": 0.4087,
+          "fair": "+145"
+        }
+      },
+      {
+        "line": -0.5,
+        "home": {
+          "p": 0.7893,
+          "fair": "-375"
+        },
+        "away": {
+          "p": 0.2107,
+          "fair": "+375"
+        }
+      },
+      {
+        "line": 0.5,
+        "home": {
+          "p": 0.9266,
+          "fair": "-1263"
+        },
+        "away": {
+          "p": 0.0734,
+          "fair": "+1263"
+        }
+      },
+      {
+        "line": 1.5,
+        "home": {
+          "p": 0.9792,
+          "fair": "-4710"
+        },
+        "away": {
+          "p": 0.0208,
+          "fair": "+4710"
+        }
+      }
+    ],
+    "scores": [
+      {
+        "score": "2-0",
+        "p": 0.1103
+      },
+      {
+        "score": "3-0",
+        "p": 0.1027
+      },
+      {
+        "score": "2-1",
+        "p": 0.0852
+      },
+      {
+        "score": "3-1",
+        "p": 0.0794
+      }
+    ],
+    "updated": "2026-12-12T09:23:23Z"
+  },
+  {
+    "id": "3403ebd7d24ba00a0205b0cca08611cf",
+    "comp": "LIGUE1",
+    "comp_name": "Ligue 1",
+    "kickoff": "2026-12-13T14:00:00Z",
+    "home": "Lorient",
+    "away": "Lille",
+    "source": "Pinnacle",
+    "result": {
+      "home": {
+        "p": 0.3156,
+        "fair": "+217",
+        "us": {
+          "price": 3.1,
+          "american": "+210",
+          "book": "Hard Rock"
+        },
+        "edge": -0.0216
+      },
+      "draw": {
+        "p": 0.3024,
+        "fair": "+231",
+        "us": {
+          "price": 3.2,
+          "american": "+220",
+          "book": "Hard Rock"
+        },
+        "edge": -0.0322
+      },
+      "away": {
+        "p": 0.382,
+        "fair": "+162",
+        "us": {
+          "price": 2.5,
+          "american": "+150",
+          "book": "DK"
+        },
+        "edge": -0.0451
+      }
+    },
+    "xg": [
+      1.07,
+      1.2
+    ],
+    "pinnacle_total_line": 2.25,
+    "totals": [
+      {
+        "line": 1.5,
+        "over": {
+          "p": 0.6682,
+          "fair": "-201"
+        },
+        "under": {
+          "p": 0.3318,
+          "fair": "+201"
+        }
+      },
+      {
+        "line": 2.5,
+        "over": {
+          "p": 0.3953,
+          "fair": "+153",
+          "us": {
+            "price": 2.38,
+            "american": "+138",
+            "book": "MGM"
+          },
+          "edge": -0.0591
+        },
+        "under": {
+          "p": 0.6047,
+          "fair": "-153",
+          "us": {
+            "price": 1.57,
+            "american": "-175",
+            "book": "BetRivers"
+          },
+          "edge": -0.0507
+        }
+      },
+      {
+        "line": 3.5,
+        "over": {
+          "p": 0.1941,
+          "fair": "+415"
+        },
+        "under": {
+          "p": 0.8059,
+          "fair": "-415"
+        }
+      }
+    ],
+    "btts": {
+      "yes": {
+        "p": 0.4651,
+        "fair": "+115"
+      },
+      "no": {
+        "p": 0.5349,
+        "fair": "-115"
+      }
+    },
+    "handicaps": [
+      {
+        "line": -1.5,
+        "home": {
+          "p": 0.1261,
+          "fair": "+693"
+        },
+        "away": {
+          "p": 0.8739,
+          "fair": "-693"
+        }
+      },
+      {
+        "line": -0.5,
+        "home": {
+          "p": 0.3176,
+          "fair": "+215"
+        },
+        "away": {
+          "p": 0.6824,
+          "fair": "-215"
+        }
+      },
+      {
+        "line": 0.5,
+        "home": {
+          "p": 0.6161,
+          "fair": "-160"
+        },
+        "away": {
+          "p": 0.3839,
+          "fair": "+160"
+        }
+      },
+      {
+        "line": 1.5,
+        "home": {
+          "p": 0.8324,
+          "fair": "-497"
+        },
+        "away": {
+          "p": 0.1676,
+          "fair": "+497"
+        }
+      }
+    ],
+    "scores": [
+      {
+        "score": "1-1",
+        "p": 0.1393
+      },
+      {
+        "score": "0-1",
+        "p": 0.1177
+      },
+      {
+        "score": "0-0",
+        "p": 0.1102
+      },
+      {
+        "score": "1-0",
+        "p": 0.1039
+      }
+    ],
+    "updated": "2026-12-12T09:23:23Z"
+  },
+  {
+    "id": "dba24353ff38d17b5b91f4394c6fbec9",
+    "comp": "BUNDESLIGA",
+    "comp_name": "Bundesliga",
+    "kickoff": "2026-12-13T14:30:00Z",
+    "home": "FSV Mainz 05",
+    "away": "SC Freiburg",
+    "source": "Pinnacle",
+    "result": {
+      "home": {
+        "p": 0.4011,
+        "fair": "+149",
+        "us": {
+          "price": 2.45,
+          "american": "+145",
+          "book": "MGM"
+        },
+        "edge": -0.0174
+      },
+      "draw": {
+        "p": 0.2646,
+        "fair": "+278",
+        "us": {
+          "price": 3.5,
+          "american": "+250",
+          "book": "MGM"
+        },
+        "edge": -0.0739
+      },
+      "away": {
+        "p": 0.3343,
+        "fair": "+199",
+        "us": {
+          "price": 2.8,
+          "american": "+180",
+          "book": "FanDuel"
+        },
+        "edge": -0.0639
+      }
+    },
+    "xg": [
+      1.52,
+      1.37
+    ],
+    "pinnacle_total_line": 2.75,
+    "totals": [
+      {
+        "line": 1.5,
+        "over": {
+          "p": 0.7909,
+          "fair": "-378"
+        },
+        "under": {
+          "p": 0.2091,
+          "fair": "+378"
+        }
+      },
+      {
+        "line": 2.5,
+        "over": {
+          "p": 0.5536,
+          "fair": "-124",
+          "us": {
+            "price": 1.69,
+            "american": "-145",
+            "book": "MGM"
+          },
+          "edge": -0.0644
+        },
+        "under": {
+          "p": 0.4464,
+          "fair": "+124",
+          "us": {
+            "price": 2.18,
+            "american": "+118",
+            "book": "betPARX"
+          },
+          "edge": -0.0269
+        }
+      },
+      {
+        "line": 3.5,
+        "over": {
+          "p": 0.33,
+          "fair": "+203"
+        },
+        "under": {
+          "p": 0.67,
+          "fair": "-203"
+        }
+      }
+    ],
+    "btts": {
+      "yes": {
+        "p": 0.59,
+        "fair": "-144"
+      },
+      "no": {
+        "p": 0.41,
+        "fair": "+144"
+      }
+    },
+    "handicaps": [
+      {
+        "line": -1.5,
+        "home": {
+          "p": 0.2012,
+          "fair": "+397"
+        },
+        "away": {
+          "p": 0.7988,
+          "fair": "-397"
+        }
+      },
+      {
+        "line": -0.5,
+        "home": {
+          "p": 0.404,
+          "fair": "+147"
+        },
+        "away": {
+          "p": 0.596,
+          "fair": "-147"
+        }
+      },
+      {
+        "line": 0.5,
+        "home": {
+          "p": 0.6627,
+          "fair": "-196"
+        },
+        "away": {
+          "p": 0.3373,
+          "fair": "+196"
+        }
+      },
+      {
+        "line": 1.5,
+        "home": {
+          "p": 0.8451,
+          "fair": "-545"
+        },
+        "away": {
+          "p": 0.1549,
+          "fair": "+545"
+        }
+      }
+    ],
+    "scores": [
+      {
+        "score": "1-1",
+        "p": 0.1212
+      },
+      {
+        "score": "2-1",
+        "p": 0.088
+      },
+      {
+        "score": "1-2",
+        "p": 0.0793
+      },
+      {
+        "score": "1-0",
+        "p": 0.0782
+      }
+    ],
+    "updated": "2026-12-12T09:23:23Z"
+  },
+  {
+    "id": "fa2083aa036ed501e5e8290041f38046",
+    "comp": "LALIGA",
+    "comp_name": "La Liga",
+    "kickoff": "2026-12-13T15:15:00Z",
+    "home": "Deportivo La Coruña",
+    "away": "Athletic Bilbao",
+    "source": "Pinnacle",
+    "result": {
+      "home": {
+        "p": 0.283,
+        "fair": "+253",
+        "us": {
+          "price": 3.4,
+          "american": "+240",
+          "book": "DK"
+        },
+        "edge": -0.0377
+      },
+      "draw": {
+        "p": 0.2747,
+        "fair": "+264",
+        "us": {
+          "price": 3.45,
+          "american": "+245",
+          "book": "DK"
+        },
+        "edge": -0.0522
+      },
+      "away": {
+        "p": 0.4422,
+        "fair": "+126",
+        "us": {
+          "price": 2.3,
+          "american": "+130",
+          "book": "Hard Rock"
+        },
+        "edge": 0.0171
+      }
+    },
+    "xg": [
+      1.15,
+      1.49
+    ],
+    "pinnacle_total_line": 2.5,
+    "totals": [
+      {
+        "line": 1.5,
+        "over": {
+          "p": 0.7459,
+          "fair": "-294"
+        },
+        "under": {
+          "p": 0.2541,
+          "fair": "+294"
+        }
+      },
+      {
+        "line": 2.5,
+        "over": {
+          "p": 0.491,
+          "fair": "+104",
+          "us": {
+            "price": 1.92,
+            "american": "-109",
+            "book": "BetRivers"
+          },
+          "edge": -0.0573
+        },
+        "under": {
+          "p": 0.509,
+          "fair": "-104",
+          "us": {
+            "price": 1.83,
+            "american": "-120",
+            "book": "BetRivers"
+          },
+          "edge": -0.0685
+        }
+      },
+      {
+        "line": 3.5,
+        "over": {
+          "p": 0.2722,
+          "fair": "+267"
+        },
+        "under": {
+          "p": 0.7278,
+          "fair": "-267"
+        }
+      }
+    ],
+    "btts": {
+      "yes": {
+        "p": 0.5348,
+        "fair": "-115"
+      },
+      "no": {
+        "p": 0.4652,
+        "fair": "+115"
+      }
+    },
+    "handicaps": [
+      {
+        "line": -1.5,
+        "home": {
+          "p": 0.1165,
+          "fair": "+758"
+        },
+        "away": {
+          "p": 0.8835,
+          "fair": "-758"
+        }
+      },
+      {
+        "line": -0.5,
+        "home": {
+          "p": 0.2857,
+          "fair": "+250"
+        },
+        "away": {
+          "p": 0.7143,
+          "fair": "-250"
+        }
+      },
+      {
+        "line": 0.5,
+        "home": {
+          "p": 0.5551,
+          "fair": "-125"
+        },
+        "away": {
+          "p": 0.4449,
+          "fair": "+125"
+        }
+      },
+      {
+        "line": 1.5,
+        "home": {
+          "p": 0.7768,
+          "fair": "-348"
+        },
+        "away": {
+          "p": 0.2232,
+          "fair": "+348"
+        }
+      }
+    ],
+    "scores": [
+      {
+        "score": "1-1",
+        "p": 0.1284
+      },
+      {
+        "score": "0-1",
+        "p": 0.1005
+      },
+      {
+        "score": "1-2",
+        "p": 0.0912
+      },
+      {
+        "score": "0-2",
+        "p": 0.0795
+      }
+    ],
+    "updated": "2026-12-12T09:23:23Z"
+  },
+  {
+    "id": "1500f530acbfb0418a5b192d23c0fb31",
+    "comp": "LIGUE1",
+    "comp_name": "Ligue 1",
+    "kickoff": "2026-12-13T16:15:00Z",
+    "home": "Rennes",
+    "away": "AS Monaco",
+    "source": "Pinnacle",
+    "result": {
+      "home": {
+        "p": 0.4136,
+        "fair": "+142",
+        "us": {
+          "price": 2.4,
+          "american": "+140",
+          "book": "MGM"
+        },
+        "edge": -0.0074
+      },
+      "draw": {
+        "p": 0.2541,
+        "fair": "+294",
+        "us": {
+          "price": 3.7,
+          "american": "+270",
+          "book": "DK"
+        },
+        "edge": -0.0597
+      },
+      "away": {
+        "p": 0.3323,
+        "fair": "+201",
+        "us": {
+          "price": 2.85,
+          "american": "+185",
+          "book": "DK"
+        },
+        "edge": -0.053
+      }
+    },
+    "xg": [
+      1.64,
+      1.45
+    ],
+    "pinnacle_total_line": 3.0,
+    "totals": [
+      {
+        "line": 1.5,
+        "over": {
+          "p": 0.8195,
+          "fair": "-454"
+        },
+        "under": {
+          "p": 0.1805,
+          "fair": "+454"
+        }
+      },
+      {
+        "line": 2.5,
+        "over": {
+          "p": 0.5969,
+          "fair": "-148",
+          "us": {
+            "price": 1.57,
+            "american": "-175",
+            "book": "BetRivers"
+          },
+          "edge": -0.0629
+        },
+        "under": {
+          "p": 0.4031,
+          "fair": "+148",
+          "us": {
+            "price": 2.3,
+            "american": "+130",
+            "book": "BetRivers"
+          },
+          "edge": -0.0729
+        }
+      },
+      {
+        "line": 3.5,
+        "over": {
+          "p": 0.3732,
+          "fair": "+168"
+        },
+        "under": {
+          "p": 0.6268,
+          "fair": "-168"
+        }
+      }
+    ],
+    "btts": {
+      "yes": {
+        "p": 0.6226,
+        "fair": "-165"
+      },
+      "no": {
+        "p": 0.3774,
+        "fair": "+165"
+      }
+    },
+    "handicaps": [
+      {
+        "line": -1.5,
+        "home": {
+          "p": 0.2155,
+          "fair": "+364"
+        },
+        "away": {
+          "p": 0.7845,
+          "fair": "-364"
+        }
+      },
+      {
+        "line": -0.5,
+        "home": {
+          "p": 0.4164,
+          "fair": "+140"
+        },
+        "away": {
+          "p": 0.5836,
+          "fair": "-140"
+        }
+      },
+      {
+        "line": 0.5,
+        "home": {
+          "p": 0.665,
+          "fair": "-198"
+        },
+        "away": {
+          "p": 0.335,
+          "fair": "+198"
+        }
+      },
+      {
+        "line": 1.5,
+        "home": {
+          "p": 0.8422,
+          "fair": "-534"
+        },
+        "away": {
+          "p": 0.1578,
+          "fair": "+534"
+        }
+      }
+    ],
+    "scores": [
+      {
+        "score": "1-1",
+        "p": 0.1136
+      },
+      {
+        "score": "2-1",
+        "p": 0.0887
+      },
+      {
+        "score": "1-2",
+        "p": 0.0785
+      },
+      {
+        "score": "1-0",
+        "p": 0.0691
+      }
+    ],
+    "updated": "2026-12-12T09:23:23Z"
+  },
+  {
+    "id": "df7807df6be2c01cc46b590122c1cd7c",
+    "comp": "EPL",
+    "comp_name": "Premier League",
+    "kickoff": "2026-12-13T16:30:00Z",
+    "home": "Coventry City",
+    "away": "Aston Villa",
+    "source": "Pinnacle",
+    "result": {
+      "home": {
+        "p": 0.2376,
+        "fair": "+321",
+        "us": {
+          "price": 3.8,
+          "american": "+280",
+          "book": "FanDuel"
+        },
+        "edge": -0.0971
+      },
+      "draw": {
+        "p": 0.2756,
+        "fair": "+263",
+        "us": {
+          "price": 3.75,
+          "american": "+275",
+          "book": "MGM"
+        },
+        "edge": 0.0335
+      },
+      "away": {
+        "p": 0.4868,
+        "fair": "+105",
+        "us": {
+          "price": 2.0,
+          "american": "+100",
+          "book": "DK"
+        },
+        "edge": -0.0264
+      }
+    },
+    "xg": [
+      1.24,
+      1.82
+    ],
+    "pinnacle_total_line": 2.75,
+    "totals": [
+      {
+        "line": 1.5,
+        "over": {
+          "p": 0.8142,
+          "fair": "-438"
+        },
+        "under": {
+          "p": 0.1858,
+          "fair": "+438"
+        }
+      },
+      {
+        "line": 2.5,
+        "over": {
+          "p": 0.5889,
+          "fair": "-143",
+          "us": {
+            "price": 1.62,
+            "american": "-161",
+            "book": "Bally Bet"
+          },
+          "edge": -0.046
+        },
+        "under": {
+          "p": 0.4111,
+          "fair": "+143",
+          "us": {
+            "price": 2.25,
+            "american": "+125",
+            "book": "Bally Bet"
+          },
+          "edge": -0.0751
+        }
+      },
+      {
+        "line": 3.5,
+        "over": {
+          "p": 0.365,
+          "fair": "+174"
+        },
+        "under": {
+          "p": 0.635,
+          "fair": "-174"
+        }
+      }
+    ],
+    "btts": {
+      "yes": {
+        "p": 0.5999,
+        "fair": "-150"
+      },
+      "no": {
+        "p": 0.4001,
+        "fair": "+150"
+      }
+    },
+    "handicaps": [
+      {
+        "line": -1.5,
+        "home": {
+          "p": 0.1067,
+          "fair": "+838"
+        },
+        "away": {
+          "p": 0.8933,
+          "fair": "-838"
+        }
+      },
+      {
+        "line": -0.5,
+        "home": {
+          "p": 0.2551,
+          "fair": "+292"
+        },
+        "away": {
+          "p": 0.7449,
+          "fair": "-292"
+        }
+      },
+      {
+        "line": 0.5,
+        "home": {
+          "p": 0.4957,
+          "fair": "+102"
+        },
+        "away": {
+          "p": 0.5043,
+          "fair": "-102"
+        }
+      },
+      {
+        "line": 1.5,
+        "home": {
+          "p": 0.716,
+          "fair": "-252"
+        },
+        "away": {
+          "p": 0.284,
+          "fair": "+252"
+        }
+      }
+    ],
+    "scores": [
+      {
+        "score": "1-1",
+        "p": 0.1113
+      },
+      {
+        "score": "1-2",
+        "p": 0.0963
+      },
+      {
+        "score": "0-1",
+        "p": 0.0803
+      },
+      {
+        "score": "0-2",
+        "p": 0.0778
+      }
+    ],
+    "updated": "2026-12-12T09:23:23Z"
+  },
+  {
+    "id": "5f1e91629baa58dae637cf7083427401",
+    "comp": "BUNDESLIGA",
+    "comp_name": "Bundesliga",
+    "kickoff": "2026-12-13T16:30:00Z",
+    "home": "TSG Hoffenheim",
+    "away": "Bayern Munich",
+    "source": "Pinnacle",
+    "result": {
+      "home": {
+        "p": 0.2481,
+        "fair": "+303",
+        "us": {
+          "price": 3.85,
+          "american": "+285",
+          "book": "Bally Bet"
+        },
+        "edge": -0.0449
+      },
+      "draw": {
+        "p": 0.2166,
+        "fair": "+362",
+        "us": {
+          "price": 4.25,
+          "american": "+325",
+          "book": "Bally Bet"
+        },
+        "edge": -0.0795
+      },
+      "away": {
+        "p": 0.5353,
+        "fair": "-115",
+        "us": {
+          "price": 1.83,
+          "american": "-120",
+          "book": "MGM"
+        },
+        "edge": -0.0204
+      }
+    },
+    "xg": [
+      1.52,
+      2.26
+    ],
+    "pinnacle_total_line": 3.75,
+    "totals": [
+      {
+        "line": 1.5,
+        "over": {
+          "p": 0.8951,
+          "fair": "-853"
+        },
+        "under": {
+          "p": 0.1049,
+          "fair": "+853"
+        }
+      },
+      {
+        "line": 2.5,
+        "over": {
+          "p": 0.7284,
+          "fair": "-268"
+        },
+        "under": {
+          "p": 0.2716,
+          "fair": "+268"
+        }
+      },
+      {
+        "line": 3.5,
+        "over": {
+          "p": 0.5231,
+          "fair": "-110",
+          "us": {
+            "price": 1.72,
+            "american": "-139",
+            "book": "Bally Bet"
+          },
+          "edge": -0.1003
+        },
+        "under": {
+          "p": 0.4769,
+          "fair": "+110",
+          "us": {
+            "price": 2.07,
+            "american": "+107",
+            "book": "Bally Bet"
+          },
+          "edge": -0.0128
+        }
+      }
+    ],
+    "btts": {
+      "yes": {
+        "p": 0.7042,
+        "fair": "-238"
+      },
+      "no": {
+        "p": 0.2958,
+        "fair": "+238"
+      }
+    },
+    "handicaps": [
+      {
+        "line": -1.5,
+        "home": {
+          "p": 0.116,
+          "fair": "+762"
+        },
+        "away": {
+          "p": 0.884,
+          "fair": "-762"
+        }
+      },
+      {
+        "line": -0.5,
+        "home": {
+          "p": 0.2522,
+          "fair": "+297"
+        },
+        "away": {
+          "p": 0.7478,
+          "fair": "-297"
+        }
+      },
+      {
+        "line": 0.5,
+        "home": {
+          "p": 0.4606,
+          "fair": "+117"
+        },
+        "away": {
+          "p": 0.5394,
+          "fair": "-117"
+        }
+      },
+      {
+        "line": 1.5,
+        "home": {
+          "p": 0.6648,
+          "fair": "-198"
+        },
+        "away": {
+          "p": 0.3352,
+          "fair": "+198"
+        }
+      }
+    ],
+    "scores": [
+      {
+        "score": "1-2",
+        "p": 0.0885
+      },
+      {
+        "score": "1-1",
+        "p": 0.0822
+      },
+      {
+        "score": "2-2",
+        "p": 0.0674
+      },
+      {
+        "score": "1-3",
+        "p": 0.0667
+      }
+    ],
+    "updated": "2026-12-12T09:23:23Z"
+  },
+  {
+    "id": "f6f4ca507cfce97686f1805091e6e4d2",
+    "comp": "SERIEA",
+    "comp_name": "Serie A",
+    "kickoff": "2026-12-13T17:00:00Z",
+    "home": "Parma",
+    "away": "Fiorentina",
+    "source": "Pinnacle",
+    "result": {
+      "home": {
+        "p": 0.1636,
+        "fair": "+511",
+        "us": {
+          "price": 5.7,
+          "american": "+470",
+          "book": "FanDuel"
+        },
+        "edge": -0.0677
+      },
+      "draw": {
+        "p": 0.2229,
+        "fair": "+349",
+        "us": {
+          "price": 4.2,
+          "american": "+320",
+          "book": "FanDuel"
+        },
+        "edge": -0.064
+      },
+      "away": {
+        "p": 0.6136,
+        "fair": "-159",
+        "us": {
+          "price": 1.59,
+          "american": "-169",
+          "book": "Hard Rock"
+        },
+        "edge": -0.0244
+      }
+    },
+    "xg": [
+      0.9,
+      1.95
+    ],
+    "pinnacle_total_line": 2.75,
+    "totals": [
+      {
+        "line": 1.5,
+        "over": {
+          "p": 0.783,
+          "fair": "-361"
+        },
+        "under": {
+          "p": 0.217,
+          "fair": "+361"
+        }
+      },
+      {
+        "line": 2.5,
+        "over": {
+          "p": 0.5432,
+          "fair": "-119",
+          "us": {
+            "price": 1.69,
+            "american": "-145",
+            "book": "MGM"
+          },
+          "edge": -0.0819
+        },
+        "under": {
+          "p": 0.4568,
+          "fair": "+119",
+          "us": {
+            "price": 2.18,
+            "american": "+118",
+            "book": "Bally Bet"
+          },
+          "edge": -0.0043
+        }
+      },
+      {
+        "line": 3.5,
+        "over": {
+          "p": 0.32,
+          "fair": "+212"
+        },
+        "under": {
+          "p": 0.68,
+          "fair": "-212"
+        }
+      }
+    ],
+    "btts": {
+      "yes": {
+        "p": 0.5155,
+        "fair": "-106"
+      },
+      "no": {
+        "p": 0.4845,
+        "fair": "+106"
+      }
+    },
+    "handicaps": [
+      {
+        "line": -1.5,
+        "home": {
+          "p": 0.0544,
+          "fair": "+1739"
+        },
+        "away": {
+          "p": 0.9456,
+          "fair": "-1739"
+        }
+      },
+      {
+        "line": -0.5,
+        "home": {
+          "p": 0.163,
+          "fair": "+513"
+        },
+        "away": {
+          "p": 0.837,
+          "fair": "-513"
+        }
+      },
+      {
+        "line": 0.5,
+        "home": {
+          "p": 0.387,
+          "fair": "+158"
+        },
+        "away": {
+          "p": 0.613,
+          "fair": "-158"
+        }
+      },
+      {
+        "line": 1.5,
+        "home": {
+          "p": 0.627,
+          "fair": "-168"
+        },
+        "away": {
+          "p": 0.373,
+          "fair": "+168"
+        }
+      }
+    ],
+    "scores": [
+      {
+        "score": "0-2",
+        "p": 0.1095
+      },
+      {
+        "score": "0-1",
+        "p": 0.1073
+      },
+      {
+        "score": "1-1",
+        "p": 0.1067
+      },
+      {
+        "score": "1-2",
+        "p": 0.099
+      }
+    ],
+    "updated": "2026-12-12T09:23:23Z"
+  },
+  {
+    "id": "b3903b03cf419718be3c7cdb35cc803d",
+    "comp": "LALIGA",
+    "comp_name": "La Liga",
+    "kickoff": "2026-12-13T17:30:00Z",
+    "home": "Real Sociedad",
+    "away": "Getafe",
+    "source": "Pinnacle",
+    "result": {
+      "home": {
+        "p": 0.6295,
+        "fair": "-170",
+        "us": {
+          "price": 1.57,
+          "american": "-175",
+          "book": "FanDuel"
+        },
+        "edge": -0.0116
+      },
+      "draw": {
+        "p": 0.216,
+        "fair": "+363",
+        "us": {
+          "price": 4.3,
+          "american": "+330",
+          "book": "DK"
+        },
+        "edge": -0.0711
+      },
+      "away": {
+        "p": 0.1544,
+        "fair": "+548",
+        "us": {
+          "price": 6.0,
+          "american": "+500",
+          "book": "FanDuel"
+        },
+        "edge": -0.0735
+      }
+    },
+    "xg": [
+      1.96,
+      0.85
+    ],
+    "pinnacle_total_line": 2.75,
+    "totals": [
+      {
+        "line": 1.5,
+        "over": {
+          "p": 0.7756,
+          "fair": "-346"
+        },
+        "under": {
+          "p": 0.2244,
+          "fair": "+346"
+        }
+      },
+      {
+        "line": 2.5,
+        "over": {
+          "p": 0.5329,
+          "fair": "-114",
+          "us": {
+            "price": 1.77,
+            "american": "-130",
+            "book": "Bally Bet"
+          },
+          "edge": -0.0568
+        },
+        "under": {
+          "p": 0.4671,
+          "fair": "+114",
+          "us": {
+            "price": 2.0,
+            "american": "+100",
+            "book": "Bally Bet"
+          },
+          "edge": -0.0657
+        }
+      },
+      {
+        "line": 3.5,
+        "over": {
+          "p": 0.3102,
+          "fair": "+222"
+        },
+        "under": {
+          "p": 0.6898,
+          "fair": "-222"
+        }
+      }
+    ],
+    "btts": {
+      "yes": {
+        "p": 0.4981,
+        "fair": "+101"
+      },
+      "no": {
+        "p": 0.5019,
+        "fair": "-101"
+      }
+    },
+    "handicaps": [
+      {
+        "line": -1.5,
+        "home": {
+          "p": 0.3842,
+          "fair": "+160"
+        },
+        "away": {
+          "p": 0.6158,
+          "fair": "-160"
+        }
+      },
+      {
+        "line": -0.5,
+        "home": {
+          "p": 0.6268,
+          "fair": "-168"
+        },
+        "away": {
+          "p": 0.3732,
+          "fair": "+168"
+        }
+      },
+      {
+        "line": 0.5,
+        "home": {
+          "p": 0.8483,
+          "fair": "-559"
+        },
+        "away": {
+          "p": 0.1517,
+          "fair": "+559"
+        }
+      },
+      {
+        "line": 1.5,
+        "home": {
+          "p": 0.9514,
+          "fair": "-1959"
+        },
+        "away": {
+          "p": 0.0486,
+          "fair": "+1959"
+        }
+      }
+    ],
+    "scores": [
+      {
+        "score": "2-0",
+        "p": 0.1152
+      },
+      {
+        "score": "1-0",
+        "p": 0.1127
+      },
+      {
+        "score": "1-1",
+        "p": 0.1056
+      },
+      {
+        "score": "2-1",
+        "p": 0.0984
+      }
+    ],
+    "updated": "2026-12-12T09:23:23Z"
+  },
+  {
+    "id": "142ab5c4e101ef1b5f5213d6d686ef2e",
+    "comp": "BUNDESLIGA",
+    "comp_name": "Bundesliga",
+    "kickoff": "2026-12-13T18:30:00Z",
+    "home": "Werder Bremen",
+    "away": "Bayer Leverkusen",
+    "source": "Pinnacle",
+    "result": {
+      "home": {
+        "p": 0.2545,
+        "fair": "+293",
+        "us": {
+          "price": 3.7,
+          "american": "+270",
+          "book": "FanDuel"
+        },
+        "edge": -0.0582
+      },
+      "draw": {
+        "p": 0.2239,
+        "fair": "+347",
+        "us": {
+          "price": 4.2,
+          "american": "+320",
+          "book": "MGM"
+        },
+        "edge": -0.0598
+      },
+      "away": {
+        "p": 0.5216,
+        "fair": "-109",
+        "us": {
+          "price": 1.83,
+          "american": "-120",
+          "book": "MGM"
+        },
+        "edge": -0.0455
+      }
+    },
+    "xg": [
+      1.48,
+      2.15
+    ],
+    "pinnacle_total_line": 3.5,
+    "totals": [
+      {
+        "line": 1.5,
+        "over": {
+          "p": 0.8814,
+          "fair": "-743"
+        },
+        "under": {
+          "p": 0.1186,
+          "fair": "+743"
+        }
+      },
+      {
+        "line": 2.5,
+        "over": {
+          "p": 0.7024,
+          "fair": "-236"
+        },
+        "under": {
+          "p": 0.2976,
+          "fair": "+236"
+        }
+      },
+      {
+        "line": 3.5,
+        "over": {
+          "p": 0.491,
+          "fair": "+104",
+          "us": {
+            "price": 1.94,
+            "american": "-106",
+            "book": "BetRivers"
+          },
+          "edge": -0.0475
+        },
+        "under": {
+          "p": 0.509,
+          "fair": "-104",
+          "us": {
+            "price": 1.83,
+            "american": "-120",
+            "book": "MGM"
+          },
+          "edge": -0.0685
+        }
+      }
+    ],
+    "btts": {
+      "yes": {
+        "p": 0.6864,
+        "fair": "-219"
+      },
+      "no": {
+        "p": 0.3136,
+        "fair": "+219"
+      }
+    },
+    "handicaps": [
+      {
+        "line": -1.5,
+        "home": {
+          "p": 0.118,
+          "fair": "+748"
+        },
+        "away": {
+          "p": 0.882,
+          "fair": "-748"
+        }
+      },
+      {
+        "line": -0.5,
+        "home": {
+          "p": 0.2587,
+          "fair": "+287"
+        },
+        "away": {
+          "p": 0.7413,
+          "fair": "-287"
+        }
+      },
+      {
+        "line": 0.5,
+        "home": {
+          "p": 0.4742,
+          "fair": "+111"
+        },
+        "away": {
+          "p": 0.5258,
+          "fair": "-111"
+        }
+      },
+      {
+        "line": 1.5,
+        "home": {
+          "p": 0.6809,
+          "fair": "-213"
+        },
+        "away": {
+          "p": 0.3191,
+          "fair": "+213"
+        }
+      }
+    ],
+    "scores": [
+      {
+        "score": "1-2",
+        "p": 0.0907
+      },
+      {
+        "score": "1-1",
+        "p": 0.0886
+      },
+      {
+        "score": "2-2",
+        "p": 0.0671
+      },
+      {
+        "score": "1-3",
+        "p": 0.0651
+      }
+    ],
+    "updated": "2026-12-12T09:23:23Z"
+  },
+  {
+    "id": "547d4be26857a5298eebdcb3e90b2ffa",
+    "comp": "EPL",
+    "comp_name": "Premier League",
+    "kickoff": "2026-12-13T19:00:00Z",
+    "home": "Crystal Palace",
+    "away": "Manchester United",
+    "source": "Pinnacle",
+    "result": {
+      "home": {
+        "p": 0.3103,
+        "fair": "+222",
+        "us": {
+          "price": 3.15,
+          "american": "+215",
+          "book": "DK"
+        },
+        "edge": -0.0227
+      },
+      "draw": {
+        "p": 0.2453,
+        "fair": "+308",
+        "us": {
+          "price": 3.9,
+          "american": "+290",
+          "book": "MGM"
+        },
+        "edge": -0.0432
+      },
+      "away": {
+        "p": 0.4444,
+        "fair": "+125",
+        "us": {
+          "price": 2.15,
+          "american": "+115",
+          "book": "FanDuel"
+        },
+        "edge": -0.0445
+      }
+    },
+    "xg": [
+      1.47,
+      1.78
+    ],
+    "pinnacle_total_line": 3.0,
+    "totals": [
+      {
+        "line": 1.5,
+        "over": {
+          "p": 0.8405,
+          "fair": "-527"
+        },
+        "under": {
+          "p": 0.1595,
+          "fair": "+527"
+        }
+      },
+      {
+        "line": 2.5,
+        "over": {
+          "p": 0.6309,
+          "fair": "-171",
+          "us": {
+            "price": 1.54,
+            "american": "-185",
+            "book": "betPARX"
+          },
+          "edge": -0.0285
+        },
+        "under": {
+          "p": 0.3691,
+          "fair": "+171",
+          "us": {
+            "price": 2.45,
+            "american": "+145",
+            "book": "betPARX"
+          },
+          "edge": -0.0956
+        }
+      },
+      {
+        "line": 3.5,
+        "over": {
+          "p": 0.4091,
+          "fair": "+144",
+          "us": {
+            "price": 2.35,
+            "american": "+135",
+            "book": "BetRivers"
+          },
+          "edge": -0.0387
+        },
+        "under": {
+          "p": 0.5909,
+          "fair": "-144",
+          "us": {
+            "price": 1.57,
+            "american": "-175",
+            "book": "BetRivers"
+          },
+          "edge": -0.0722
+        }
+      }
+    ],
+    "btts": {
+      "yes": {
+        "p": 0.6454,
+        "fair": "-182"
+      },
+      "no": {
+        "p": 0.3546,
+        "fair": "+182"
+      }
+    },
+    "handicaps": [
+      {
+        "line": -1.5,
+        "home": {
+          "p": 0.1467,
+          "fair": "+582"
+        },
+        "away": {
+          "p": 0.8533,
+          "fair": "-582"
+        }
+      },
+      {
+        "line": -0.5,
+        "home": {
+          "p": 0.3133,
+          "fair": "+219"
+        },
+        "away": {
+          "p": 0.6867,
+          "fair": "-219"
+        }
+      },
+      {
+        "line": 0.5,
+        "home": {
+          "p": 0.5526,
+          "fair": "-124"
+        },
+        "away": {
+          "p": 0.4474,
+          "fair": "+124"
+        }
+      },
+      {
+        "line": 1.5,
+        "home": {
+          "p": 0.7563,
+          "fair": "-310"
+        },
+        "away": {
+          "p": 0.2437,
+          "fair": "+310"
+        }
+      }
+    ],
+    "scores": [
+      {
+        "score": "1-1",
+        "p": 0.1064
+      },
+      {
+        "score": "1-2",
+        "p": 0.0904
+      },
+      {
+        "score": "2-1",
+        "p": 0.0743
+      },
+      {
+        "score": "2-2",
+        "p": 0.0663
+      }
+    ],
+    "updated": "2026-12-12T09:23:23Z"
+  },
+  {
+    "id": "39dfae8b536841370e74bd5579c9808b",
+    "comp": "SERIEA",
+    "comp_name": "Serie A",
+    "kickoff": "2026-12-13T19:45:00Z",
+    "home": "Napoli",
+    "away": "AC Milan",
+    "source": "Pinnacle",
+    "result": {
+      "home": {
+        "p": 0.4152,
+        "fair": "+141",
+        "us": {
+          "price": 2.3,
+          "american": "+130",
+          "book": "FanDuel"
+        },
+        "edge": -0.0451
+      },
+      "draw": {
+        "p": 0.2797,
+        "fair": "+258",
+        "us": {
+          "price": 3.5,
+          "american": "+250",
+          "book": "MGM"
+        },
+        "edge": -0.0211
+      },
+      "away": {
+        "p": 0.3051,
+        "fair": "+228",
+        "us": {
+          "price": 3.1,
+          "american": "+210",
+          "book": "FanDuel"
+        },
+        "edge": -0.0541
+      }
+    },
+    "xg": [
+      1.49,
+      1.25
+    ],
+    "pinnacle_total_line": 2.5,
+    "totals": [
+      {
+        "line": 1.5,
+        "over": {
+          "p": 0.7649,
+          "fair": "-325"
+        },
+        "under": {
+          "p": 0.2351,
+          "fair": "+325"
+        }
+      },
+      {
+        "line": 2.5,
+        "over": {
+          "p": 0.5167,
+          "fair": "-107",
+          "us": {
+            "price": 1.87,
+            "american": "-115",
+            "book": "BetRivers"
+          },
+          "edge": -0.0338
+        },
+        "under": {
+          "p": 0.4833,
+          "fair": "+107",
+          "us": {
+            "price": 1.95,
+            "american": "-105",
+            "book": "MGM"
+          },
+          "edge": -0.0576
+        }
+      },
+      {
+        "line": 3.5,
+        "over": {
+          "p": 0.2953,
+          "fair": "+239"
+        },
+        "under": {
+          "p": 0.7047,
+          "fair": "-239"
+        }
+      }
+    ],
+    "btts": {
+      "yes": {
+        "p": 0.5591,
+        "fair": "-127"
+      },
+      "no": {
+        "p": 0.4409,
+        "fair": "+127"
+      }
+    },
+    "handicaps": [
+      {
+        "line": -1.5,
+        "home": {
+          "p": 0.2098,
+          "fair": "+377"
+        },
+        "away": {
+          "p": 0.7902,
+          "fair": "-377"
+        }
+      },
+      {
+        "line": -0.5,
+        "home": {
+          "p": 0.4221,
+          "fair": "+137"
+        },
+        "away": {
+          "p": 0.5779,
+          "fair": "-137"
+        }
+      },
+      {
+        "line": 0.5,
+        "home": {
+          "p": 0.6879,
+          "fair": "-220"
+        },
+        "away": {
+          "p": 0.3121,
+          "fair": "+220"
+        }
+      },
+      {
+        "line": 1.5,
+        "home": {
+          "p": 0.865,
+          "fair": "-641"
+        },
+        "away": {
+          "p": 0.135,
+          "fair": "+641"
+        }
+      }
+    ],
+    "scores": [
+      {
+        "score": "1-1",
+        "p": 0.1262
+      },
+      {
+        "score": "1-0",
+        "p": 0.0901
+      },
+      {
+        "score": "2-1",
+        "p": 0.0896
+      },
+      {
+        "score": "1-2",
+        "p": 0.0752
+      }
+    ],
+    "updated": "2026-12-12T09:23:23Z"
+  },
+  {
+    "id": "db66ca98c55cc867b1bec7b9522dd070",
+    "comp": "LIGUE1",
+    "comp_name": "Ligue 1",
+    "kickoff": "2026-12-13T19:45:00Z",
+    "home": "Lyon",
+    "away": "Marseille",
+    "source": "Pinnacle",
+    "result": {
+      "home": {
+        "p": 0.4442,
+        "fair": "+125",
+        "us": {
+          "price": 2.2,
+          "american": "+120",
+          "book": "DK"
+        },
+        "edge": -0.0229
+      },
+      "draw": {
+        "p": 0.2738,
+        "fair": "+265",
+        "us": {
+          "price": 3.7,
+          "american": "+270",
+          "book": "MGM"
+        },
+        "edge": 0.0131
+      },
+      "away": {
+        "p": 0.282,
+        "fair": "+255",
+        "us": {
+          "price": 3.25,
+          "american": "+225",
+          "book": "BetRivers"
+        },
+        "edge": -0.0834
+      }
+    },
+    "xg": [
+      1.63,
+      1.27
     ],
     "pinnacle_total_line": 2.75,
     "totals": [
@@ -1754,21 +6470,21 @@
           "p": 0.5536,
           "fair": "-124",
           "us": {
-            "price": 1.71,
-            "american": "-141",
+            "price": 1.67,
+            "american": "-149",
             "book": "MGM"
           },
-          "edge": -0.0533
+          "edge": -0.0755
         },
         "under": {
           "p": 0.4464,
           "fair": "+124",
           "us": {
-            "price": 2.14,
-            "american": "+114",
-            "book": "Bally Bet"
+            "price": 2.17,
+            "american": "+117",
+            "book": "BetRivers"
           },
-          "edge": -0.0448
+          "edge": -0.0314
         }
       },
       {
@@ -1785,1703 +6501,11 @@
     ],
     "btts": {
       "yes": {
-        "p": 0.586,
-        "fair": "-142"
-      },
-      "no": {
-        "p": 0.414,
-        "fair": "+142"
-      }
-    },
-    "handicaps": [
-      {
-        "line": -1.5,
-        "home": {
-          "p": 0.134,
-          "fair": "+646"
-        },
-        "away": {
-          "p": 0.866,
-          "fair": "-646"
-        }
-      },
-      {
-        "line": -0.5,
-        "home": {
-          "p": 0.3049,
-          "fair": "+228"
-        },
-        "away": {
-          "p": 0.6951,
-          "fair": "-228"
-        }
-      },
-      {
-        "line": 0.5,
-        "home": {
-          "p": 0.5611,
-          "fair": "-128"
-        },
-        "away": {
-          "p": 0.4389,
-          "fair": "+128"
-        }
-      },
-      {
-        "line": 1.5,
-        "home": {
-          "p": 0.773,
-          "fair": "-340"
-        },
-        "away": {
-          "p": 0.227,
-          "fair": "+340"
-        }
-      }
-    ],
-    "scores": [
-      {
-        "score": "1-1",
-        "p": 0.1202
-      },
-      {
-        "score": "1-2",
-        "p": 0.0916
-      },
-      {
-        "score": "0-1",
-        "p": 0.0824
-      },
-      {
-        "score": "2-1",
-        "p": 0.0744
-      }
-    ],
-    "updated": "2026-12-11T17:58:23Z"
-  },
-  {
-    "id": "719efb642d4e7a8c77f8eb9bd37e0039",
-    "comp": "EPL",
-    "comp_name": "Premier League",
-    "kickoff": "2026-12-12T15:00:00Z",
-    "home": "Ipswich Town",
-    "away": "Newcastle United",
-    "source": "Pinnacle",
-    "result": {
-      "home": {
-        "p": 0.2529,
-        "fair": "+295",
-        "us": {
-          "price": 3.75,
-          "american": "+275",
-          "book": "Hard Rock"
-        },
-        "edge": -0.0517
-      },
-      "draw": {
-        "p": 0.2697,
-        "fair": "+271",
-        "us": {
-          "price": 3.75,
-          "american": "+275",
-          "book": "MGM"
-        },
-        "edge": 0.0113
-      },
-      "away": {
-        "p": 0.4775,
-        "fair": "+109",
-        "us": {
-          "price": 2.05,
-          "american": "+105",
-          "book": "FanDuel"
-        },
-        "edge": -0.0212
-      }
-    },
-    "xg": [
-      1.19,
-      1.7
-    ],
-    "pinnacle_total_line": 2.75,
-    "totals": [
-      {
-        "line": 1.5,
-        "over": {
-          "p": 0.7884,
-          "fair": "-373"
-        },
-        "under": {
-          "p": 0.2116,
-          "fair": "+373"
-        }
-      },
-      {
-        "line": 2.5,
-        "over": {
-          "p": 0.5502,
-          "fair": "-122",
-          "us": {
-            "price": 1.65,
-            "american": "-154",
-            "book": "betPARX"
-          },
-          "edge": -0.0922
-        },
-        "under": {
-          "p": 0.4498,
-          "fair": "+122",
-          "us": {
-            "price": 2.2,
-            "american": "+120",
-            "book": "betPARX"
-          },
-          "edge": -0.0104
-        }
-      },
-      {
-        "line": 3.5,
-        "over": {
-          "p": 0.3267,
-          "fair": "+206"
-        },
-        "under": {
-          "p": 0.6733,
-          "fair": "-206"
-        }
-      }
-    ],
-    "btts": {
-      "yes": {
-        "p": 0.5732,
-        "fair": "-134"
-      },
-      "no": {
-        "p": 0.4268,
-        "fair": "+134"
-      }
-    },
-    "handicaps": [
-      {
-        "line": -1.5,
-        "home": {
-          "p": 0.1077,
-          "fair": "+828"
-        },
-        "away": {
-          "p": 0.8923,
-          "fair": "-828"
-        }
-      },
-      {
-        "line": -0.5,
-        "home": {
-          "p": 0.2622,
-          "fair": "+281"
-        },
-        "away": {
-          "p": 0.7378,
-          "fair": "-281"
-        }
-      },
-      {
-        "line": 0.5,
-        "home": {
-          "p": 0.5132,
-          "fair": "-105"
-        },
-        "away": {
-          "p": 0.4868,
-          "fair": "+105"
-        }
-      },
-      {
-        "line": 1.5,
-        "home": {
-          "p": 0.736,
-          "fair": "-279"
-        },
-        "away": {
-          "p": 0.264,
-          "fair": "+279"
-        }
-      }
-    ],
-    "scores": [
-      {
-        "score": "1-1",
-        "p": 0.1183
-      },
-      {
-        "score": "1-2",
-        "p": 0.0955
-      },
-      {
-        "score": "0-1",
-        "p": 0.0892
-      },
-      {
-        "score": "0-2",
-        "p": 0.0804
-      }
-    ],
-    "updated": "2026-12-11T17:58:23Z"
-  },
-  {
-    "id": "6531f078db2bf0b53d3ea3c067f0ea9d",
-    "comp": "EPL",
-    "comp_name": "Premier League",
-    "kickoff": "2026-12-12T15:00:00Z",
-    "home": "Liverpool",
-    "away": "Leeds United",
-    "source": "Pinnacle",
-    "result": {
-      "home": {
-        "p": 0.4896,
-        "fair": "+104",
-        "us": {
-          "price": 1.95,
-          "american": "-105",
-          "book": "FanDuel"
-        },
-        "edge": -0.0452
-      },
-      "draw": {
-        "p": 0.2555,
-        "fair": "+291",
-        "us": {
-          "price": 3.8,
-          "american": "+280",
-          "book": "BetRivers"
-        },
-        "edge": -0.029
-      },
-      "away": {
-        "p": 0.2548,
-        "fair": "+292",
-        "us": {
-          "price": 4.1,
-          "american": "+310",
-          "book": "BetRivers"
-        },
-        "edge": 0.0448
-      }
-    },
-    "xg": [
-      1.69,
-      1.16
-    ],
-    "pinnacle_total_line": 2.75,
-    "totals": [
-      {
-        "line": 1.5,
-        "over": {
-          "p": 0.782,
-          "fair": "-359"
-        },
-        "under": {
-          "p": 0.218,
-          "fair": "+359"
-        }
-      },
-      {
-        "line": 2.5,
-        "over": {
-          "p": 0.5409,
-          "fair": "-118",
-          "us": {
-            "price": 1.71,
-            "american": "-141",
-            "book": "BetRivers"
-          },
-          "edge": -0.075
-        },
-        "under": {
-          "p": 0.4591,
-          "fair": "+118",
-          "us": {
-            "price": 2.1,
-            "american": "+110",
-            "book": "BetRivers"
-          },
-          "edge": -0.036
-        }
-      },
-      {
-        "line": 3.5,
-        "over": {
-          "p": 0.3178,
-          "fair": "+215"
-        },
-        "under": {
-          "p": 0.6822,
-          "fair": "-215"
-        }
-      }
-    ],
-    "btts": {
-      "yes": {
-        "p": 0.5645,
-        "fair": "-130"
-      },
-      "no": {
-        "p": 0.4355,
-        "fair": "+130"
-      }
-    },
-    "handicaps": [
-      {
-        "line": -1.5,
-        "home": {
-          "p": 0.2663,
-          "fair": "+275"
-        },
-        "away": {
-          "p": 0.7337,
-          "fair": "-275"
-        }
-      },
-      {
-        "line": -0.5,
-        "home": {
-          "p": 0.4913,
-          "fair": "+104"
-        },
-        "away": {
-          "p": 0.5087,
-          "fair": "-104"
-        }
-      },
-      {
-        "line": 0.5,
-        "home": {
-          "p": 0.7435,
-          "fair": "-290"
-        },
-        "away": {
-          "p": 0.2565,
-          "fair": "+290"
-        }
-      },
-      {
-        "line": 1.5,
-        "home": {
-          "p": 0.8964,
-          "fair": "-865"
-        },
-        "away": {
-          "p": 0.1036,
-          "fair": "+865"
-        }
-      }
-    ],
-    "scores": [
-      {
-        "score": "1-1",
-        "p": 0.1193
-      },
-      {
-        "score": "2-1",
-        "p": 0.0958
-      },
-      {
-        "score": "1-0",
-        "p": 0.0924
-      },
-      {
-        "score": "2-0",
-        "p": 0.0827
-      }
-    ],
-    "updated": "2026-12-11T17:58:23Z"
-  },
-  {
-    "id": "b98705db1a69c7166527803c3fb333fb",
-    "comp": "LALIGA",
-    "comp_name": "La Liga",
-    "kickoff": "2026-12-12T15:15:00Z",
-    "home": "Villarreal",
-    "away": "Rayo Vallecano",
-    "source": "Pinnacle",
-    "result": {
-      "home": {
-        "p": 0.5917,
-        "fair": "-145",
-        "us": {
-          "price": 1.67,
-          "american": "-149",
-          "book": "DK"
-        },
-        "edge": -0.0119
-      },
-      "draw": {
-        "p": 0.2182,
-        "fair": "+358",
-        "us": {
-          "price": 4.5,
-          "american": "+350",
-          "book": "Hard Rock"
-        },
-        "edge": -0.018
-      },
-      "away": {
-        "p": 0.1901,
-        "fair": "+426",
-        "us": {
-          "price": 5.0,
-          "american": "+400",
-          "book": "Bally Bet"
-        },
-        "edge": -0.0495
-      }
-    },
-    "xg": [
-      2.1,
-      1.12
-    ],
-    "pinnacle_total_line": 3.0,
-    "totals": [
-      {
-        "line": 1.5,
-        "over": {
-          "p": 0.8355,
-          "fair": "-508"
-        },
-        "under": {
-          "p": 0.1645,
-          "fair": "+508"
-        }
-      },
-      {
-        "line": 2.5,
-        "over": {
-          "p": 0.6232,
-          "fair": "-165",
-          "us": {
-            "price": 1.54,
-            "american": "-185",
-            "book": "Bally Bet"
-          },
-          "edge": -0.0402
-        },
-        "under": {
-          "p": 0.3768,
-          "fair": "+165",
-          "us": {
-            "price": 2.43,
-            "american": "+143",
-            "book": "Bally Bet"
-          },
-          "edge": -0.0844
-        }
-      },
-      {
-        "line": 3.5,
-        "over": {
-          "p": 0.4008,
-          "fair": "+149",
-          "us": {
-            "price": 2.35,
-            "american": "+135",
-            "book": "BetRivers"
-          },
-          "edge": -0.0581
-        },
-        "under": {
-          "p": 0.5992,
-          "fair": "-149",
-          "us": {
-            "price": 1.56,
-            "american": "-179",
-            "book": "BetRivers"
-          },
-          "edge": -0.0653
-        }
-      }
-    ],
-    "btts": {
-      "yes": {
-        "p": 0.5954,
-        "fair": "-147"
-      },
-      "no": {
-        "p": 0.4046,
-        "fair": "+147"
-      }
-    },
-    "handicaps": [
-      {
-        "line": -1.5,
-        "home": {
-          "p": 0.3677,
-          "fair": "+172"
-        },
-        "away": {
-          "p": 0.6323,
-          "fair": "-172"
-        }
-      },
-      {
-        "line": -0.5,
-        "home": {
-          "p": 0.5929,
-          "fair": "-146"
-        },
-        "away": {
-          "p": 0.4071,
-          "fair": "+146"
-        }
-      },
-      {
-        "line": 0.5,
-        "home": {
-          "p": 0.8087,
-          "fair": "-423"
-        },
-        "away": {
-          "p": 0.1913,
-          "fair": "+423"
-        }
-      },
-      {
-        "line": 1.5,
-        "home": {
-          "p": 0.9268,
-          "fair": "-1267"
-        },
-        "away": {
-          "p": 0.0732,
-          "fair": "+1267"
-        }
-      }
-    ],
-    "scores": [
-      {
-        "score": "1-1",
-        "p": 0.0989
-      },
-      {
-        "score": "2-1",
-        "p": 0.0987
-      },
-      {
-        "score": "2-0",
-        "p": 0.0882
-      },
-      {
-        "score": "1-0",
-        "p": 0.0794
-      }
-    ],
-    "updated": "2026-12-11T17:58:23Z"
-  },
-  {
-    "id": "8355d2b362515c39c6512b7ae68a9ee1",
-    "comp": "LIGUE1",
-    "comp_name": "Ligue 1",
-    "kickoff": "2026-12-12T16:15:00Z",
-    "home": "Paris Saint Germain",
-    "away": "Paris FC",
-    "source": "Pinnacle",
-    "result": {
-      "home": {
-        "p": 0.684,
-        "fair": "-216",
-        "us": {
-          "price": 1.43,
-          "american": "-233",
-          "book": "DK"
-        },
-        "edge": -0.0219
-      },
-      "draw": {
-        "p": 0.174,
-        "fair": "+475",
-        "us": {
-          "price": 5.25,
-          "american": "+425",
-          "book": "DK"
-        },
-        "edge": -0.0867
-      },
-      "away": {
-        "p": 0.1421,
-        "fair": "+604",
-        "us": {
-          "price": 6.5,
-          "american": "+550",
-          "book": "DK"
-        },
-        "edge": -0.0765
-      }
-    },
-    "xg": [
-      2.37,
-      0.98
-    ],
-    "pinnacle_total_line": 3.25,
-    "totals": [
-      {
-        "line": 1.5,
-        "over": {
-          "p": 0.8512,
-          "fair": "-572"
-        },
-        "under": {
-          "p": 0.1488,
-          "fair": "+572"
-        }
-      },
-      {
-        "line": 2.5,
-        "over": {
-          "p": 0.65,
-          "fair": "-186"
-        },
-        "under": {
-          "p": 0.35,
-          "fair": "+186"
-        }
-      },
-      {
-        "line": 3.5,
-        "over": {
-          "p": 0.4302,
-          "fair": "+132",
-          "us": {
-            "price": 2.1,
-            "american": "+110",
-            "book": "betPARX"
-          },
-          "edge": -0.0967
-        },
-        "under": {
-          "p": 0.5698,
-          "fair": "-132",
-          "us": {
-            "price": 1.71,
-            "american": "-141",
-            "book": "betPARX"
-          },
-          "edge": -0.0256
-        }
-      }
-    ],
-    "btts": {
-      "yes": {
-        "p": 0.5704,
-        "fair": "-133"
-      },
-      "no": {
-        "p": 0.4296,
-        "fair": "+133"
-      }
-    },
-    "handicaps": [
-      {
-        "line": -1.5,
-        "home": {
-          "p": 0.4564,
-          "fair": "+119"
-        },
-        "away": {
-          "p": 0.5436,
-          "fair": "-119"
-        }
-      },
-      {
-        "line": -0.5,
-        "home": {
-          "p": 0.6777,
-          "fair": "-210"
-        },
-        "away": {
-          "p": 0.3223,
-          "fair": "+210"
-        }
-      },
-      {
-        "line": 0.5,
-        "home": {
-          "p": 0.8642,
-          "fair": "-636"
-        },
-        "away": {
-          "p": 0.1358,
-          "fair": "+636"
-        }
-      },
-      {
-        "line": 1.5,
-        "home": {
-          "p": 0.9534,
-          "fair": "-2047"
-        },
-        "away": {
-          "p": 0.0466,
-          "fair": "+2047"
-        }
-      }
-    ],
-    "scores": [
-      {
-        "score": "2-0",
-        "p": 0.0985
-      },
-      {
-        "score": "2-1",
-        "p": 0.0966
-      },
-      {
-        "score": "1-1",
-        "p": 0.0857
-      },
-      {
-        "score": "1-0",
-        "p": 0.0792
-      }
-    ],
-    "updated": "2026-12-11T17:58:23Z"
-  },
-  {
-    "id": "56d607f7a2c1f59158ac8ebddcad0d49",
-    "comp": "SERIEA",
-    "comp_name": "Serie A",
-    "kickoff": "2026-12-12T17:00:00Z",
-    "home": "Lecce",
-    "away": "Sassuolo",
-    "source": "Pinnacle",
-    "result": {
-      "home": {
-        "p": 0.3575,
-        "fair": "+180",
-        "us": {
-          "price": 2.65,
-          "american": "+165",
-          "book": "FanDuel"
-        },
-        "edge": -0.0526
-      },
-      "draw": {
-        "p": 0.2767,
-        "fair": "+261",
-        "us": {
-          "price": 3.5,
-          "american": "+250",
-          "book": "MGM"
-        },
-        "edge": -0.0316
-      },
-      "away": {
-        "p": 0.3658,
-        "fair": "+173",
-        "us": {
-          "price": 2.65,
-          "american": "+165",
-          "book": "MGM"
-        },
-        "edge": -0.0306
-      }
-    },
-    "xg": [
-      1.38,
-      1.4
-    ],
-    "pinnacle_total_line": 2.5,
-    "totals": [
-      {
-        "line": 1.5,
-        "over": {
-          "p": 0.7714,
-          "fair": "-337"
-        },
-        "under": {
-          "p": 0.2286,
-          "fair": "+337"
-        }
-      },
-      {
-        "line": 2.5,
-        "over": {
-          "p": 0.5256,
-          "fair": "-111",
-          "us": {
-            "price": 1.77,
-            "american": "-130",
-            "book": "betPARX"
-          },
-          "edge": -0.0696
-        },
-        "under": {
-          "p": 0.4744,
-          "fair": "+111",
-          "us": {
-            "price": 2.02,
-            "american": "+102",
-            "book": "betPARX"
-          },
-          "edge": -0.0418
-        }
-      },
-      {
-        "line": 3.5,
-        "over": {
-          "p": 0.3035,
-          "fair": "+229"
-        },
-        "under": {
-          "p": 0.6965,
-          "fair": "-229"
-        }
-      }
-    ],
-    "btts": {
-      "yes": {
-        "p": 0.5698,
-        "fair": "-132"
-      },
-      "no": {
-        "p": 0.4302,
-        "fair": "+132"
-      }
-    },
-    "handicaps": [
-      {
-        "line": -1.5,
-        "home": {
-          "p": 0.1691,
-          "fair": "+491"
-        },
-        "away": {
-          "p": 0.8309,
-          "fair": "-491"
-        }
-      },
-      {
-        "line": -0.5,
-        "home": {
-          "p": 0.3629,
-          "fair": "+176"
-        },
-        "away": {
-          "p": 0.6371,
-          "fair": "-176"
-        }
-      },
-      {
-        "line": 0.5,
-        "home": {
-          "p": 0.6288,
-          "fair": "-169"
-        },
-        "away": {
-          "p": 0.3712,
-          "fair": "+169"
-        }
-      },
-      {
-        "line": 1.5,
-        "home": {
-          "p": 0.8252,
-          "fair": "-472"
-        },
-        "away": {
-          "p": 0.1748,
-          "fair": "+472"
-        }
-      }
-    ],
-    "scores": [
-      {
-        "score": "1-1",
-        "p": 0.1259
-      },
-      {
-        "score": "1-2",
-        "p": 0.0838
-      },
-      {
-        "score": "2-1",
-        "p": 0.0828
-      },
-      {
-        "score": "0-1",
-        "p": 0.0808
-      }
-    ],
-    "updated": "2026-12-11T17:58:23Z"
-  },
-  {
-    "id": "6f104e29ae14ebba34d3b1059afbb51b",
-    "comp": "EPL",
-    "comp_name": "Premier League",
-    "kickoff": "2026-12-12T17:30:00Z",
-    "home": "Manchester City",
-    "away": "Chelsea",
-    "source": "Pinnacle",
-    "result": {
-      "home": {
-        "p": 0.5991,
-        "fair": "-149",
-        "us": {
-          "price": 1.61,
-          "american": "-164",
-          "book": "FanDuel"
-        },
-        "edge": -0.0355
-      },
-      "draw": {
-        "p": 0.2077,
-        "fair": "+381",
-        "us": {
-          "price": 4.75,
-          "american": "+375",
-          "book": "MGM"
-        },
-        "edge": -0.0133
-      },
-      "away": {
-        "p": 0.1932,
-        "fair": "+418",
-        "us": {
-          "price": 5.25,
-          "american": "+425",
-          "book": "BetRivers"
-        },
-        "edge": 0.0144
-      }
-    },
-    "xg": [
-      2.21,
-      1.2
-    ],
-    "pinnacle_total_line": 3.25,
-    "totals": [
-      {
-        "line": 1.5,
-        "over": {
-          "p": 0.8583,
-          "fair": "-606"
-        },
-        "under": {
-          "p": 0.1417,
-          "fair": "+606"
-        }
-      },
-      {
-        "line": 2.5,
-        "over": {
-          "p": 0.6615,
-          "fair": "-195"
-        },
-        "under": {
-          "p": 0.3385,
-          "fair": "+195"
-        }
-      },
-      {
-        "line": 3.5,
-        "over": {
-          "p": 0.4431,
-          "fair": "+126",
-          "us": {
-            "price": 2.12,
-            "american": "+112",
-            "book": "BetRivers"
-          },
-          "edge": -0.0606
-        },
-        "under": {
-          "p": 0.5569,
-          "fair": "-126",
-          "us": {
-            "price": 1.71,
-            "american": "-141",
-            "book": "BetRivers"
-          },
-          "edge": -0.0477
-        }
-      }
-    ],
-    "btts": {
-      "yes": {
-        "p": 0.6256,
-        "fair": "-167"
-      },
-      "no": {
-        "p": 0.3744,
-        "fair": "+167"
-      }
-    },
-    "handicaps": [
-      {
-        "line": -1.5,
-        "home": {
-          "p": 0.3798,
-          "fair": "+163"
-        },
-        "away": {
-          "p": 0.6202,
-          "fair": "-163"
-        }
-      },
-      {
-        "line": -0.5,
-        "home": {
-          "p": 0.5991,
-          "fair": "-149"
-        },
-        "away": {
-          "p": 0.4009,
-          "fair": "+149"
-        }
-      },
-      {
-        "line": 0.5,
-        "home": {
-          "p": 0.8068,
-          "fair": "-418"
-        },
-        "away": {
-          "p": 0.1932,
-          "fair": "+418"
-        }
-      },
-      {
-        "line": 1.5,
-        "home": {
-          "p": 0.9235,
-          "fair": "-1206"
-        },
-        "away": {
-          "p": 0.0765,
-          "fair": "+1206"
-        }
-      }
-    ],
-    "scores": [
-      {
-        "score": "2-1",
-        "p": 0.0969
-      },
-      {
-        "score": "1-1",
-        "p": 0.0921
-      },
-      {
-        "score": "2-0",
-        "p": 0.081
-      },
-      {
-        "score": "3-1",
-        "p": 0.0714
-      }
-    ],
-    "updated": "2026-12-11T17:58:23Z"
-  },
-  {
-    "id": "a0779dbc294bff027431b9ab20c1ef45",
-    "comp": "LALIGA",
-    "comp_name": "La Liga",
-    "kickoff": "2026-12-12T17:30:00Z",
-    "home": "Málaga",
-    "away": "Barcelona",
-    "source": "Pinnacle",
-    "result": {
-      "home": {
-        "p": 0.0498,
-        "fair": "+1908",
-        "us": {
-          "price": 19.0,
-          "american": "+1800",
-          "book": "betPARX"
-        },
-        "edge": -0.0536
-      },
-      "draw": {
-        "p": 0.0731,
-        "fair": "+1269",
-        "us": {
-          "price": 11.5,
-          "american": "+1050",
-          "book": "MGM"
-        },
-        "edge": -0.1597
-      },
-      "away": {
-        "p": 0.8771,
-        "fair": "-714",
-        "us": {
-          "price": 1.12,
-          "american": "-833",
-          "book": "MGM"
-        },
-        "edge": -0.0176
-      }
-    },
-    "xg": [
-      0.74,
-      3.46
-    ],
-    "pinnacle_total_line": 4.0,
-    "totals": [
-      {
-        "line": 1.5,
-        "over": {
-          "p": 0.9243,
-          "fair": "-1222"
-        },
-        "under": {
-          "p": 0.0757,
-          "fair": "+1222"
-        }
-      },
-      {
-        "line": 2.5,
-        "over": {
-          "p": 0.7906,
-          "fair": "-377"
-        },
-        "under": {
-          "p": 0.2094,
-          "fair": "+377"
-        }
-      },
-      {
-        "line": 3.5,
-        "over": {
-          "p": 0.6056,
-          "fair": "-154",
-          "us": {
-            "price": 1.54,
-            "american": "-185",
-            "book": "betPARX"
-          },
-          "edge": -0.0674
-        },
-        "under": {
-          "p": 0.3944,
-          "fair": "+154",
-          "us": {
-            "price": 2.4,
-            "american": "+140",
-            "book": "betPARX"
-          },
-          "edge": -0.0535
-        }
-      }
-    ],
-    "btts": {
-      "yes": {
-        "p": 0.5075,
-        "fair": "-103"
-      },
-      "no": {
-        "p": 0.4925,
-        "fair": "+103"
-      }
-    },
-    "handicaps": [
-      {
-        "line": -1.5,
-        "home": {
-          "p": 0.011,
-          "fair": "+8985"
-        },
-        "away": {
-          "p": 0.989,
-          "fair": "-8985"
-        }
-      },
-      {
-        "line": -0.5,
-        "home": {
-          "p": 0.0416,
-          "fair": "+2302"
-        },
-        "away": {
-          "p": 0.9584,
-          "fair": "-2302"
-        }
-      },
-      {
-        "line": 0.5,
-        "home": {
-          "p": 0.1311,
-          "fair": "+663"
-        },
-        "away": {
-          "p": 0.8689,
-          "fair": "-663"
-        }
-      },
-      {
-        "line": 1.5,
-        "home": {
-          "p": 0.2821,
-          "fair": "+254"
-        },
-        "away": {
-          "p": 0.7179,
-          "fair": "-254"
-        }
-      }
-    ],
-    "scores": [
-      {
-        "score": "0-3",
-        "p": 0.1037
-      },
-      {
-        "score": "0-4",
-        "p": 0.09
-      },
-      {
-        "score": "0-2",
-        "p": 0.0897
-      },
-      {
-        "score": "1-3",
-        "p": 0.0765
-      }
-    ],
-    "updated": "2026-12-11T17:58:23Z"
-  },
-  {
-    "id": "0ee7d2de961840b4b4d87dbb1ba3655f",
-    "comp": "BUNDESLIGA",
-    "comp_name": "Bundesliga",
-    "kickoff": "2026-12-12T17:30:00Z",
-    "home": "Borussia Monchengladbach",
-    "away": "Eintracht Frankfurt",
-    "source": "Pinnacle",
-    "result": {
-      "home": {
-        "p": 0.3162,
-        "fair": "+216",
-        "us": {
-          "price": 2.95,
-          "american": "+195",
-          "book": "FanDuel"
-        },
-        "edge": -0.0673
-      },
-      "draw": {
-        "p": 0.2418,
-        "fair": "+314",
-        "us": {
-          "price": 3.9,
-          "american": "+290",
-          "book": "MGM"
-        },
-        "edge": -0.0569
-      },
-      "away": {
-        "p": 0.442,
-        "fair": "+126",
-        "us": {
-          "price": 2.25,
-          "american": "+125",
-          "book": "MGM"
-        },
-        "edge": -0.0055
-      }
-    },
-    "xg": [
-      1.63,
-      1.94
-    ],
-    "pinnacle_total_line": 3.25,
-    "totals": [
-      {
-        "line": 1.5,
-        "over": {
-          "p": 0.8748,
-          "fair": "-699"
-        },
-        "under": {
-          "p": 0.1252,
-          "fair": "+699"
-        }
-      },
-      {
-        "line": 2.5,
-        "over": {
-          "p": 0.6902,
-          "fair": "-223"
-        },
-        "under": {
-          "p": 0.3098,
-          "fair": "+223"
-        }
-      },
-      {
-        "line": 3.5,
-        "over": {
-          "p": 0.4763,
-          "fair": "+110",
-          "us": {
-            "price": 2.0,
-            "american": "+100",
-            "book": "BetRivers"
-          },
-          "edge": -0.0474
-        },
-        "under": {
-          "p": 0.5237,
-          "fair": "-110",
-          "us": {
-            "price": 1.8,
-            "american": "-125",
-            "book": "MGM"
-          },
-          "edge": -0.0574
-        }
-      }
-    ],
-    "btts": {
-      "yes": {
-        "p": 0.6916,
-        "fair": "-224"
-      },
-      "no": {
-        "p": 0.3084,
-        "fair": "+224"
-      }
-    },
-    "handicaps": [
-      {
-        "line": -1.5,
-        "home": {
-          "p": 0.1593,
-          "fair": "+528"
-        },
-        "away": {
-          "p": 0.8407,
-          "fair": "-528"
-        }
-      },
-      {
-        "line": -0.5,
-        "home": {
-          "p": 0.3235,
-          "fair": "+209"
-        },
-        "away": {
-          "p": 0.6765,
-          "fair": "-209"
-        }
-      },
-      {
-        "line": 0.5,
-        "home": {
-          "p": 0.5507,
-          "fair": "-123"
-        },
-        "away": {
-          "p": 0.4493,
-          "fair": "+123"
-        }
-      },
-      {
-        "line": 1.5,
-        "home": {
-          "p": 0.747,
-          "fair": "-295"
-        },
-        "away": {
-          "p": 0.253,
-          "fair": "+295"
-        }
-      }
-    ],
-    "scores": [
-      {
-        "score": "1-1",
-        "p": 0.0939
-      },
-      {
-        "score": "1-2",
-        "p": 0.0865
-      },
-      {
-        "score": "2-1",
-        "p": 0.0726
-      },
-      {
-        "score": "2-2",
-        "p": 0.0703
-      }
-    ],
-    "updated": "2026-12-11T17:58:23Z"
-  },
-  {
-    "id": "2b8890e5bd604e0c0a81a306d2e26db5",
-    "comp": "SERIEA",
-    "comp_name": "Serie A",
-    "kickoff": "2026-12-12T19:45:00Z",
-    "home": "Como",
-    "away": "Bologna",
-    "source": "Pinnacle",
-    "result": {
-      "home": {
-        "p": 0.606,
-        "fair": "-154",
-        "us": {
-          "price": 1.61,
-          "american": "-164",
-          "book": "MGM"
-        },
-        "edge": -0.0243
-      },
-      "draw": {
-        "p": 0.2353,
-        "fair": "+325",
-        "us": {
-          "price": 4.0,
-          "american": "+300",
-          "book": "BetRivers"
-        },
-        "edge": -0.0588
-      },
-      "away": {
-        "p": 0.1587,
-        "fair": "+530",
-        "us": {
-          "price": 5.8,
-          "american": "+480",
-          "book": "FanDuel"
-        },
-        "edge": -0.0797
-      }
-    },
-    "xg": [
-      1.92,
-      0.89
-    ],
-    "pinnacle_total_line": 2.75,
-    "totals": [
-      {
-        "line": 1.5,
-        "over": {
-          "p": 0.7757,
-          "fair": "-346"
-        },
-        "under": {
-          "p": 0.2243,
-          "fair": "+346"
-        }
-      },
-      {
-        "line": 2.5,
-        "over": {
-          "p": 0.5329,
-          "fair": "-114",
-          "us": {
-            "price": 1.74,
-            "american": "-135",
-            "book": "MGM"
-          },
-          "edge": -0.0728
-        },
-        "under": {
-          "p": 0.4671,
-          "fair": "+114",
-          "us": {
-            "price": 2.06,
-            "american": "+106",
-            "book": "BetRivers"
-          },
-          "edge": -0.0377
-        }
-      },
-      {
-        "line": 3.5,
-        "over": {
-          "p": 0.3102,
-          "fair": "+222"
-        },
-        "under": {
-          "p": 0.6898,
-          "fair": "-222"
-        }
-      }
-    ],
-    "btts": {
-      "yes": {
-        "p": 0.5079,
-        "fair": "-103"
-      },
-      "no": {
-        "p": 0.4921,
-        "fair": "+103"
-      }
-    },
-    "handicaps": [
-      {
-        "line": -1.5,
-        "home": {
-          "p": 0.3687,
-          "fair": "+171"
-        },
-        "away": {
-          "p": 0.6313,
-          "fair": "-171"
-        }
-      },
-      {
-        "line": -0.5,
-        "home": {
-          "p": 0.6104,
-          "fair": "-157"
-        },
-        "away": {
-          "p": 0.3896,
-          "fair": "+157"
-        }
-      },
-      {
-        "line": 0.5,
-        "home": {
-          "p": 0.837,
-          "fair": "-513"
-        },
-        "away": {
-          "p": 0.163,
-          "fair": "+513"
-        }
-      },
-      {
-        "line": 1.5,
-        "home": {
-          "p": 0.9461,
-          "fair": "-1756"
-        },
-        "away": {
-          "p": 0.0539,
-          "fair": "+1756"
-        }
-      }
-    ],
-    "scores": [
-      {
-        "score": "2-0",
-        "p": 0.1111
-      },
-      {
-        "score": "1-0",
-        "p": 0.1105
-      },
-      {
-        "score": "1-1",
-        "p": 0.108
-      },
-      {
-        "score": "2-1",
-        "p": 0.0988
-      }
-    ],
-    "updated": "2026-12-11T17:58:23Z"
-  },
-  {
-    "id": "937d5d2a271843f9e36240ad5adde19d",
-    "comp": "LIGUE1",
-    "comp_name": "Ligue 1",
-    "kickoff": "2026-12-12T19:45:00Z",
-    "home": "Angers",
-    "away": "Strasbourg",
-    "source": "Pinnacle",
-    "result": {
-      "home": {
-        "p": 0.2465,
-        "fair": "+306",
-        "us": {
-          "price": 3.9,
-          "american": "+290",
-          "book": "FanDuel"
-        },
-        "edge": -0.0388
-      },
-      "draw": {
-        "p": 0.2539,
-        "fair": "+294",
-        "us": {
-          "price": 3.75,
-          "american": "+275",
-          "book": "DK"
-        },
-        "edge": -0.048
-      },
-      "away": {
-        "p": 0.4997,
-        "fair": "+100",
-        "us": {
-          "price": 1.95,
-          "american": "-105",
-          "book": "DK"
-        },
-        "edge": -0.0256
-      }
-    },
-    "xg": [
-      1.19,
-      1.77
-    ],
-    "pinnacle_total_line": 2.75,
-    "totals": [
-      {
-        "line": 1.5,
-        "over": {
-          "p": 0.8008,
-          "fair": "-402"
-        },
-        "under": {
-          "p": 0.1992,
-          "fair": "+402"
-        }
-      },
-      {
-        "line": 2.5,
-        "over": {
-          "p": 0.5686,
-          "fair": "-132",
-          "us": {
-            "price": 1.62,
-            "american": "-161",
-            "book": "BetRivers"
-          },
-          "edge": -0.0789
-        },
-        "under": {
-          "p": 0.4314,
-          "fair": "+132",
-          "us": {
-            "price": 2.23,
-            "american": "+123",
-            "book": "BetRivers"
-          },
-          "edge": -0.0379
-        }
-      },
-      {
-        "line": 3.5,
-        "over": {
-          "p": 0.3446,
-          "fair": "+190"
-        },
-        "under": {
-          "p": 0.6554,
-          "fair": "-190"
-        }
-      }
-    ],
-    "btts": {
-      "yes": {
-        "p": 0.5833,
+        "p": 0.5834,
         "fair": "-140"
       },
       "no": {
-        "p": 0.4167,
+        "p": 0.4166,
         "fair": "+140"
       }
     },
@@ -3489,738 +6513,234 @@
       {
         "line": -1.5,
         "home": {
-          "p": 0.1027,
-          "fair": "+873"
+          "p": 0.2384,
+          "fair": "+319"
         },
         "away": {
-          "p": 0.8973,
-          "fair": "-873"
+          "p": 0.7616,
+          "fair": "-319"
         }
       },
       {
         "line": -0.5,
         "home": {
-          "p": 0.2511,
-          "fair": "+298"
+          "p": 0.4537,
+          "fair": "+120"
         },
         "away": {
-          "p": 0.7489,
-          "fair": "-298"
+          "p": 0.5463,
+          "fair": "-120"
         }
       },
       {
         "line": 0.5,
         "home": {
-          "p": 0.4957,
-          "fair": "+102"
+          "p": 0.7084,
+          "fair": "-243"
         },
         "away": {
-          "p": 0.5043,
-          "fair": "-102"
+          "p": 0.2916,
+          "fair": "+243"
         }
       },
       {
         "line": 1.5,
         "home": {
-          "p": 0.719,
-          "fair": "-256"
+          "p": 0.8743,
+          "fair": "-695"
         },
         "away": {
-          "p": 0.281,
-          "fair": "+256"
+          "p": 0.1257,
+          "fair": "+695"
         }
       }
     ],
     "scores": [
       {
         "score": "1-1",
-        "p": 0.1145
-      },
-      {
-        "score": "1-2",
-        "p": 0.0966
-      },
-      {
-        "score": "0-1",
-        "p": 0.086
-      },
-      {
-        "score": "0-2",
-        "p": 0.0811
-      }
-    ],
-    "updated": "2026-12-11T17:58:23Z"
-  },
-  {
-    "id": "a8e014bd2e0d084e5f8aacd32f7e046f",
-    "comp": "LIGUE1",
-    "comp_name": "Ligue 1",
-    "kickoff": "2026-12-12T19:45:00Z",
-    "home": "Brest",
-    "away": "Troyes",
-    "source": "Pinnacle",
-    "result": {
-      "home": {
-        "p": 0.5514,
-        "fair": "-123",
-        "us": {
-          "price": 1.8,
-          "american": "-125",
-          "book": "Hard Rock"
-        },
-        "edge": -0.0075
-      },
-      "draw": {
-        "p": 0.2421,
-        "fair": "+313",
-        "us": {
-          "price": 3.85,
-          "american": "+285",
-          "book": "DK"
-        },
-        "edge": -0.0677
-      },
-      "away": {
-        "p": 0.2064,
-        "fair": "+384",
-        "us": {
-          "price": 4.4,
-          "american": "+340",
-          "book": "DK"
-        },
-        "edge": -0.0916
-      }
-    },
-    "xg": [
-      1.78,
-      1.01
-    ],
-    "pinnacle_total_line": 2.5,
-    "totals": [
-      {
-        "line": 1.5,
-        "over": {
-          "p": 0.7728,
-          "fair": "-340"
-        },
-        "under": {
-          "p": 0.2272,
-          "fair": "+340"
-        }
-      },
-      {
-        "line": 2.5,
-        "over": {
-          "p": 0.5282,
-          "fair": "-112",
-          "us": {
-            "price": 1.79,
-            "american": "-127",
-            "book": "BetRivers"
-          },
-          "edge": -0.0545
-        },
-        "under": {
-          "p": 0.4718,
-          "fair": "+112",
-          "us": {
-            "price": 1.97,
-            "american": "-103",
-            "book": "BetRivers"
-          },
-          "edge": -0.0706
-        }
-      },
-      {
-        "line": 3.5,
-        "over": {
-          "p": 0.3059,
-          "fair": "+227"
-        },
-        "under": {
-          "p": 0.6941,
-          "fair": "-227"
-        }
-      }
-    ],
-    "btts": {
-      "yes": {
-        "p": 0.5333,
-        "fair": "-114"
-      },
-      "no": {
-        "p": 0.4667,
-        "fair": "+114"
-      }
-    },
-    "handicaps": [
-      {
-        "line": -1.5,
-        "home": {
-          "p": 0.3143,
-          "fair": "+218"
-        },
-        "away": {
-          "p": 0.6857,
-          "fair": "-218"
-        }
-      },
-      {
-        "line": -0.5,
-        "home": {
-          "p": 0.5509,
-          "fair": "-123"
-        },
-        "away": {
-          "p": 0.4491,
-          "fair": "+123"
-        }
-      },
-      {
-        "line": 0.5,
-        "home": {
-          "p": 0.7941,
-          "fair": "-386"
-        },
-        "away": {
-          "p": 0.2059,
-          "fair": "+386"
-        }
-      },
-      {
-        "line": 1.5,
-        "home": {
-          "p": 0.9251,
-          "fair": "-1234"
-        },
-        "away": {
-          "p": 0.0749,
-          "fair": "+1234"
-        }
-      }
-    ],
-    "scores": [
-      {
-        "score": "1-1",
-        "p": 0.1157
-      },
-      {
-        "score": "1-0",
-        "p": 0.1041
+        "p": 0.1196
       },
       {
         "score": "2-1",
-        "p": 0.0983
+        "p": 0.0929
+      },
+      {
+        "score": "1-0",
+        "p": 0.0842
       },
       {
         "score": "2-0",
-        "p": 0.0978
+        "p": 0.0734
       }
     ],
-    "updated": "2026-12-11T17:58:23Z"
+    "updated": "2026-12-12T09:23:23Z"
   },
   {
-    "id": "3a0779ac46ba3e73bb7dda80861e555d",
-    "comp": "LIGUE1",
-    "comp_name": "Ligue 1",
-    "kickoff": "2026-12-12T19:45:00Z",
-    "home": "Le Havre",
-    "away": "Le Mans FC",
-    "source": "Pinnacle",
-    "result": {
-      "home": {
-        "p": 0.3334,
-        "fair": "+200",
-        "us": {
-          "price": 2.85,
-          "american": "+185",
-          "book": "FanDuel"
-        },
-        "edge": -0.0499
-      },
-      "draw": {
-        "p": 0.2893,
-        "fair": "+246",
-        "us": {
-          "price": 3.4,
-          "american": "+240",
-          "book": "DK"
-        },
-        "edge": -0.0163
-      },
-      "away": {
-        "p": 0.3773,
-        "fair": "+165",
-        "us": {
-          "price": 2.5,
-          "american": "+150",
-          "book": "DK"
-        },
-        "edge": -0.0567
-      }
-    },
-    "xg": [
-      1.27,
-      1.37
-    ],
-    "pinnacle_total_line": 2.5,
-    "totals": [
-      {
-        "line": 1.5,
-        "over": {
-          "p": 0.746,
-          "fair": "-294"
-        },
-        "under": {
-          "p": 0.254,
-          "fair": "+294"
-        }
-      },
-      {
-        "line": 2.5,
-        "over": {
-          "p": 0.491,
-          "fair": "+104",
-          "us": {
-            "price": 1.87,
-            "american": "-115",
-            "book": "MGM"
-          },
-          "edge": -0.0818
-        },
-        "under": {
-          "p": 0.509,
-          "fair": "-104",
-          "us": {
-            "price": 1.89,
-            "american": "-112",
-            "book": "Bally Bet"
-          },
-          "edge": -0.038
-        }
-      },
-      {
-        "line": 3.5,
-        "over": {
-          "p": 0.2722,
-          "fair": "+267"
-        },
-        "under": {
-          "p": 0.7278,
-          "fair": "-267"
-        }
-      }
-    ],
-    "btts": {
-      "yes": {
-        "p": 0.5423,
-        "fair": "-118"
-      },
-      "no": {
-        "p": 0.4577,
-        "fair": "+118"
-      }
-    },
-    "handicaps": [
-      {
-        "line": -1.5,
-        "home": {
-          "p": 0.1509,
-          "fair": "+563"
-        },
-        "away": {
-          "p": 0.8491,
-          "fair": "-563"
-        }
-      },
-      {
-        "line": -0.5,
-        "home": {
-          "p": 0.3411,
-          "fair": "+193"
-        },
-        "away": {
-          "p": 0.6589,
-          "fair": "-193"
-        }
-      },
-      {
-        "line": 0.5,
-        "home": {
-          "p": 0.6149,
-          "fair": "-160"
-        },
-        "away": {
-          "p": 0.3851,
-          "fair": "+160"
-        }
-      },
-      {
-        "line": 1.5,
-        "home": {
-          "p": 0.8197,
-          "fair": "-455"
-        },
-        "away": {
-          "p": 0.1803,
-          "fair": "+455"
-        }
-      }
-    ],
-    "scores": [
-      {
-        "score": "1-1",
-        "p": 0.1305
-      },
-      {
-        "score": "0-1",
-        "p": 0.0915
-      },
-      {
-        "score": "1-2",
-        "p": 0.0849
-      },
-      {
-        "score": "1-0",
-        "p": 0.0847
-      }
-    ],
-    "updated": "2026-12-11T17:58:23Z"
-  },
-  {
-    "id": "bec1ad503aced23244a12656112a1292",
-    "comp": "LIGUE1",
-    "comp_name": "Ligue 1",
-    "kickoff": "2026-12-12T19:45:00Z",
-    "home": "Nice",
-    "away": "RC Lens",
-    "source": "Pinnacle",
-    "result": {
-      "home": {
-        "p": 0.4084,
-        "fair": "+145",
-        "us": {
-          "price": 2.38,
-          "american": "+138",
-          "book": "MGM"
-        },
-        "edge": -0.028
-      },
-      "draw": {
-        "p": 0.2592,
-        "fair": "+286",
-        "us": {
-          "price": 3.65,
-          "american": "+265",
-          "book": "DK"
-        },
-        "edge": -0.054
-      },
-      "away": {
-        "p": 0.3324,
-        "fair": "+201",
-        "us": {
-          "price": 2.9,
-          "american": "+190",
-          "book": "DK"
-        },
-        "edge": -0.036
-      }
-    },
-    "xg": [
-      1.62,
-      1.45
-    ],
-    "pinnacle_total_line": 3.0,
-    "totals": [
-      {
-        "line": 1.5,
-        "over": {
-          "p": 0.8169,
-          "fair": "-446"
-        },
-        "under": {
-          "p": 0.1831,
-          "fair": "+446"
-        }
-      },
-      {
-        "line": 2.5,
-        "over": {
-          "p": 0.593,
-          "fair": "-146",
-          "us": {
-            "price": 1.6,
-            "american": "-167",
-            "book": "BetRivers"
-          },
-          "edge": -0.0513
-        },
-        "under": {
-          "p": 0.407,
-          "fair": "+146",
-          "us": {
-            "price": 2.28,
-            "american": "+128",
-            "book": "BetRivers"
-          },
-          "edge": -0.072
-        }
-      },
-      {
-        "line": 3.5,
-        "over": {
-          "p": 0.3691,
-          "fair": "+171"
-        },
-        "under": {
-          "p": 0.6309,
-          "fair": "-171"
-        }
-      }
-    ],
-    "btts": {
-      "yes": {
-        "p": 0.6198,
-        "fair": "-163"
-      },
-      "no": {
-        "p": 0.3802,
-        "fair": "+163"
-      }
-    },
-    "handicaps": [
-      {
-        "line": -1.5,
-        "home": {
-          "p": 0.2127,
-          "fair": "+370"
-        },
-        "away": {
-          "p": 0.7873,
-          "fair": "-370"
-        }
-      },
-      {
-        "line": -0.5,
-        "home": {
-          "p": 0.4132,
-          "fair": "+142"
-        },
-        "away": {
-          "p": 0.5868,
-          "fair": "-142"
-        }
-      },
-      {
-        "line": 0.5,
-        "home": {
-          "p": 0.6628,
-          "fair": "-197"
-        },
-        "away": {
-          "p": 0.3372,
-          "fair": "+197"
-        }
-      },
-      {
-        "line": 1.5,
-        "home": {
-          "p": 0.8411,
-          "fair": "-529"
-        },
-        "away": {
-          "p": 0.1589,
-          "fair": "+529"
-        }
-      }
-    ],
-    "scores": [
-      {
-        "score": "1-1",
-        "p": 0.1144
-      },
-      {
-        "score": "2-1",
-        "p": 0.0884
-      },
-      {
-        "score": "1-2",
-        "p": 0.0789
-      },
-      {
-        "score": "1-0",
-        "p": 0.0697
-      }
-    ],
-    "updated": "2026-12-11T17:58:23Z"
-  },
-  {
-    "id": "52a005e23716872fc40b6471bdfcc80f",
+    "id": "b0e098cb07f4916a905fbc0863b15492",
     "comp": "LALIGA",
     "comp_name": "La Liga",
-    "kickoff": "2026-12-12T20:00:00Z",
-    "home": "Real Betis",
-    "away": "Real Racing Club de Santander",
+    "kickoff": "2026-12-13T20:00:00Z",
+    "home": "Real Madrid",
+    "away": "CA Osasuna",
     "source": "Pinnacle",
     "result": {
       "home": {
-        "p": 0.6611,
-        "fair": "-195",
+        "p": 0.8841,
+        "fair": "-763",
         "us": {
-          "price": 1.48,
-          "american": "-208",
-          "book": "FanDuel"
+          "price": 1.17,
+          "american": "-588",
+          "book": "Hard Rock"
         },
-        "edge": -0.0215
+        "edge": 0.0344
       },
       "draw": {
-        "p": 0.1789,
-        "fair": "+459",
+        "p": 0.0755,
+        "fair": "+1225",
         "us": {
-          "price": 5.25,
-          "american": "+425",
-          "book": "DK"
+          "price": 11.0,
+          "american": "+1000",
+          "book": "FanDuel"
         },
-        "edge": -0.0606
+        "edge": -0.1695
       },
       "away": {
-        "p": 0.1599,
-        "fair": "+525",
+        "p": 0.0404,
+        "fair": "+2375",
         "us": {
-          "price": 6.0,
-          "american": "+500",
-          "book": "DK"
+          "price": 19.0,
+          "american": "+1800",
+          "book": "FanDuel"
         },
-        "edge": -0.0404
+        "edge": -0.2322
       }
     },
     "xg": [
-      2.65,
-      1.28
+      3.31,
+      0.59
     ],
     "pinnacle_total_line": 3.75,
     "totals": [
       {
         "line": 1.5,
         "over": {
-          "p": 0.9072,
-          "fair": "-978"
+          "p": 0.9032,
+          "fair": "-933"
         },
         "under": {
-          "p": 0.0928,
-          "fair": "+978"
+          "p": 0.0968,
+          "fair": "+933"
         }
       },
       {
         "line": 2.5,
         "over": {
-          "p": 0.7529,
-          "fair": "-305"
+          "p": 0.7476,
+          "fair": "-296"
         },
         "under": {
-          "p": 0.2471,
-          "fair": "+305"
+          "p": 0.2524,
+          "fair": "+296"
         }
       },
       {
         "line": 3.5,
         "over": {
-          "p": 0.5546,
-          "fair": "-125",
+          "p": 0.5477,
+          "fair": "-121",
           "us": {
-            "price": 1.73,
-            "american": "-137",
-            "book": "betPARX"
-          },
-          "edge": -0.0405
-        },
-        "under": {
-          "p": 0.4454,
-          "fair": "+125",
-          "us": {
-            "price": 2.1,
-            "american": "+110",
+            "price": 1.71,
+            "american": "-141",
             "book": "MGM"
           },
-          "edge": -0.0647
+          "edge": -0.0635
+        },
+        "under": {
+          "p": 0.4523,
+          "fair": "+121",
+          "us": {
+            "price": 2.12,
+            "american": "+112",
+            "book": "BetRivers"
+          },
+          "edge": -0.041
         }
       }
     ],
     "btts": {
       "yes": {
-        "p": 0.6758,
-        "fair": "-208"
+        "p": 0.4336,
+        "fair": "+131"
       },
       "no": {
-        "p": 0.3242,
-        "fair": "+208"
+        "p": 0.5664,
+        "fair": "-131"
       }
     },
     "handicaps": [
       {
         "line": -1.5,
         "home": {
-          "p": 0.4592,
-          "fair": "+118"
+          "p": 0.7221,
+          "fair": "-260"
         },
         "away": {
-          "p": 0.5408,
-          "fair": "-118"
+          "p": 0.2779,
+          "fair": "+260"
         }
       },
       {
         "line": -0.5,
         "home": {
-          "p": 0.6627,
-          "fair": "-196"
+          "p": 0.8778,
+          "fair": "-719"
         },
         "away": {
-          "p": 0.3373,
-          "fair": "+196"
+          "p": 0.1222,
+          "fair": "+719"
         }
       },
       {
         "line": 0.5,
         "home": {
-          "p": 0.8385,
-          "fair": "-519"
+          "p": 0.9659,
+          "fair": "-2829"
         },
         "away": {
-          "p": 0.1615,
-          "fair": "+519"
+          "p": 0.0341,
+          "fair": "+2829"
         }
       },
       {
         "line": 1.5,
         "home": {
-          "p": 0.9352,
-          "fair": "-1444"
+          "p": 0.9922,
+          "fair": "-12661"
         },
         "away": {
-          "p": 0.0648,
-          "fair": "+1444"
+          "p": 0.0078,
+          "fair": "+12661"
         }
       }
     ],
     "scores": [
       {
-        "score": "2-1",
-        "p": 0.0881
-      },
-      {
-        "score": "3-1",
-        "p": 0.078
-      },
-      {
-        "score": "1-1",
-        "p": 0.0697
+        "score": "3-0",
+        "p": 0.1219
       },
       {
         "score": "2-0",
-        "p": 0.0686
+        "p": 0.1104
+      },
+      {
+        "score": "4-0",
+        "p": 0.1009
+      },
+      {
+        "score": "3-1",
+        "p": 0.0724
       }
     ],
-    "updated": "2026-12-11T17:58:23Z"
+    "updated": "2026-12-12T09:23:23Z"
   }
 ]
