@@ -1,28 +1,28 @@
 {
-  "updated": "2026-12-12T09:23:23Z",
+  "updated": "2026-12-13T01:28:46Z",
   "record": {
     "wins": 9,
-    "losses": 19,
+    "losses": 20,
     "voids": 0,
-    "units": 2.18,
-    "roi": 0.0779,
-    "graded": 28,
+    "units": 1.18,
+    "roi": 0.0407,
+    "graded": 29,
     "avg_clv": 0.0235,
-    "beat_close": 0.8,
-    "clv_n": 15
+    "beat_close": 0.812,
+    "clv_n": 16
   },
   "lean_record": {
     "wins": 40,
-    "losses": 51,
+    "losses": 52,
     "voids": 0,
-    "units": 8.71,
-    "roi": 0.0957,
-    "graded": 91,
-    "avg_clv": -0.0007,
-    "beat_close": 0.597,
-    "clv_n": 62
+    "units": 7.71,
+    "roi": 0.0838,
+    "graded": 92,
+    "avg_clv": -0.0005,
+    "beat_close": 0.603,
+    "clv_n": 63
   },
-  "credits_remaining": 326,
+  "credits_remaining": 314,
   "refreshed": [
     "BUNDESLIGA",
     "EPL",
@@ -36,12 +36,14 @@
     "CUP: Viking FK"
   ],
   "log": [
-    "lock: Elche CF to win (Elche CF v Sevilla) @ +325",
-    "grade: Elche CF to win (Elche CF v Sevilla 0-0) -> lost",
-    "odds: EPL 20 games, 1 bets clear the bar (h2h 60/60 priced (0 derived), totals 44/44 priced (34 derived))",
-    "odds: LALIGA 19 games, 1 bets clear the bar (h2h 57/57 priced (0 derived), totals 42/42 priced (34 derived))",
-    "odds: BUNDESLIGA 17 games, 0 bets clear the bar (h2h 51/51 priced (0 derived), totals 36/36 priced (26 derived))",
-    "odds: SERIEA 19 games, 0 bets clear the bar (h2h 57/57 priced (0 derived), totals 38/38 priced (30 derived))",
-    "odds: LIGUE1 17 games, 1 bets clear the bar (h2h 24/24 priced (0 derived), totals 16/16 priced (14 derived))"
+    "lock: Leeds United to win (Liverpool v Leeds United) @ +310",
+    "lock: Draw (Ipswich Town v Newcastle United) @ +275",
+    "grade: Leeds United to win (Liverpool v Leeds United 0-0) -> lost",
+    "grade: Draw (Ipswich Town v Newcastle United 0-3) -> lost",
+    "odds: EPL 21 games, 3 bets clear the bar (h2h 63/63 priced (0 derived), totals 38/48 priced (28 derived))",
+    "odds: LALIGA 15 games, 1 bets clear the bar (h2h 45/45 priced (0 derived), totals 30/30 priced (22 derived))",
+    "odds: BUNDESLIGA 12 games, 1 bets clear the bar (h2h 36/36 priced (0 derived), totals 28/28 priced (24 derived))",
+    "odds: SERIEA 16 games, 0 bets clear the bar (h2h 48/48 priced (0 derived), totals 32/32 priced (26 derived))",
+    "odds: LIGUE1 12 games, 0 bets clear the bar (h2h 9/9 priced (0 derived), totals 6/6 priced (6 derived))"
   ]
 }
