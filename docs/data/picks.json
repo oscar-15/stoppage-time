@@ -25,9 +25,9 @@
     "fair_src": "Pinnacle",
     "open_fair": 0.2738,
     "tier": "lean",
-    "close_fair": 0.2742,
-    "clv": 0.0145,
-    "close_checked": "2026-12-13T01:28:46Z"
+    "close_fair": 0.2791,
+    "clv": 0.0328,
+    "close_checked": "2026-12-13T14:57:59Z"
   },
   {
     "id": "df7807df6be2c01cc46b590122c1cd7c:h2h:Draw:",
@@ -55,9 +55,9 @@
     "fair_src": "Pinnacle",
     "open_fair": 0.2756,
     "tier": "pick",
-    "close_fair": 0.2654,
-    "clv": -0.0047,
-    "close_checked": "2026-12-13T01:28:46Z"
+    "close_fair": 0.2589,
+    "clv": -0.0292,
+    "close_checked": "2026-12-13T14:57:59Z"
   },
   {
     "id": "5f1e91629baa58dae637cf7083427401:h2h:Home:",
@@ -84,7 +84,10 @@
     "ev": 0.0111,
     "fair_src": "Pinnacle",
     "open_fair": 0.2593,
-    "tier": "lean"
+    "tier": "lean",
+    "close_fair": 0.27,
+    "clv": 0.0528,
+    "close_checked": "2026-12-13T14:57:59Z"
   },
   {
     "id": "fa2083aa036ed501e5e8290041f38046:h2h:Away:",
@@ -112,9 +115,9 @@
     "fair_src": "Pinnacle",
     "open_fair": 0.4422,
     "tier": "lean",
-    "close_fair": 0.4422,
-    "clv": 0.017,
-    "close_checked": "2026-12-13T01:28:46Z"
+    "close_fair": 0.4524,
+    "clv": 0.0404,
+    "close_checked": "2026-12-13T14:57:59Z"
   },
   {
     "id": "4ca33aecfb8b326b3972b8d72f3ee179:h2h:Away:",
@@ -132,7 +135,7 @@
     "price": 5.0,
     "american": "+400",
     "book": "Hard Rock",
-    "status": "pending",
+    "status": "locked",
     "created": "2026-12-13T01:28:46Z",
     "strategy": "shop",
     "p": 0.2039,
@@ -141,7 +144,8 @@
     "ev": 0.0193,
     "fair_src": "Pinnacle",
     "open_fair": 0.2039,
-    "tier": "lean"
+    "tier": "lean",
+    "locked": "2026-12-13T14:57:59Z"
   },
   {
     "id": "2c8e89da011b4cea07b855999e1af51d:h2h:Draw:",
@@ -159,7 +163,7 @@
     "price": 4.33,
     "american": "+333",
     "book": "MGM",
-    "status": "pending",
+    "status": "locked",
     "created": "2026-12-13T01:28:46Z",
     "strategy": "shop",
     "p": 0.233,
@@ -168,7 +172,8 @@
     "ev": 0.009,
     "fair_src": "Pinnacle",
     "open_fair": 0.233,
-    "tier": "lean"
+    "tier": "lean",
+    "locked": "2026-12-13T14:57:59Z"
   },
   {
     "id": "6531f078db2bf0b53d3ea3c067f0ea9d:h2h:Away:",

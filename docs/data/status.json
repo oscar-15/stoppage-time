@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T01:28:46Z",
+  "updated": "2026-12-13T14:57:59Z",
   "record": {
     "wins": 9,
     "losses": 20,
@@ -22,7 +22,7 @@
     "beat_close": 0.603,
     "clv_n": 63
   },
-  "credits_remaining": 314,
+  "credits_remaining": 304,
   "refreshed": [
     "BUNDESLIGA",
     "EPL",
@@ -36,14 +36,12 @@
     "CUP: Viking FK"
   ],
   "log": [
-    "lock: Leeds United to win (Liverpool v Leeds United) @ +310",
-    "lock: Draw (Ipswich Town v Newcastle United) @ +275",
-    "grade: Leeds United to win (Liverpool v Leeds United 0-0) -> lost",
-    "grade: Draw (Ipswich Town v Newcastle United 0-3) -> lost",
-    "odds: EPL 21 games, 3 bets clear the bar (h2h 63/63 priced (0 derived), totals 38/48 priced (28 derived))",
-    "odds: LALIGA 15 games, 1 bets clear the bar (h2h 45/45 priced (0 derived), totals 30/30 priced (22 derived))",
-    "odds: BUNDESLIGA 12 games, 1 bets clear the bar (h2h 36/36 priced (0 derived), totals 28/28 priced (24 derived))",
-    "odds: SERIEA 16 games, 0 bets clear the bar (h2h 48/48 priced (0 derived), totals 32/32 priced (26 derived))",
-    "odds: LIGUE1 12 games, 0 bets clear the bar (h2h 9/9 priced (0 derived), totals 6/6 priced (6 derived))"
+    "lock: Everton to win (Brighton and Hove Albion v Everton) @ +400",
+    "lock: Draw (Arsenal v Bournemouth) @ +333",
+    "odds: EPL 21 games, 0 bets clear the bar (h2h 63/63 priced (0 derived), totals 34/36 priced (20 derived))",
+    "odds: LALIGA 15 games, 1 bets clear the bar (h2h 45/45 priced (0 derived), totals 30/30 priced (18 derived))",
+    "odds: BUNDESLIGA 12 games, 0 bets clear the bar (h2h 36/36 priced (0 derived), totals 26/28 priced (22 derived))",
+    "odds: SERIEA 15 games, 0 bets clear the bar (h2h 45/45 priced (0 derived), totals 28/30 priced (20 derived))",
+    "odds: LIGUE1 12 games, 0 bets clear the bar (h2h 36/36 priced (0 derived), totals 26/26 priced (26 derived))"
   ]
 }
