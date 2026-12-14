@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T05:34:30Z",
+  "updated": "2026-12-14T23:17:56Z",
   "record": {
     "wins": 9,
     "losses": 21,
@@ -23,29 +23,11 @@
     "clv_n": 66
   },
   "credits_remaining": 290,
-  "refreshed": [
-    "EPL",
-    "LALIGA",
-    "SERIEA"
-  ],
+  "refreshed": [],
   "unmatched_teams": [
     "CUP: LASK",
     "CUP: Shakhtar Donetsk",
     "CUP: Viking FK"
   ],
-  "log": [
-    "lock: Draw (Lyon v Marseille) @ +270",
-    "lock: Draw (Coventry City v Aston Villa) @ +275",
-    "lock: TSG Hoffenheim to win (TSG Hoffenheim v Bayern Munich) @ +290",
-    "lock: Athletic Bilbao to win (Deportivo La Coruña v Athletic Bilbao) @ +130",
-    "grade: Draw (Coventry City v Aston Villa 0-6) -> lost",
-    "grade: Everton to win (Brighton and Hove Albion v Everton 2-1) -> lost",
-    "grade: Draw (Arsenal v Bournemouth 4-1) -> lost",
-    "grade: Draw (Lyon v Marseille 1-2) -> lost",
-    "grade: TSG Hoffenheim to win (TSG Hoffenheim v Bayern Munich 3-1) -> won",
-    "grade: Athletic Bilbao to win (Deportivo La Coruña v Athletic Bilbao 1-1) -> lost",
-    "odds: EPL 21 games, 0 bets clear the bar (h2h 63/63 priced (0 derived), totals 26/26 priced (18 derived))",
-    "odds: LALIGA 21 games, 0 bets clear the bar (h2h 63/63 priced (0 derived), totals 42/42 priced (26 derived))",
-    "odds: SERIEA 22 games, 0 bets clear the bar (h2h 36/36 priced (0 derived), totals 24/24 priced (20 derived))"
-  ]
+  "log": []
 }
