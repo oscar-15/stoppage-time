@@ -1,33 +1,31 @@
 {
-  "updated": "2026-12-13T14:57:59Z",
+  "updated": "2026-12-14T05:34:30Z",
   "record": {
     "wins": 9,
-    "losses": 20,
+    "losses": 21,
     "voids": 0,
-    "units": 1.18,
-    "roi": 0.0407,
-    "graded": 29,
-    "avg_clv": 0.0235,
-    "beat_close": 0.812,
-    "clv_n": 16
+    "units": 0.18,
+    "roi": 0.006,
+    "graded": 30,
+    "avg_clv": 0.0204,
+    "beat_close": 0.765,
+    "clv_n": 17
   },
   "lean_record": {
-    "wins": 40,
-    "losses": 52,
+    "wins": 41,
+    "losses": 56,
     "voids": 0,
-    "units": 7.71,
-    "roi": 0.0838,
-    "graded": 92,
-    "avg_clv": -0.0005,
-    "beat_close": 0.603,
-    "clv_n": 63
+    "units": 6.61,
+    "roi": 0.0681,
+    "graded": 97,
+    "avg_clv": 0.0014,
+    "beat_close": 0.621,
+    "clv_n": 66
   },
-  "credits_remaining": 304,
+  "credits_remaining": 290,
   "refreshed": [
-    "BUNDESLIGA",
     "EPL",
     "LALIGA",
-    "LIGUE1",
     "SERIEA"
   ],
   "unmatched_teams": [
@@ -36,12 +34,18 @@
     "CUP: Viking FK"
   ],
   "log": [
-    "lock: Everton to win (Brighton and Hove Albion v Everton) @ +400",
-    "lock: Draw (Arsenal v Bournemouth) @ +333",
-    "odds: EPL 21 games, 0 bets clear the bar (h2h 63/63 priced (0 derived), totals 34/36 priced (20 derived))",
-    "odds: LALIGA 15 games, 1 bets clear the bar (h2h 45/45 priced (0 derived), totals 30/30 priced (18 derived))",
-    "odds: BUNDESLIGA 12 games, 0 bets clear the bar (h2h 36/36 priced (0 derived), totals 26/28 priced (22 derived))",
-    "odds: SERIEA 15 games, 0 bets clear the bar (h2h 45/45 priced (0 derived), totals 28/30 priced (20 derived))",
-    "odds: LIGUE1 12 games, 0 bets clear the bar (h2h 36/36 priced (0 derived), totals 26/26 priced (26 derived))"
+    "lock: Draw (Lyon v Marseille) @ +270",
+    "lock: Draw (Coventry City v Aston Villa) @ +275",
+    "lock: TSG Hoffenheim to win (TSG Hoffenheim v Bayern Munich) @ +290",
+    "lock: Athletic Bilbao to win (Deportivo La Coruña v Athletic Bilbao) @ +130",
+    "grade: Draw (Coventry City v Aston Villa 0-6) -> lost",
+    "grade: Everton to win (Brighton and Hove Albion v Everton 2-1) -> lost",
+    "grade: Draw (Arsenal v Bournemouth 4-1) -> lost",
+    "grade: Draw (Lyon v Marseille 1-2) -> lost",
+    "grade: TSG Hoffenheim to win (TSG Hoffenheim v Bayern Munich 3-1) -> won",
+    "grade: Athletic Bilbao to win (Deportivo La Coruña v Athletic Bilbao 1-1) -> lost",
+    "odds: EPL 21 games, 0 bets clear the bar (h2h 63/63 priced (0 derived), totals 26/26 priced (18 derived))",
+    "odds: LALIGA 21 games, 0 bets clear the bar (h2h 63/63 priced (0 derived), totals 42/42 priced (26 derived))",
+    "odds: SERIEA 22 games, 0 bets clear the bar (h2h 36/36 priced (0 derived), totals 24/24 priced (20 derived))"
   ]
 }
