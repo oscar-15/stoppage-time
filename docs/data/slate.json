@@ -166,5 +166,173 @@
       }
     ],
     "updated": "2026-12-17T07:06:01Z"
+  },
+  {
+    "id": "026080c40e97796947786400a5843ec9",
+    "comp": "BUNDESLIGA",
+    "comp_name": "Bundesliga",
+    "kickoff": "2026-12-18T19:30:00Z",
+    "home": "Bayern Munich",
+    "away": "Werder Bremen",
+    "source": "Pinnacle",
+    "result": {
+      "home": {
+        "p": 0.7135,
+        "fair": "-249",
+        "us": {
+          "price": 1.36,
+          "american": "-278",
+          "book": "MGM"
+        },
+        "edge": -0.0296
+      },
+      "draw": {
+        "p": 0.1579,
+        "fair": "+533",
+        "us": {
+          "price": 6.0,
+          "american": "+500",
+          "book": "Bally Bet"
+        },
+        "edge": -0.0526
+      },
+      "away": {
+        "p": 0.1286,
+        "fair": "+678",
+        "us": {
+          "price": 7.5,
+          "american": "+650",
+          "book": "Bally Bet"
+        },
+        "edge": -0.0356
+      }
+    },
+    "xg": [
+      2.8,
+      1.15
+    ],
+    "pinnacle_total_line": 3.75,
+    "totals": [
+      {
+        "line": 1.5,
+        "over": {
+          "p": 0.9079,
+          "fair": "-986"
+        },
+        "under": {
+          "p": 0.0921,
+          "fair": "+986"
+        }
+      },
+      {
+        "line": 2.5,
+        "over": {
+          "p": 0.7547,
+          "fair": "-308"
+        },
+        "under": {
+          "p": 0.2453,
+          "fair": "+308"
+        }
+      },
+      {
+        "line": 3.5,
+        "over": {
+          "p": 0.557,
+          "fair": "-126",
+          "us": {
+            "price": 1.67,
+            "american": "-149",
+            "book": "MGM"
+          },
+          "edge": -0.0699
+        },
+        "under": {
+          "p": 0.443,
+          "fair": "+126",
+          "us": {
+            "price": 2.25,
+            "american": "+125",
+            "book": "Bally Bet"
+          },
+          "edge": -0.0031
+        }
+      }
+    ],
+    "btts": {
+      "yes": {
+        "p": 0.6461,
+        "fair": "-183"
+      },
+      "no": {
+        "p": 0.3539,
+        "fair": "+183"
+      }
+    },
+    "handicaps": [
+      {
+        "line": -1.5,
+        "home": {
+          "p": 0.5135,
+          "fair": "-106"
+        },
+        "away": {
+          "p": 0.4865,
+          "fair": "+106"
+        }
+      },
+      {
+        "line": -0.5,
+        "home": {
+          "p": 0.7126,
+          "fair": "-248"
+        },
+        "away": {
+          "p": 0.2874,
+          "fair": "+248"
+        }
+      },
+      {
+        "line": 0.5,
+        "home": {
+          "p": 0.8724,
+          "fair": "-683"
+        },
+        "away": {
+          "p": 0.1276,
+          "fair": "+683"
+        }
+      },
+      {
+        "line": 1.5,
+        "home": {
+          "p": 0.9527,
+          "fair": "-2014"
+        },
+        "away": {
+          "p": 0.0473,
+          "fair": "+2014"
+        }
+      }
+    ],
+    "scores": [
+      {
+        "score": "2-1",
+        "p": 0.0868
+      },
+      {
+        "score": "3-1",
+        "p": 0.081
+      },
+      {
+        "score": "2-0",
+        "p": 0.0752
+      },
+      {
+        "score": "3-0",
+        "p": 0.0701
+      }
+    ],
+    "updated": "2026-12-17T14:14:27Z"
   }
 ]
