@@ -1,1 +1,170 @@
-[]
+[
+  {
+    "id": "a59c135ff20f24b122d68dc19653f8b5",
+    "comp": "SERIEA",
+    "comp_name": "Serie A",
+    "kickoff": "2026-12-18T17:30:00Z",
+    "home": "Frosinone",
+    "away": "Lazio",
+    "source": "Pinnacle",
+    "result": {
+      "home": {
+        "p": 0.3192,
+        "fair": "+213",
+        "us": {
+          "price": 2.9,
+          "american": "+190",
+          "book": "FanDuel"
+        },
+        "edge": -0.0743
+      },
+      "draw": {
+        "p": 0.241,
+        "fair": "+315",
+        "us": {
+          "price": 4.0,
+          "american": "+300",
+          "book": "MGM"
+        },
+        "edge": -0.0359
+      },
+      "away": {
+        "p": 0.4398,
+        "fair": "+127",
+        "us": {
+          "price": 2.2,
+          "american": "+120",
+          "book": "BetRivers"
+        },
+        "edge": -0.0325
+      }
+    },
+    "xg": [
+      1.7,
+      2.0
+    ],
+    "pinnacle_total_line": 3.5,
+    "totals": [
+      {
+        "line": 1.5,
+        "over": {
+          "p": 0.8883,
+          "fair": "-795"
+        },
+        "under": {
+          "p": 0.1117,
+          "fair": "+795"
+        }
+      },
+      {
+        "line": 2.5,
+        "over": {
+          "p": 0.715,
+          "fair": "-251"
+        },
+        "under": {
+          "p": 0.285,
+          "fair": "+251"
+        }
+      },
+      {
+        "line": 3.5,
+        "over": {
+          "p": 0.5064,
+          "fair": "-103",
+          "us": {
+            "price": 1.87,
+            "american": "-115",
+            "book": "BetRivers"
+          },
+          "edge": -0.053
+        },
+        "under": {
+          "p": 0.4936,
+          "fair": "+103",
+          "us": {
+            "price": 1.89,
+            "american": "-112",
+            "book": "MGM"
+          },
+          "edge": -0.0671
+        }
+      }
+    ],
+    "btts": {
+      "yes": {
+        "p": 0.7112,
+        "fair": "-246"
+      },
+      "no": {
+        "p": 0.2888,
+        "fair": "+246"
+      }
+    },
+    "handicaps": [
+      {
+        "line": -1.5,
+        "home": {
+          "p": 0.1654,
+          "fair": "+505"
+        },
+        "away": {
+          "p": 0.8346,
+          "fair": "-505"
+        }
+      },
+      {
+        "line": -0.5,
+        "home": {
+          "p": 0.3287,
+          "fair": "+204"
+        },
+        "away": {
+          "p": 0.6713,
+          "fair": "-204"
+        }
+      },
+      {
+        "line": 0.5,
+        "home": {
+          "p": 0.5508,
+          "fair": "-123"
+        },
+        "away": {
+          "p": 0.4492,
+          "fair": "+123"
+        }
+      },
+      {
+        "line": 1.5,
+        "home": {
+          "p": 0.7438,
+          "fair": "-290"
+        },
+        "away": {
+          "p": 0.2562,
+          "fair": "+290"
+        }
+      }
+    ],
+    "scores": [
+      {
+        "score": "1-1",
+        "p": 0.0881
+      },
+      {
+        "score": "1-2",
+        "p": 0.0841
+      },
+      {
+        "score": "2-2",
+        "p": 0.0715
+      },
+      {
+        "score": "2-1",
+        "p": 0.0714
+      }
+    ],
+    "updated": "2026-12-17T07:06:01Z"
+  }
+]
