@@ -156,7 +156,7 @@
     "price": 1.56,
     "american": "-179",
     "book": "Hard Rock",
-    "status": "pending",
+    "status": "locked",
     "created": "2026-12-18T23:33:44Z",
     "strategy": "shop",
     "p": 0.6475,
@@ -168,7 +168,8 @@
     "tier": "lean",
     "close_fair": 0.6791,
     "clv": 0.0594,
-    "close_checked": "2026-12-19T08:30:10Z"
+    "close_checked": "2026-12-19T08:30:10Z",
+    "locked": "2026-12-19T14:33:32Z"
   },
   {
     "id": "db66ca98c55cc867b1bec7b9522dd070:h2h:Draw:",
