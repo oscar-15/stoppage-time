@@ -1,5 +1,32 @@
 [
   {
+    "id": "e37452b3e3fadd50727efd890672c99b:h2h:Draw:",
+    "event_id": "e37452b3e3fadd50727efd890672c99b",
+    "sport_key": "soccer_spain_la_liga",
+    "comp": "LALIGA",
+    "comp_name": "La Liga",
+    "home": "Getafe",
+    "away": "Levante",
+    "kickoff": "2026-12-20T17:30:00Z",
+    "market": "h2h",
+    "selection": "Draw",
+    "point": null,
+    "label": "Draw",
+    "price": 3.25,
+    "american": "+225",
+    "book": "MGM",
+    "status": "pending",
+    "created": "2026-12-19T18:44:53Z",
+    "strategy": "shop",
+    "p": 0.3121,
+    "model_p": 0.3121,
+    "market_p": 0.3077,
+    "ev": 0.0142,
+    "fair_src": "Pinnacle",
+    "open_fair": 0.3121,
+    "tier": "lean"
+  },
+  {
     "id": "26db0f34cd9185b4ee432fa46b96cbcb:h2h:Home:",
     "event_id": "26db0f34cd9185b4ee432fa46b96cbcb",
     "sport_key": "soccer_spain_la_liga",
@@ -24,7 +51,10 @@
     "ev": 0.0352,
     "fair_src": "Pinnacle",
     "open_fair": 0.2588,
-    "tier": "pick"
+    "tier": "pick",
+    "close_fair": 0.2585,
+    "clv": 0.0341,
+    "close_checked": "2026-12-19T18:44:53Z"
   },
   {
     "id": "ee0009f28c6f14f1b2a19ced97417757:h2h:Draw:",
@@ -51,7 +81,37 @@
     "ev": 0.0222,
     "fair_src": "Pinnacle",
     "open_fair": 0.2621,
-    "tier": "pick"
+    "tier": "pick",
+    "close_fair": 0.2592,
+    "clv": 0.0109,
+    "close_checked": "2026-12-19T18:44:53Z"
+  },
+  {
+    "id": "4f187b95a94aa710c1110225c05a7313:h2h:Draw:",
+    "event_id": "4f187b95a94aa710c1110225c05a7313",
+    "sport_key": "soccer_epl",
+    "comp": "EPL",
+    "comp_name": "Premier League",
+    "home": "Nottingham Forest",
+    "away": "Everton",
+    "kickoff": "2026-12-20T14:00:00Z",
+    "market": "h2h",
+    "selection": "Draw",
+    "point": null,
+    "label": "Draw",
+    "price": 3.5,
+    "american": "+250",
+    "book": "MGM",
+    "status": "pending",
+    "created": "2026-12-19T18:44:53Z",
+    "strategy": "shop",
+    "p": 0.2872,
+    "model_p": 0.2872,
+    "market_p": 0.2857,
+    "ev": 0.0054,
+    "fair_src": "Pinnacle",
+    "open_fair": 0.2872,
+    "tier": "lean"
   },
   {
     "id": "609b2e14389497dc5d19d823b8afba64:h2h:Away:",
@@ -78,7 +138,10 @@
     "ev": 0.0187,
     "fair_src": "Pinnacle",
     "open_fair": 0.2547,
-    "tier": "lean"
+    "tier": "lean",
+    "close_fair": 0.2576,
+    "clv": 0.0302,
+    "close_checked": "2026-12-19T18:44:53Z"
   },
   {
     "id": "97932228df42d4a81f22f3863058756c:totals:Over:3.5",
@@ -96,7 +159,7 @@
     "price": 1.88,
     "american": "-114",
     "book": "BetRivers",
-    "status": "pending",
+    "status": "locked",
     "created": "2026-12-18T08:04:55Z",
     "strategy": "shop",
     "p": 0.5348,
@@ -108,7 +171,8 @@
     "tier": "lean",
     "close_fair": 0.5923,
     "clv": 0.1135,
-    "close_checked": "2026-12-19T08:30:10Z"
+    "close_checked": "2026-12-19T08:30:10Z",
+    "locked": "2026-12-19T18:44:53Z"
   },
   {
     "id": "6a21bda9a4928a268d1cf1c325cc4c2e:h2h:Draw:",
@@ -126,7 +190,7 @@
     "price": 4.0,
     "american": "+300",
     "book": "BetRivers",
-    "status": "pending",
+    "status": "locked",
     "created": "2026-12-18T23:33:44Z",
     "strategy": "shop",
     "p": 0.253,
@@ -138,7 +202,8 @@
     "tier": "lean",
     "close_fair": 0.246,
     "clv": -0.016,
-    "close_checked": "2026-12-19T08:30:10Z"
+    "close_checked": "2026-12-19T08:30:10Z",
+    "locked": "2026-12-19T18:44:53Z"
   },
   {
     "id": "4e063d889e9d5d8bc623315204500961:h2h:Home:",
@@ -156,7 +221,7 @@
     "price": 1.56,
     "american": "-179",
     "book": "Hard Rock",
-    "status": "locked",
+    "status": "won",
     "created": "2026-12-18T23:33:44Z",
     "strategy": "shop",
     "p": 0.6475,
@@ -169,7 +234,9 @@
     "close_fair": 0.6791,
     "clv": 0.0594,
     "close_checked": "2026-12-19T08:30:10Z",
-    "locked": "2026-12-19T14:33:32Z"
+    "locked": "2026-12-19T14:33:32Z",
+    "units": 0.56,
+    "final": "4-0"
   },
   {
     "id": "db66ca98c55cc867b1bec7b9522dd070:h2h:Draw:",

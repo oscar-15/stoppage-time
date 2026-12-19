@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T14:33:32Z",
+  "updated": "2026-12-19T18:44:53Z",
   "record": {
     "wins": 9,
     "losses": 21,
@@ -12,24 +12,35 @@
     "clv_n": 17
   },
   "lean_record": {
-    "wins": 41,
+    "wins": 42,
     "losses": 56,
     "voids": 0,
-    "units": 6.61,
-    "roi": 0.0681,
-    "graded": 97,
-    "avg_clv": 0.0023,
-    "beat_close": 0.627,
-    "clv_n": 67
+    "units": 7.17,
+    "roi": 0.0732,
+    "graded": 98,
+    "avg_clv": 0.0036,
+    "beat_close": 0.623,
+    "clv_n": 69
   },
-  "credits_remaining": 254,
-  "refreshed": [],
+  "credits_remaining": 244,
+  "refreshed": [
+    "BUNDESLIGA",
+    "EPL",
+    "LALIGA",
+    "SERIEA"
+  ],
   "unmatched_teams": [
     "CUP: LASK",
     "CUP: Shakhtar Donetsk",
     "CUP: Viking FK"
   ],
   "log": [
-    "lock: Sevilla to win (Sevilla v Real Racing Club de Santander) @ -179"
+    "lock: Over 3.5 goals (RB Leipzig v Borussia Dortmund) @ -114",
+    "lock: Draw (Liverpool v Tottenham Hotspur) @ +300",
+    "grade: Sevilla to win (Sevilla v Real Racing Club de Santander 4-0) -> won",
+    "odds: EPL 16 games, 1 bets clear the bar (h2h 48/48 priced (0 derived), totals 32/32 priced (26 derived))",
+    "odds: LALIGA 18 games, 1 bets clear the bar (h2h 54/54 priced (0 derived), totals 34/36 priced (16 derived))",
+    "odds: BUNDESLIGA 13 games, 0 bets clear the bar (h2h 39/39 priced (0 derived), totals 26/26 priced (20 derived))",
+    "odds: SERIEA 17 games, 0 bets clear the bar (h2h 51/51 priced (0 derived), totals 34/34 priced (24 derived))"
   ]
 }
