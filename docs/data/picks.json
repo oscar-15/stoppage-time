@@ -129,7 +129,7 @@
     "price": 4.0,
     "american": "+300",
     "book": "Hard Rock",
-    "status": "pending",
+    "status": "won",
     "created": "2026-12-19T08:30:10Z",
     "strategy": "shop",
     "p": 0.2547,
@@ -141,7 +141,10 @@
     "tier": "lean",
     "close_fair": 0.2576,
     "clv": 0.0302,
-    "close_checked": "2026-12-19T18:44:53Z"
+    "close_checked": "2026-12-19T18:44:53Z",
+    "locked": "2026-12-19T21:59:51Z",
+    "units": 3.0,
+    "final": "0-3"
   },
   {
     "id": "97932228df42d4a81f22f3863058756c:totals:Over:3.5",
@@ -159,7 +162,7 @@
     "price": 1.88,
     "american": "-114",
     "book": "BetRivers",
-    "status": "locked",
+    "status": "lost",
     "created": "2026-12-18T08:04:55Z",
     "strategy": "shop",
     "p": 0.5348,
@@ -172,7 +175,9 @@
     "close_fair": 0.5923,
     "clv": 0.1135,
     "close_checked": "2026-12-19T08:30:10Z",
-    "locked": "2026-12-19T18:44:53Z"
+    "locked": "2026-12-19T18:44:53Z",
+    "units": -1.0,
+    "final": "2-0"
   },
   {
     "id": "6a21bda9a4928a268d1cf1c325cc4c2e:h2h:Draw:",
@@ -190,7 +195,7 @@
     "price": 4.0,
     "american": "+300",
     "book": "BetRivers",
-    "status": "locked",
+    "status": "lost",
     "created": "2026-12-18T23:33:44Z",
     "strategy": "shop",
     "p": 0.253,
@@ -203,7 +208,9 @@
     "close_fair": 0.246,
     "clv": -0.016,
     "close_checked": "2026-12-19T08:30:10Z",
-    "locked": "2026-12-19T18:44:53Z"
+    "locked": "2026-12-19T18:44:53Z",
+    "units": -1.0,
+    "final": "2-1"
   },
   {
     "id": "4e063d889e9d5d8bc623315204500961:h2h:Home:",
