@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T23:33:44Z",
+  "updated": "2026-12-19T02:34:23Z",
   "record": {
     "wins": 9,
     "losses": 21,
@@ -23,17 +23,11 @@
     "clv_n": 66
   },
   "credits_remaining": 262,
-  "refreshed": [
-    "EPL",
-    "LALIGA"
-  ],
+  "refreshed": [],
   "unmatched_teams": [
     "CUP: LASK",
     "CUP: Shakhtar Donetsk",
     "CUP: Viking FK"
   ],
-  "log": [
-    "odds: EPL 20 games, 1 bets clear the bar (h2h 60/60 priced (0 derived), totals 44/44 priced (34 derived))",
-    "odds: LALIGA 20 games, 1 bets clear the bar (h2h 60/60 priced (0 derived), totals 40/40 priced (24 derived))"
-  ]
+  "log": []
 }
