@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T21:59:51Z",
+  "updated": "2026-12-20T00:46:20Z",
   "record": {
     "wins": 9,
     "losses": 21,
@@ -29,10 +29,5 @@
     "CUP: Shakhtar Donetsk",
     "CUP: Viking FK"
   ],
-  "log": [
-    "lock: Juventus to win (AS Roma v Juventus) @ +300",
-    "grade: Draw (Liverpool v Tottenham Hotspur 2-1) -> lost",
-    "grade: Over 3.5 goals (RB Leipzig v Borussia Dortmund 2-0) -> lost",
-    "grade: Juventus to win (AS Roma v Juventus 0-3) -> won"
-  ]
+  "log": []
 }
