@@ -1,32 +1,30 @@
 {
-  "updated": "2026-12-20T17:11:12Z",
+  "updated": "2026-12-20T20:41:25Z",
   "record": {
     "wins": 10,
-    "losses": 22,
+    "losses": 23,
     "voids": 0,
-    "units": 1.68,
-    "roi": 0.0525,
-    "graded": 32,
+    "units": 0.68,
+    "roi": 0.0206,
+    "graded": 33,
     "avg_clv": 0.0201,
     "beat_close": 0.75,
     "clv_n": 20
   },
   "lean_record": {
     "wins": 44,
-    "losses": 59,
+    "losses": 60,
     "voids": 0,
-    "units": 7.73,
-    "roi": 0.075,
-    "graded": 103,
-    "avg_clv": 0.0046,
-    "beat_close": 0.639,
-    "clv_n": 72
+    "units": 6.73,
+    "roi": 0.0647,
+    "graded": 104,
+    "avg_clv": 0.0047,
+    "beat_close": 0.644,
+    "clv_n": 73
   },
-  "credits_remaining": 214,
+  "credits_remaining": 210,
   "refreshed": [
-    "BUNDESLIGA",
-    "LALIGA",
-    "SERIEA"
+    "EPL"
   ],
   "unmatched_teams": [
     "CUP: LASK",
@@ -34,17 +32,9 @@
     "CUP: Viking FK"
   ],
   "log": [
-    "lock: Celta Vigo to win (Celta Vigo v Atlético Madrid) @ +300",
-    "lock: Draw (SC Freiburg v VfB Stuttgart) @ +290",
-    "lock: Draw (Nottingham Forest v Everton) @ +250",
-    "lock: Draw (Sunderland v Crystal Palace) @ +250",
-    "lock: Rayo Vallecano to win (Rayo Vallecano v Málaga) @ -179",
-    "grade: Draw (Nottingham Forest v Everton 2-1) -> lost",
-    "grade: Draw (Sunderland v Crystal Palace 2-2) -> won",
-    "grade: Draw (SC Freiburg v VfB Stuttgart 2-1) -> lost",
-    "grade: Rayo Vallecano to win (Rayo Vallecano v Málaga 3-2) -> won",
-    "odds: LALIGA 15 games, 1 bets clear the bar (h2h 45/45 priced (0 derived), totals 30/30 priced (16 derived))",
-    "odds: BUNDESLIGA 11 games, 0 bets clear the bar (h2h 33/33 priced (0 derived), totals 22/22 priced (14 derived))",
-    "odds: SERIEA 12 games, 0 bets clear the bar (h2h 36/36 priced (0 derived), totals 26/26 priced (20 derived))"
+    "lock: Draw (Getafe v Levante) @ +225",
+    "grade: Draw (Getafe v Levante 1-0) -> lost",
+    "grade: Celta Vigo to win (Celta Vigo v Atlético Madrid 0-2) -> lost",
+    "odds: EPL 22 games, 0 bets clear the bar (h2h 54/54 priced (0 derived), totals 22/22 priced (20 derived))"
   ]
 }
