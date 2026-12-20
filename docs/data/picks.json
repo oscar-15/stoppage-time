@@ -1,5 +1,32 @@
 [
   {
+    "id": "757d17128db67ba3b3eb351149229ff8:h2h:Home:",
+    "event_id": "757d17128db67ba3b3eb351149229ff8",
+    "sport_key": "soccer_spain_la_liga",
+    "comp": "LALIGA",
+    "comp_name": "La Liga",
+    "home": "Athletic Bilbao",
+    "away": "Real Betis",
+    "kickoff": "2026-12-21T20:00:00Z",
+    "market": "h2h",
+    "selection": "Home",
+    "point": null,
+    "label": "Athletic Bilbao to win",
+    "price": 2.0,
+    "american": "+100",
+    "book": "Hard Rock",
+    "status": "pending",
+    "created": "2026-12-20T12:00:23Z",
+    "strategy": "shop",
+    "p": 0.5104,
+    "model_p": 0.5104,
+    "market_p": 0.5,
+    "ev": 0.0207,
+    "fair_src": "Pinnacle",
+    "open_fair": 0.5104,
+    "tier": "pick"
+  },
+  {
     "id": "e37452b3e3fadd50727efd890672c99b:h2h:Draw:",
     "event_id": "e37452b3e3fadd50727efd890672c99b",
     "sport_key": "soccer_spain_la_liga",
@@ -25,9 +52,9 @@
     "fair_src": "Pinnacle",
     "open_fair": 0.3121,
     "tier": "lean",
-    "close_fair": 0.3006,
-    "clv": -0.0231,
-    "close_checked": "2026-12-20T06:06:07Z"
+    "close_fair": 0.2998,
+    "clv": -0.0257,
+    "close_checked": "2026-12-20T12:00:23Z"
   },
   {
     "id": "26db0f34cd9185b4ee432fa46b96cbcb:h2h:Home:",
@@ -55,9 +82,9 @@
     "fair_src": "Pinnacle",
     "open_fair": 0.2588,
     "tier": "pick",
-    "close_fair": 0.2528,
-    "clv": 0.0112,
-    "close_checked": "2026-12-20T06:06:07Z"
+    "close_fair": 0.2472,
+    "clv": -0.0111,
+    "close_checked": "2026-12-20T12:00:23Z"
   },
   {
     "id": "ee0009f28c6f14f1b2a19ced97417757:h2h:Draw:",
@@ -115,9 +142,9 @@
     "fair_src": "Pinnacle",
     "open_fair": 0.2872,
     "tier": "lean",
-    "close_fair": 0.2935,
-    "clv": 0.0272,
-    "close_checked": "2026-12-20T06:06:07Z"
+    "close_fair": 0.2954,
+    "clv": 0.0338,
+    "close_checked": "2026-12-20T12:00:23Z"
   },
   {
     "id": "d77966ec6ba0c8de6c15541c939b1485:h2h:Draw:",
@@ -144,7 +171,10 @@
     "ev": 0.0349,
     "fair_src": "Pinnacle",
     "open_fair": 0.2957,
-    "tier": "pick"
+    "tier": "pick",
+    "close_fair": 0.2966,
+    "clv": 0.0382,
+    "close_checked": "2026-12-20T12:00:23Z"
   },
   {
     "id": "28bfbdee12aebdbb2d7447d3b355f1ef:h2h:Home:",
@@ -171,7 +201,10 @@
     "ev": 0.0085,
     "fair_src": "Pinnacle",
     "open_fair": 0.6465,
-    "tier": "lean"
+    "tier": "lean",
+    "close_fair": 0.6531,
+    "clv": 0.0189,
+    "close_checked": "2026-12-20T12:00:23Z"
   },
   {
     "id": "609b2e14389497dc5d19d823b8afba64:h2h:Away:",
