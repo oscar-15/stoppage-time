@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T06:10:42Z",
+  "updated": "2026-12-21T16:03:43Z",
   "record": {
     "wins": 10,
     "losses": 23,
@@ -22,7 +22,7 @@
     "beat_close": 0.644,
     "clv_n": 73
   },
-  "credits_remaining": 206,
+  "credits_remaining": 202,
   "refreshed": [
     "EPL",
     "LALIGA"
@@ -33,7 +33,7 @@
     "CUP: Viking FK"
   ],
   "log": [
-    "odds: EPL 22 games, 0 bets clear the bar (h2h 66/66 priced (0 derived), totals 22/22 priced (20 derived))",
-    "odds: LALIGA 11 games, 0 bets clear the bar (h2h 33/33 priced (0 derived), totals 22/22 priced (12 derived))"
+    "odds: EPL 22 games, 0 bets clear the bar (h2h 66/66 priced (0 derived), totals 42/42 priced (34 derived))",
+    "odds: LALIGA 21 games, 1 bets clear the bar (h2h 63/63 priced (0 derived), totals 44/44 priced (26 derived))"
   ]
 }
