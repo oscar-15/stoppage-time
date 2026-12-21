@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T20:41:25Z",
+  "updated": "2026-12-21T00:20:45Z",
   "record": {
     "wins": 10,
     "losses": 23,
@@ -23,18 +23,11 @@
     "clv_n": 73
   },
   "credits_remaining": 210,
-  "refreshed": [
-    "EPL"
-  ],
+  "refreshed": [],
   "unmatched_teams": [
     "CUP: LASK",
     "CUP: Shakhtar Donetsk",
     "CUP: Viking FK"
   ],
-  "log": [
-    "lock: Draw (Getafe v Levante) @ +225",
-    "grade: Draw (Getafe v Levante 1-0) -> lost",
-    "grade: Celta Vigo to win (Celta Vigo v Atlético Madrid 0-2) -> lost",
-    "odds: EPL 22 games, 0 bets clear the bar (h2h 54/54 priced (0 derived), totals 22/22 priced (20 derived))"
-  ]
+  "log": []
 }
