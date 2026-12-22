@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T22:57:02Z",
+  "updated": "2026-12-22T03:49:48Z",
   "record": {
     "wins": 11,
     "losses": 23,
@@ -29,8 +29,5 @@
     "CUP: Shakhtar Donetsk",
     "CUP: Viking FK"
   ],
-  "log": [
-    "lock: Athletic Bilbao to win (Athletic Bilbao v Real Betis) @ +100",
-    "grade: Athletic Bilbao to win (Athletic Bilbao v Real Betis 2-1) -> won"
-  ]
+  "log": []
 }
