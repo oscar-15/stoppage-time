@@ -1,1 +1,170 @@
-[]
+[
+  {
+    "id": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
+    "comp": "EPL",
+    "comp_name": "Premier League",
+    "kickoff": "2026-12-26T12:30:00Z",
+    "home": "Aston Villa",
+    "away": "Leeds United",
+    "source": "Pinnacle",
+    "result": {
+      "home": {
+        "p": 0.4443,
+        "fair": "+125",
+        "us": {
+          "price": 2.2,
+          "american": "+120",
+          "book": "DK"
+        },
+        "edge": -0.0225
+      },
+      "draw": {
+        "p": 0.27,
+        "fair": "+270",
+        "us": {
+          "price": 3.6,
+          "american": "+260",
+          "book": "MGM"
+        },
+        "edge": -0.0279
+      },
+      "away": {
+        "p": 0.2856,
+        "fair": "+250",
+        "us": {
+          "price": 3.5,
+          "american": "+250",
+          "book": "FanDuel"
+        },
+        "edge": -0.0002
+      }
+    },
+    "xg": [
+      1.54,
+      1.19
+    ],
+    "pinnacle_total_line": 2.5,
+    "totals": [
+      {
+        "line": 1.5,
+        "over": {
+          "p": 0.764,
+          "fair": "-324"
+        },
+        "under": {
+          "p": 0.236,
+          "fair": "+324"
+        }
+      },
+      {
+        "line": 2.5,
+        "over": {
+          "p": 0.5155,
+          "fair": "-106",
+          "us": {
+            "price": 1.83,
+            "american": "-120",
+            "book": "BetRivers"
+          },
+          "edge": -0.0567
+        },
+        "under": {
+          "p": 0.4845,
+          "fair": "+106",
+          "us": {
+            "price": 1.94,
+            "american": "-106",
+            "book": "BetRivers"
+          },
+          "edge": -0.06
+        }
+      },
+      {
+        "line": 3.5,
+        "over": {
+          "p": 0.2941,
+          "fair": "+240"
+        },
+        "under": {
+          "p": 0.7059,
+          "fair": "-240"
+        }
+      }
+    ],
+    "btts": {
+      "yes": {
+        "p": 0.5541,
+        "fair": "-124"
+      },
+      "no": {
+        "p": 0.4459,
+        "fair": "+124"
+      }
+    },
+    "handicaps": [
+      {
+        "line": -1.5,
+        "home": {
+          "p": 0.2285,
+          "fair": "+338"
+        },
+        "away": {
+          "p": 0.7715,
+          "fair": "-338"
+        }
+      },
+      {
+        "line": -0.5,
+        "home": {
+          "p": 0.4475,
+          "fair": "+123"
+        },
+        "away": {
+          "p": 0.5525,
+          "fair": "-123"
+        }
+      },
+      {
+        "line": 0.5,
+        "home": {
+          "p": 0.7112,
+          "fair": "-246"
+        },
+        "away": {
+          "p": 0.2888,
+          "fair": "+246"
+        }
+      },
+      {
+        "line": 1.5,
+        "home": {
+          "p": 0.8794,
+          "fair": "-729"
+        },
+        "away": {
+          "p": 0.1206,
+          "fair": "+729"
+        }
+      }
+    ],
+    "scores": [
+      {
+        "score": "1-1",
+        "p": 0.1253
+      },
+      {
+        "score": "1-0",
+        "p": 0.0939
+      },
+      {
+        "score": "2-1",
+        "p": 0.092
+      },
+      {
+        "score": "2-0",
+        "p": 0.077
+      }
+    ],
+    "updated": "2026-12-25T02:59:28Z"
+  }
+]
