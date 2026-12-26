@@ -42,7 +42,7 @@
     "price": 1.53,
     "american": "-189",
     "book": "Hard Rock",
-    "status": "pending",
+    "status": "lost",
     "created": "2026-12-25T17:21:49Z",
     "strategy": "shop",
     "p": 0.6601,
@@ -54,7 +54,10 @@
     "tier": "lean",
     "close_fair": 0.6488,
     "clv": -0.0073,
-    "close_checked": "2026-12-26T15:38:23Z"
+    "close_checked": "2026-12-26T15:38:23Z",
+    "locked": "2026-12-26T20:03:15Z",
+    "units": -1.0,
+    "final": "1-1"
   },
   {
     "id": "e2a2fa09d2bd02cdc67c863c701b4d39:h2h:Away:",
@@ -72,7 +75,7 @@
     "price": 1.91,
     "american": "-110",
     "book": "DK",
-    "status": "locked",
+    "status": "won",
     "created": "2026-12-25T17:21:49Z",
     "strategy": "shop",
     "p": 0.5292,
@@ -85,7 +88,9 @@
     "close_fair": 0.5292,
     "clv": 0.0108,
     "close_checked": "2026-12-26T02:35:34Z",
-    "locked": "2026-12-26T15:38:23Z"
+    "locked": "2026-12-26T15:38:23Z",
+    "units": 0.91,
+    "final": "0-4"
   },
   {
     "id": "757d17128db67ba3b3eb351149229ff8:h2h:Home:",
