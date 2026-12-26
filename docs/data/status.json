@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T20:03:15Z",
+  "updated": "2026-12-26T23:34:15Z",
   "record": {
     "wins": 11,
     "losses": 23,
@@ -29,9 +29,5 @@
     "CUP: Shakhtar Donetsk",
     "CUP: Viking FK"
   ],
-  "log": [
-    "lock: Liverpool to win (Hull City v Liverpool) @ -189",
-    "grade: Liverpool to win (Hull City v Liverpool 1-1) -> lost",
-    "grade: Brighton and Hove Albion to win (Fulham v Brighton and Hove Albion 0-4) -> won"
-  ]
+  "log": []
 }
