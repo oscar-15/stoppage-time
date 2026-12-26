@@ -1,5 +1,32 @@
 [
   {
+    "id": "5b74cd66d034e40568553b0e702b69f1:h2h:Home:",
+    "event_id": "5b74cd66d034e40568553b0e702b69f1",
+    "sport_key": "soccer_epl",
+    "comp": "EPL",
+    "comp_name": "Premier League",
+    "home": "Manchester United",
+    "away": "Nottingham Forest",
+    "kickoff": "2026-12-27T16:30:00Z",
+    "market": "h2h",
+    "selection": "Home",
+    "point": null,
+    "label": "Manchester United to win",
+    "price": 2.2,
+    "american": "+120",
+    "book": "Hard Rock",
+    "status": "pending",
+    "created": "2026-12-26T15:38:23Z",
+    "strategy": "shop",
+    "p": 0.4569,
+    "model_p": 0.4569,
+    "market_p": 0.4545,
+    "ev": 0.0052,
+    "fair_src": "Pinnacle",
+    "open_fair": 0.4569,
+    "tier": "lean"
+  },
+  {
     "id": "680ffa7384c1137e4ff2049506e55af2:h2h:Away:",
     "event_id": "680ffa7384c1137e4ff2049506e55af2",
     "sport_key": "soccer_epl",
@@ -25,9 +52,9 @@
     "fair_src": "Pinnacle",
     "open_fair": 0.6601,
     "tier": "lean",
-    "close_fair": 0.661,
-    "clv": 0.0114,
-    "close_checked": "2026-12-26T02:35:34Z"
+    "close_fair": 0.6488,
+    "clv": -0.0073,
+    "close_checked": "2026-12-26T15:38:23Z"
   },
   {
     "id": "e2a2fa09d2bd02cdc67c863c701b4d39:h2h:Away:",
@@ -45,7 +72,7 @@
     "price": 1.91,
     "american": "-110",
     "book": "DK",
-    "status": "pending",
+    "status": "locked",
     "created": "2026-12-25T17:21:49Z",
     "strategy": "shop",
     "p": 0.5292,
@@ -57,7 +84,8 @@
     "tier": "lean",
     "close_fair": 0.5292,
     "clv": 0.0108,
-    "close_checked": "2026-12-26T02:35:34Z"
+    "close_checked": "2026-12-26T02:35:34Z",
+    "locked": "2026-12-26T15:38:23Z"
   },
   {
     "id": "757d17128db67ba3b3eb351149229ff8:h2h:Home:",
