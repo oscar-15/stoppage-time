@@ -24,7 +24,10 @@
     "ev": 0.0099,
     "fair_src": "Pinnacle",
     "open_fair": 0.6601,
-    "tier": "lean"
+    "tier": "lean",
+    "close_fair": 0.661,
+    "clv": 0.0114,
+    "close_checked": "2026-12-26T02:35:34Z"
   },
   {
     "id": "e2a2fa09d2bd02cdc67c863c701b4d39:h2h:Away:",
@@ -51,7 +54,10 @@
     "ev": 0.0108,
     "fair_src": "Pinnacle",
     "open_fair": 0.5292,
-    "tier": "lean"
+    "tier": "lean",
+    "close_fair": 0.5292,
+    "clv": 0.0108,
+    "close_checked": "2026-12-26T02:35:34Z"
   },
   {
     "id": "757d17128db67ba3b3eb351149229ff8:h2h:Home:",
