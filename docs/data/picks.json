@@ -24,7 +24,10 @@
     "ev": 0.0052,
     "fair_src": "Pinnacle",
     "open_fair": 0.4569,
-    "tier": "lean"
+    "tier": "lean",
+    "close_fair": 0.4633,
+    "clv": 0.0193,
+    "close_checked": "2026-12-27T02:48:38Z"
   },
   {
     "id": "680ffa7384c1137e4ff2049506e55af2:h2h:Away:",
