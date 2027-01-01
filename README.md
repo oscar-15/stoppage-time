@@ -1,7 +1,9 @@
-# January Challenge
+# 2027
 
-A 31-day run, bike and kettlebell challenge for January 2027.
-Open the site to see today's workout and tap **Mark done**. Check-offs are saved on your phone.
+A daily tracker for training, Network+ study, reading, drums and ASL.
+Open the site, do today's workout and habits, and tap them done.
+
+What you enter is saved only in your browser, never in this repo. Use **Plan → Backup** to copy it or move it to another phone.
 
 The page lives in `docs/index.html` and is published with GitHub Pages
 (Settings → Pages → Deploy from a branch → `main` / `docs`).

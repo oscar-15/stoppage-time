@@ -3,14 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>January Challenge</title>
-<meta name="description" content="31-day run, bike and kettlebell challenge.">
+<title>2027</title>
+<meta name="description" content="Daily training, study, reading and skills tracker.">
 <meta name="theme-color" content="#0f1115">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="2027">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
 <style>
   :root {
     --bg: #0f1115; --surface: #181b22; --surface-2: #20242d;
-    --line: rgba(255,255,255,0.08); --text: #f2f3f5; --muted: #9aa1ad; --faint: #646b78;
+    --line: rgba(255,255,255,0.08); --text: #f2f3f5; --muted: #9aa1ad; --faint: #7b8290;
     --run: #ff8a3d; --bike: #4cc9f0; --kb: #c77dff; --rest: #7a8494; --final: #ffd166;
+    --net: #7aa7ff; --read: #ffd166; --drums: #ff7b93; --asl: #58d6c0;
     --done: #5fd99a;
   }
   * { box-sizing: border-box; }
@@ -19,14 +26,16 @@
     font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
     font-size: 16px; line-height: 1.5; min-height: 100vh;
   }
-  main { max-width: 560px; margin: 0 auto; padding: max(20px, env(safe-area-inset-top)) 18px 60px; }
+  button, input, textarea { font: inherit; color: inherit; }
+  :focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+  main { max-width: 560px; margin: 0 auto; padding: max(20px, env(safe-area-inset-top)) 18px calc(100px + env(safe-area-inset-bottom)); }
   header h1 { font-size: 28px; line-height: 1.1; margin: 8px 0 4px; letter-spacing: -0.02em; }
   header p { margin: 0; color: var(--muted); font-size: 14px; }
 
   .progress { margin: 18px 0 22px; }
   .bar { height: 10px; background: var(--surface-2); border-radius: 99px; overflow: hidden; }
   .bar > div { height: 100%; background: var(--done); border-radius: 99px; transition: width .3s; }
-  .progress-row { display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); margin-top: 6px; }
+  .progress-row { display: flex; justify-content: space-between; gap: 12px; font-size: 13px; color: var(--muted); margin-top: 6px; }
 
   .today {
     background: var(--surface); border: 1px solid var(--line); border-radius: 18px;
@@ -39,25 +48,24 @@
   .today ul { padding-left: 20px; margin: 14px 0 0; }
   .today li { margin: 4px 0; }
   .note { color: var(--muted); font-size: 14px; margin-top: 12px; }
-  .alt { margin-top: 14px; padding: 12px 14px; border-radius: 12px; background: var(--surface-2);
-         border-left: 3px solid var(--bike); font-size: 14px; color: var(--text); }
+  .alt { margin-top: 14px; padding: 12px 14px; border-radius: 12px; background: var(--surface-2); font-size: 14px; }
   .alt strong { color: var(--bike); }
   button.check {
     width: 100%; margin-top: 18px; padding: 14px; font-size: 17px; font-weight: 700; border: 0;
-    border-radius: 12px; background: var(--accent); color: #0f1115; cursor: pointer;
+    border-radius: 12px; background: var(--accent, var(--done)); color: #0f1115; cursor: pointer;
   }
   button.check.is-done { background: var(--surface-2); color: var(--done); }
   .nav { display: flex; justify-content: space-between; margin-top: 12px; }
-  .nav button { background: none; border: 0; color: var(--muted); font-size: 14px; padding: 6px 2px; cursor: pointer; }
+  .nav button { background: none; border: 0; color: var(--muted); font-size: 14px; min-height: 44px; padding: 6px 2px; cursor: pointer; }
   .nav button:disabled { opacity: .3; }
 
   h3 { font-size: 15px; margin: 30px 0 10px; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
   .grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; }
   .dow { font-size: 11px; color: var(--faint); text-align: center; font-weight: 600; }
   .cell {
-    aspect-ratio: 1; border-radius: 10px; background: var(--surface); border: 1px solid var(--line);
+    aspect-ratio: 1; border-radius: 10px; background: var(--surface); border: 1px solid var(--line); padding: 0;
     display: flex; flex-direction: column; align-items: center; justify-content: center;
-    font-size: 13px; font-weight: 700; cursor: pointer; position: relative; color: var(--text);
+    font-size: 13px; font-weight: 700; cursor: pointer; color: var(--text);
   }
   .cell .dot { width: 6px; height: 6px; border-radius: 50%; margin-top: 3px; }
   .cell.done { background: color-mix(in srgb, var(--done) 22%, var(--surface)); border-color: var(--done); }
@@ -69,64 +77,74 @@
                          background: var(--c); margin-right: 5px; }
 
   .card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px; }
+  .card + .card { margin-top: 10px; }
   .card p { margin: 0 0 8px; } .card p:last-child { margin: 0; }
   table { width: 100%; border-collapse: collapse; font-size: 14px; }
   th, td { text-align: left; padding: 8px 4px; border-bottom: 1px solid var(--line); }
+  tr:last-child td { border-bottom: 0; }
   th { color: var(--muted); font-weight: 600; font-size: 12px; }
   footer { color: var(--faint); font-size: 12px; margin-top: 30px; text-align: center; }
+
+  /* Check rows: habits, topics, goals */
+  .rows { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+  .row { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 52px; padding: 11px 16px; text-align: left;
+         background: none; border: 0; border-bottom: 1px solid var(--line); cursor: pointer; }
+  .row:last-child { border-bottom: 0; }
+  .box { flex: none; width: 24px; height: 24px; border-radius: 8px; border: 2px solid var(--accent, var(--muted));
+         display: grid; place-items: center; font-size: 14px; font-weight: 800; color: transparent; }
+  .on .box { background: var(--done); border-color: var(--done); color: #0f1115; }
+  .row .t { flex: 1; min-width: 0; }
+  .row .t b { display: block; font-weight: 600; }
+  .row .t small { display: block; color: var(--muted); font-size: 13px; }
+  .on .t b { color: var(--muted); }
+  .row .n { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .row:focus-visible { outline-offset: -3px; }
+
+  .rough { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 30px 0 10px; }
+  .rough h3 { margin: 0; }
+  .pill { background: var(--surface-2); border: 1px solid var(--line); color: var(--muted); border-radius: 99px;
+          min-height: 44px; padding: 8px 14px; font-size: 13px; font-weight: 600; cursor: pointer; }
+  .pill[aria-pressed="true"] { background: var(--final); color: #0f1115; }
+
+  label.f { display: block; font-size: 14px; color: var(--muted); margin-top: 12px; }
+  label.f:first-child { margin-top: 0; }
+  input, textarea { width: 100%; margin-top: 4px; padding: 11px 12px; font-size: 16px; background: var(--surface-2);
+                    border: 1px solid var(--line); border-radius: 10px; }
+  textarea { min-height: 76px; resize: vertical; }
+  input[type=date] { color-scheme: dark; }
+  .inline { display: flex; gap: 8px; margin-top: 12px; align-items: flex-end; }
+  .inline > label { flex: 1; margin-top: 0; min-width: 0; }
+  .btn { background: var(--surface-2); border: 1px solid var(--line); border-radius: 10px; padding: 11px 16px; min-height: 46px;
+         font-weight: 600; cursor: pointer; white-space: nowrap; }
+  .btn.quiet { background: none; border: 0; color: var(--muted); font-weight: 500; padding: 8px 4px; }
+  .big { font-size: 30px; font-weight: 700; line-height: 1.1; letter-spacing: -0.02em; }
+  .scores { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .scores button { background: var(--surface-2); border: 1px solid var(--line); border-radius: 99px; min-height: 44px; padding: 4px 14px;
+                   font-weight: 700; font-size: 14px; cursor: pointer; }
+  .scores .ok { color: var(--done); border-color: var(--done); }
+  .book { margin-bottom: 0; }
+  .book.now { border-color: var(--read); }
+  .book .row { padding: 0; min-height: 44px; border: 0; }
+  .debt-head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+  .debt-head b { min-width: 0; overflow-wrap: anywhere; }
+
+  .tabs { position: fixed; left: 0; right: 0; bottom: 0; background: #14171d; border-top: 1px solid var(--line);
+          padding-bottom: env(safe-area-inset-bottom); z-index: 5; }
+  .tabs > div { max-width: 560px; margin: 0 auto; display: grid; grid-template-columns: repeat(5, 1fr); }
+  .tabs button { background: none; border: 0; min-height: 60px; padding: 8px 2px; color: var(--muted); font-size: 12px; font-weight: 600; cursor: pointer; }
+  .tabs svg { display: block; width: 22px; height: 22px; margin: 0 auto 3px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .tabs [aria-current] { color: var(--text); }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 </style>
 </head>
 <body>
-<main>
-  <header>
-    <div class="eyebrow">31 days · Run · Bike · Kettlebells</div>
-    <h1>January Challenge</h1>
-    <p id="sub"></p>
-  </header>
-
-  <div class="progress">
-    <div class="bar"><div id="bar" style="width:0"></div></div>
-    <div class="progress-row"><span id="count"></span><span id="streak"></span></div>
-  </div>
-
-  <section class="today" id="today"></section>
-
-  <h3>The month</h3>
-  <div class="grid" id="grid"></div>
-  <div class="legend">
-    <span style="--c:var(--run)">Run</span>
-    <span style="--c:var(--bike)">Bike</span>
-    <span style="--c:var(--kb)">Kettlebells</span>
-    <span style="--c:var(--rest)">Rest</span>
-  </div>
-
-  <h3>How it builds</h3>
-  <div class="card">
-    <table>
-      <tr><th>Week</th><th>Run</th><th>Bike (Wed/Sat)</th><th>KB</th></tr>
-      <tr><td>Jan 1–10</td><td>1 mi</td><td>15 / 20 min</td><td>2 rds</td></tr>
-      <tr><td>Jan 11–17</td><td>1.5 mi</td><td>20 / 25 min</td><td>3 rds</td></tr>
-      <tr><td>Jan 18–24</td><td>2 mi</td><td>25 / 30 min</td><td>3 rds</td></tr>
-      <tr><td>Jan 25–30</td><td>2.5 mi</td><td>30 / 40 min</td><td>4 rds</td></tr>
-      <tr><td>Jan 31</td><td colspan="3">🎉 3-mile finale</td></tr>
-    </table>
-  </div>
-
-  <h3>Ground rules</h3>
-  <div class="card">
-    <p>Walk breaks are always allowed on runs. Finish the distance, not the pace.</p>
-    <p>Bike rides count toward your Conqueror miles.</p>
-    <p>Keep breathing on every rep. Don't hold your breath.</p>
-    <p>Rain or wind on a run day? Use the indoor bike swap. It still counts as done.</p>
-    <p>Missed a day? Don't double up. Just do today's workout.</p>
-  </div>
-
-  <footer>Check-offs are saved on this phone.</footer>
-</main>
+<main id="app"></main>
+<nav class="tabs" aria-label="Sections"><div id="tabs"></div></nav>
 
 <script>
-const YEAR = 2027, MONTH = 0; // January 2027
+const YEAR = 2027;
 
+/* ---------- Training plan ---------- */
 const KB_ROUND = [
   "10 kettlebell swings",
   "8 goblet squats",
@@ -134,7 +152,6 @@ const KB_ROUND = [
   "8 kettlebell deadlifts",
   "6 overhead presses (each arm)"
 ];
-
 function weekFor(d) { return d <= 10 ? 0 : d <= 17 ? 1 : d <= 24 ? 2 : 3; }
 const RUN   = [1, 1.5, 2, 2.5];
 const BIKE  = [15, 20, 25, 30];
@@ -142,108 +159,313 @@ const LBIKE = [20, 25, 30, 40];
 const ROUNDS = [2, 3, 3, 4];
 const ALT_BIKE = [15, 20, 25, 30]; // rainy-day swap for run days
 
-function plan(d) {
-  if (d === 31) return { type: "final", label: "3-Mile Finale", tag: "Run", accent: "var(--final)",
+function plan(date) {
+  const jan = date.getMonth() === 0 && date.getFullYear() === YEAR, d = date.getDate();
+  if (jan && d === 31) return { label: "3-Mile Finale", tag: "Run", accent: "var(--final)",
     items: ["5 min easy walk to warm up", "3 miles. Walk breaks are fine", "5 min walk + stretch"],
     note: "You made it. Finish strong 🎉",
     alt: "40 min bike ride + 2 rounds of kettlebells" };
-  const dow = new Date(YEAR, MONTH, d).getDay(); // 0 Sun
-  const w = weekFor(d);
-  switch (dow) {
-    case 1: case 4: return { type: "kb", label: `Kettlebells · ${ROUNDS[w]} rounds`, tag: "Strength", accent: "var(--kb)",
-      items: KB_ROUND, note: `Do all 5 moves, rest 60–90 sec, repeat for ${ROUNDS[w]} rounds. Warm up with 2 min of marching or easy squats.` };
-    case 2: case 5: return { type: "run", label: `Run ${RUN[w]} mile${RUN[w] === 1 ? "" : "s"}`, tag: "Run", accent: "var(--run)",
+  const w = jan ? weekFor(d) : 3; // after January, hold the last week's level
+  const rounds = jan ? ROUNDS[w] : 3;
+  switch (date.getDay()) {
+    case 1: case 4: return { label: `Kettlebells · ${rounds} rounds`, tag: "Strength", accent: "var(--kb)",
+      items: KB_ROUND, note: `Do all 5 moves, rest 60–90 sec, repeat for ${rounds} rounds. Warm up with 2 min of marching or easy squats.` };
+    case 2: case 5: return { label: `Run ${RUN[w]} mile${RUN[w] === 1 ? "" : "s"}`, tag: "Run", accent: "var(--run)",
       items: ["5 min brisk walk warm-up", `${RUN[w]} mile${RUN[w] === 1 ? "" : "s"} run/walk at an easy pace`, "5 min walk cool-down"],
       note: "Easy means you could still talk in short sentences.",
       alt: `${ALT_BIKE[w]} min bike ride at a steady effort` };
-    case 3: return { type: "bike", label: `Bike ${BIKE[w]} min`, tag: "Bike", accent: "var(--bike)",
+    case 3: return { label: `Bike ${BIKE[w]} min`, tag: "Bike", accent: "var(--bike)",
       items: ["3 min easy spin", `${BIKE[w]} min steady ride`, "2 min easy spin"], note: "Steady effort. Count it toward Conqueror." };
-    case 6: return { type: "bike", label: `Long ride ${LBIKE[w]} min`, tag: "Bike", accent: "var(--bike)",
+    case 6: return { label: `Long ride ${LBIKE[w]} min`, tag: "Bike", accent: "var(--bike)",
       items: ["3 min easy spin", `${LBIKE[w]} min steady ride`, "2 min easy spin"], note: "Put on a show or music and settle in." };
-    default: return { type: "rest", label: "Rest day", tag: "Recover", accent: "var(--rest)",
-      items: ["Easy walk if you feel like it", "5–10 min of stretching", "Get to bed early"], note: "Recovery is part of the plan. Tap done once you've rested." };
+    default: return { label: "Rest day", tag: "Recover", accent: "var(--rest)",
+      items: [jan ? "Easy walk if you feel like it" : "Feeling good? An easy 1–2 mile run is your optional third run", "5–10 min of stretching", "Get to bed early"],
+      note: "Recovery is part of the plan. Tap done once you've rested." };
   }
 }
 
-const KEY = "jan-challenge-2027";
-let done = {};
-try { done = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) {}
-function save() { try { localStorage.setItem(KEY, JSON.stringify(done)); } catch (e) {} }
+/* ---------- Content ---------- */
+const HABITS = [
+  { id: "net",   name: "Network+",  full: "45 min of study",          min: "10 min: one video or 5 subnetting problems", goal: 5, accent: "var(--net)" },
+  { id: "read",  name: "Read",      full: "10 pages",                 min: "2 pages",            goal: 6, accent: "var(--read)" },
+  { id: "drums", name: "Drums",     full: "10–15 min on the pad",     min: "5 min on the pad",   goal: 4, accent: "var(--drums)" },
+  { id: "asl",   name: "ASL",       full: "10–15 min of practice",    min: "5 min: review signs you know", goal: 4, accent: "var(--asl)" }
+];
+const BOOKS = [
+  ["Extreme Ownership", "Jocko Willink & Leif Babin"],
+  ["The Courage to Be Disliked", "Ichiro Kishimi & Fumitake Koga"],
+  ["Man's Search for Meaning", "Viktor Frankl"],
+  ["Atomic Habits", "James Clear"],
+  ["The Psychology of Money", "Morgan Housel"],
+  ["Endure", "Alex Hutchinson"],
+  ["How to Win Friends and Influence People", "Dale Carnegie"],
+  ["The Seven Principles for Making Marriage Work", "John Gottman"],
+  ["The Whole-Brain Child", "Daniel Siegel & Tina Payne Bryson"],
+  ["Mastery", "Robert Greene. Long one, so start early"],
+  ["Letters from a Stoic", "Seneca"],
+  ["Meditations", "Marcus Aurelius (reread)"]
+];
+const PHASES = ["Shed: own it, let go", "Build: habits, money, body", "Lead: the people around you", "Level up: mastery and wisdom"];
+const MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+const TOPICS = [
+  { when: "January", name: "Networking concepts", pct: 23, items: [
+    ["1.1","OSI model"],["1.2","Appliances, applications and functions"],["1.3","Cloud concepts"],["1.4","Ports, protocols and traffic types"],
+    ["1.5","Cables, media and transceivers"],["1.6","Topologies and architectures"],["1.7","IPv4 addressing and subnetting"],["1.8","Modern networks: SDN, SD-WAN, zero trust, IPv6"]] },
+  { when: "Early February", name: "Network implementation", pct: 20, items: [
+    ["2.1","Routing"],["2.2","Switching and VLANs"],["2.3","Wireless"],["2.4","Physical installation"]] },
+  { when: "Late February", name: "Network operations", pct: 19, items: [
+    ["3.1","Documentation and processes"],["3.2","Network monitoring"],["3.3","Disaster recovery"],["3.4","DHCP, DNS and time services"],["3.5","Network access and management"]] },
+  { when: "Early March", name: "Network security", pct: 14, items: [
+    ["4.1","Security concepts"],["4.2","Types of attacks"],["4.3","Security features and defenses"]] },
+  { when: "Mid-March", name: "Troubleshooting", pct: 24, items: [
+    ["5.1","Troubleshooting method"],["5.2","Cabling and physical issues"],["5.3","Network service issues"],["5.4","Performance issues"],["5.5","Tools and commands"]] }
+];
+const TOPIC_COUNT = TOPICS.reduce((n, t) => n + t.items.length, 0);
+const GOALS = [
+  { name: "Winter Foundation · Jan 1 – Mar 19", note: "Rest and build. Small daily habits, no big pushes.", items: [
+    ["g-jan","Finish the January Challenge"],["g-conq","Conqueror Cursed Vessel by Jan 18"],["g-debtlist","List every debt and pick a payoff order"],["g-rhythm","Keep the weekly rhythm through February and March"]] },
+  { name: "Growth · Mar 20 – Dec 31", note: "The real kickoff starts on the spring equinox.", items: [
+    ["g-net","Pass Network+"],["g-next","Pick the next cert"],["g-5k","Race a 5K"],["g-10k","Race a 10K"],["g-half","Half marathon to close the year"],
+    ["g-song","Play a full song on drums"],["g-asl","Hold a basic conversation in ASL"],["g-107","Pass the Part 107 drone test (after Network+)"],["g-drone","First paid drone job"]] }
+];
 
-const now = new Date();
-const inJan = now.getFullYear() === YEAR && now.getMonth() === MONTH;
-const todayNum = inJan ? now.getDate() : null;
-let selected = todayNum || (now < new Date(YEAR, MONTH, 1) ? 1 : 31);
-
-function fmt(d) {
-  return new Date(YEAR, MONTH, d).toLocaleDateString("en-US", { weekday: "long", month: "short", day: "numeric" });
+/* ---------- Storage (this device only) ---------- */
+const JAN_KEY = "jan-challenge-2027", KEY = "plan-2027";
+function load(k) { try { const v = JSON.parse(localStorage.getItem(k) || "{}"); return v && typeof v === "object" ? v : {}; } catch (e) { return {}; } }
+function shape(s) {
+  const o = (v) => v && typeof v === "object" && !Array.isArray(v) ? v : {};
+  const a = (v) => Array.isArray(v) ? v : [];
+  return { workouts: o(s.workouts), habits: o(s.habits), rough: o(s.rough), topics: o(s.topics), goals: o(s.goals),
+    books: o(s.books), lessons: o(s.lessons), reviews: o(s.reviews),
+    scores: a(s.scores).map(Number).filter(n => n >= 0 && n <= 100),
+    debts: a(s.debts).filter(d => d && typeof d === "object").map(d => ({ name: String(d.name || ""), start: Number(d.start) || 0, now: Number(d.now) || 0 })),
+    exam: /^\d{4}-\d{2}-\d{2}$/.test(s.exam) ? s.exam : "2027-03-27", booked: !!s.booked };
+}
+let jan = load(JAN_KEY);            // same key as the original challenge, so old check-offs still count
+let S = shape(load(KEY));
+function save() {
+  try { localStorage.setItem(JAN_KEY, JSON.stringify(jan)); localStorage.setItem(KEY, JSON.stringify(S)); }
+  catch (e) { alert("This browser isn't letting the app save. Turn off private browsing and try again."); }
 }
 
-function renderSub() {
-  const sub = document.getElementById("sub");
-  const start = new Date(YEAR, MONTH, 1);
-  if (now < start) {
-    const days = Math.ceil((start - now) / 86400000);
-    sub.textContent = `Starts Friday, Jan 1 · ${days} day${days === 1 ? "" : "s"} to go`;
-  } else if (inJan) {
-    sub.textContent = `Day ${todayNum} of 31`;
-  } else {
-    sub.textContent = "Challenge complete. Nice work.";
-  }
+/* ---------- Dates ---------- */
+const pad = n => String(n).padStart(2, "0");
+const iso = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+const parse = s => { const [y, m, d] = s.split("-").map(Number); return new Date(y, m - 1, d); };
+const add = (d, n) => new Date(d.getFullYear(), d.getMonth(), d.getDate() + n);
+const midnight = () => { const n = new Date(); return new Date(n.getFullYear(), n.getMonth(), n.getDate()); };
+const daysBetween = (a, b) => Math.round((Date.UTC(b.getFullYear(), b.getMonth(), b.getDate()) - Date.UTC(a.getFullYear(), a.getMonth(), a.getDate())) / 86400000);
+const weekStart = d => add(d, -((d.getDay() + 6) % 7)); // Monday, so Sunday closes the week
+const fmt = (d, o) => d.toLocaleDateString("en-US", o || { weekday: "long", month: "short", day: "numeric" });
+const FIRST = new Date(YEAR, 0, 1), LAST = new Date(YEAR, 11, 31);
+const clamp = d => d < FIRST ? FIRST : d > LAST ? LAST : d;
+
+let today = midnight(), selected = clamp(today), month = selected.getMonth();
+let tab = ["today","train","study","books","plan"].includes(location.hash.slice(1)) ? location.hash.slice(1) : "today";
+
+const isJan = d => d.getFullYear() === YEAR && d.getMonth() === 0;
+const trained = d => isJan(d) ? !!jan[d.getDate()] : !!S.workouts[iso(d)];
+function toggleTrained(d) { if (isJan(d)) jan[d.getDate()] = !jan[d.getDate()]; else S.workouts[iso(d)] = !S.workouts[iso(d)]; }
+const habitOn = (d, id) => !!(S.habits[iso(d)] || {})[id];
+const weekCount = (d, test) => { const m = weekStart(d); let n = 0; for (let i = 0; i < 7; i++) if (test(add(m, i))) n++; return n; };
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const money = n => "$" + Math.round(n).toLocaleString("en-US");
+const bar = (n, of) => `<div class="bar"><div style="width:${of ? Math.max(0, Math.min(100, n / of * 100)) : 0}%"></div></div>`;
+const row = (act, id, on, title, sub, right, accent) =>
+  `<button class="row ${on ? "on" : ""}" aria-pressed="${!!on}" data-act="${act}" data-id="${id}" style="--accent:${accent || "var(--muted)"}">
+    <span class="box" aria-hidden="true">✓</span><span class="t"><b>${title}</b>${sub ? `<small>${sub}</small>` : ""}</span>${right ? `<span class="n">${right}</span>` : ""}</button>`;
+const head = (eyebrow, title, sub) => `<header><div class="eyebrow">${eyebrow}</div><h1>${title}</h1><p>${sub}</p></header>`;
+
+function streak() {
+  let n = 0, d = clamp(today);
+  if (!trained(d)) d = add(d, -1); // today not done yet doesn't break the streak
+  while (d >= FIRST && trained(d)) { n++; d = add(d, -1); }
+  return n;
 }
 
-function renderProgress() {
-  const n = Object.values(done).filter(Boolean).length;
-  document.getElementById("bar").style.width = (n / 31 * 100) + "%";
-  document.getElementById("count").textContent = `${n} / 31 days done`;
-  let streak = 0, d = todayNum || 31;
-  if (todayNum && !done[d]) d--; // today not done yet doesn't break streak
-  while (d >= 1 && done[d]) { streak++; d--; }
-  document.getElementById("streak").textContent = streak ? `🔥 ${streak}-day streak` : "";
-}
-
-function renderToday() {
-  const p = plan(selected);
-  const el = document.getElementById("today");
-  el.style.setProperty("--accent", p.accent);
-  const isToday = selected === todayNum;
-  const isDone = !!done[selected];
-  el.innerHTML = `
+/* ---------- Screens ---------- */
+function workoutCard() {
+  const p = plan(selected), on = trained(selected), isToday = iso(selected) === iso(today);
+  return `<section class="today" style="--accent:${p.accent}">
     <div class="eyebrow">${isToday ? "Today · " : ""}${fmt(selected)}</div>
-    <h2>${p.label}</h2>
-    <span class="tag">${p.tag}</span>
+    <h2>${p.label}</h2><span class="tag">${p.tag}</span>
     <ul>${p.items.map(i => `<li>${i}</li>`).join("")}</ul>
     <div class="note">${p.note}</div>
     ${p.alt ? `<div class="alt"><strong>🌧️ Bad weather? Do this instead:</strong><br>${p.alt}</div>` : ""}
-    <button class="check ${isDone ? "is-done" : ""}" id="checkBtn">${isDone ? "✓ Done. Tap to undo" : "Mark done"}</button>
+    <button class="check ${on ? "is-done" : ""}" data-act="train">${on ? "✓ Done. Tap to undo" : "Mark done"}</button>
     <div class="nav">
-      <button id="prev" ${selected <= 1 ? "disabled" : ""}>← Previous day</button>
-      <button id="next" ${selected >= 31 ? "disabled" : ""}>Next day →</button>
-    </div>`;
-  document.getElementById("checkBtn").onclick = () => { done[selected] = !done[selected]; save(); renderAll(); };
-  document.getElementById("prev").onclick = () => { selected--; renderAll(); };
-  document.getElementById("next").onclick = () => { selected++; renderAll(); };
+      <button data-act="day" data-id="-1" ${selected <= FIRST ? "disabled" : ""}>← Previous day</button>
+      <button data-act="day" data-id="1" ${selected >= LAST ? "disabled" : ""}>Next day →</button>
+    </div></section>`;
 }
-
-function renderGrid() {
-  const g = document.getElementById("grid");
-  const heads = ["S","M","T","W","T","F","S"].map(x => `<div class="dow">${x}</div>`).join("");
-  const offset = new Date(YEAR, MONTH, 1).getDay();
-  let cells = "";
-  for (let i = 0; i < offset; i++) cells += `<div class="cell blank"></div>`;
-  for (let d = 1; d <= 31; d++) {
-    const p = plan(d);
-    const cls = ["cell", done[d] ? "done" : "", d === todayNum ? "is-today" : "", d === selected ? "selected" : ""].join(" ");
-    cells += `<div class="${cls}" data-d="${d}">${d}<span class="dot" style="background:${p.accent}"></span></div>`;
+function reviewCard() {
+  const k = iso(weekStart(selected)), r = S.reviews[k] || {};
+  const q = [["said", "What did I say I'd do?"], ["did", "What did I actually do?"], ["change", "What changes next week?"]];
+  return `<div class="card"><p class="note" style="margin-top:0">Week of ${fmt(weekStart(selected), { month: "short", day: "numeric" })}</p>
+    ${q.map(([f, l]) => `<label class="f">${l}<textarea data-in="review" data-id="${k}" data-f="${f}">${esc(r[f])}</textarea></label>`).join("")}</div>`;
+}
+function screenToday() {
+  const k = iso(selected), rough = !!S.rough[k];
+  const n = HABITS.filter(h => habitOn(selected, h.id)).length + (trained(selected) ? 1 : 0), all = HABITS.length + 1;
+  const st = streak();
+  return head("Accountability", "2027", `${fmt(today)}`) +
+    `<div class="progress">${bar(n, all)}<div class="progress-row"><span>${n} / ${all} done ${iso(selected) === iso(today) ? "today" : "this day"}</span><span>${st ? `🔥 ${st}-day workout streak` : ""}</span></div></div>` +
+    workoutCard() +
+    `<div class="rough"><h3>Daily habits</h3><button class="pill" data-act="rough" aria-pressed="${rough}">Rough day</button></div>
+    ${rough ? `<p class="note" style="margin:0 0 10px">Minimums only. They count as a full win. For the workout, 10 minutes of any movement is enough.</p>` : ""}
+    <div class="rows">${HABITS.map(h => row("habit", h.id, habitOn(selected, h.id), h.name, rough ? h.min : h.full,
+      `${weekCount(selected, d => habitOn(d, h.id))}/${h.goal} wk`, h.accent)).join("")}</div>
+    <p class="note">Short on time? Network+ comes first. Try not to miss twice in a row.</p>` +
+    (selected.getDay() === 0 ? `<h3>Sunday check-in</h3>${reviewCard()}` : "");
+}
+function screenTrain() {
+  const first = new Date(YEAR, month, 1), len = new Date(YEAR, month + 1, 0).getDate();
+  let n = 0, cells = "";
+  for (let i = 0; i < first.getDay(); i++) cells += `<div class="cell blank"></div>`;
+  for (let d = 1; d <= len; d++) {
+    const date = new Date(YEAR, month, d), on = trained(date); if (on) n++;
+    cells += `<button class="cell ${on ? "done" : ""} ${iso(date) === iso(today) ? "is-today" : ""} ${iso(date) === iso(selected) ? "selected" : ""}" data-act="pick" data-id="${iso(date)}"
+      aria-label="${fmt(date)}, ${plan(date).label}${on ? ", done" : ""}">${d}<span class="dot" style="background:${plan(date).accent}"></span></button>`;
   }
-  g.innerHTML = heads + cells;
-  g.querySelectorAll(".cell[data-d]").forEach(c => c.onclick = () => {
-    selected = +c.dataset.d; renderAll(); window.scrollTo({ top: 0, behavior: "smooth" });
-  });
+  return head("Run · Bike · Kettlebells", month === 0 ? "January Challenge" : MONTHS[month] + " training", "Tap a day to open it.") +
+    `<div class="progress">${bar(n, len)}<div class="progress-row"><span>${n} / ${len} days done</span><span>${streak() ? `🔥 ${streak()}-day streak` : ""}</span></div></div>
+    <div class="nav" style="margin:0 0 8px"><button data-act="month" data-id="-1" ${month === 0 ? "disabled" : ""}>← ${MONTHS[month - 1] || "Previous"}</button>
+      <button data-act="month" data-id="1" ${month === 11 ? "disabled" : ""}>${MONTHS[month + 1] || "Next"} →</button></div>
+    <div class="grid">${["S","M","T","W","T","F","S"].map(x => `<div class="dow">${x}</div>`).join("")}${cells}</div>
+    <div class="legend"><span style="--c:var(--run)">Run</span><span style="--c:var(--bike)">Bike</span><span style="--c:var(--kb)">Kettlebells</span><span style="--c:var(--rest)">Rest</span></div>
+    ${month === 0 ? `<h3>How it builds</h3><div class="card"><table>
+      <tr><th>Week</th><th>Run</th><th>Bike (Wed/Sat)</th><th>KB</th></tr>
+      <tr><td>Jan 1–10</td><td>1 mi</td><td>15 / 20 min</td><td>2 rds</td></tr>
+      <tr><td>Jan 11–17</td><td>1.5 mi</td><td>20 / 25 min</td><td>3 rds</td></tr>
+      <tr><td>Jan 18–24</td><td>2 mi</td><td>25 / 30 min</td><td>3 rds</td></tr>
+      <tr><td>Jan 25–30</td><td>2.5 mi</td><td>30 / 40 min</td><td>4 rds</td></tr>
+      <tr><td>Jan 31</td><td colspan="3">🎉 3-mile finale</td></tr></table></div>`
+    : `<h3>The rhythm</h3><div class="card"><p>Same week as January, held steady: kettlebells Mon/Thu, runs Tue/Fri, rides Wed/Sat. Sunday is rest, or an easy optional third run.</p></div>`}
+    <h3>Ground rules</h3><div class="card">
+      <p>Walk breaks are always allowed on runs. Finish the distance, not the pace.</p>
+      <p>Bike rides count toward your Conqueror miles.</p>
+      <p>Keep breathing on every rep. Don't hold your breath.</p>
+      <p>Rain or wind on a run day? Use the indoor bike swap. It still counts as done.</p>
+      <p>Missed a day? Don't double up. Just do today's workout.</p></div>`;
+}
+function screenStudy() {
+  const n = TOPICS.reduce((c, t) => c + t.items.filter(i => S.topics[i[0]]).length, 0);
+  const left = daysBetween(today, parse(S.exam));
+  const last3 = S.scores.slice(-3), ready = last3.length === 3 && last3.every(s => s >= 85);
+  return head("N10-009", "Network+", "45 minutes, 5 days a week.") +
+    `<div class="progress">${bar(n, TOPIC_COUNT)}<div class="progress-row"><span>${n} / ${TOPIC_COUNT} topics done</span><span>${weekCount(today, d => habitOn(d, "net"))} / 5 sessions this week</span></div></div>
+    <section class="today" style="--accent:var(--net)">
+      <div class="eyebrow">${S.booked ? "Exam day" : "Target exam date"}</div>
+      <div class="big">${left > 0 ? `${left} day${left === 1 ? "" : "s"} to go` : left === 0 ? "Today's the day" : "Date has passed"}</div>
+      <label class="f">Exam date<input type="date" data-in="exam" value="${S.exam}"></label>
+      <button class="check ${S.booked ? "is-done" : ""}" data-act="booked">${S.booked ? "✓ Booked. Tap to undo" : "I booked it"}</button>
+    </section>` +
+    TOPICS.map(t => `<h3>${t.when} · ${t.name}</h3><div class="rows">${t.items.map(i => row("topic", i[0], S.topics[i[0]], i[1], "", i[0], "var(--net)")).join("")}</div>
+      <p class="note">${t.pct}% of the exam</p>`).join("") +
+    `<h3>Practice exams</h3><div class="card"><p>${ready ? "Three in a row at 85% or better. You're ready." : "Goal: 85% or better on three different exams in a row."}</p>
+      ${S.scores.length ? `<div class="scores">${S.scores.map((s, i) => `<button class="${s >= 85 ? "ok" : ""}" data-act="delscore" data-id="${i}" aria-label="Remove score ${s}%">${s}%</button>`).join("")}</div><p class="note">Tap a score to remove it.</p>` : ""}
+      <div class="inline"><label class="f">Score (%)<input id="score" type="number" inputmode="numeric" min="0" max="100"></label><button class="btn" data-act="score">Add score</button></div></div>`;
+}
+function screenBooks() {
+  const n = BOOKS.filter((b, i) => S.books[i]).length, cur = today.getFullYear() === YEAR ? today.getMonth() : -1;
+  return head("One book a month", "Reading", "Finish each one with a single thing you'll do differently.") +
+    `<div class="progress">${bar(n, 12)}<div class="progress-row"><span>${n} / 12 books finished</span><span>${cur >= 0 ? "Now: " + esc(BOOKS[cur][0]) : ""}</span></div></div>` +
+    PHASES.map((ph, p) => `<h3>${ph}</h3>` + BOOKS.slice(p * 3, p * 3 + 3).map((b, j) => { const i = p * 3 + j;
+      return `<div class="card book ${i === cur ? "now" : ""}">${row("book", i, S.books[i], esc(b[0]), `${MONTHS[i]} · ${esc(b[1])}`, "", "var(--read)")}
+        ${i === cur || S.books[i] || S.lessons[i] ? `<label class="f" style="margin-top:12px">One thing I'll do differently<textarea data-in="lesson" data-id="${i}">${esc(S.lessons[i])}</textarea></label>` : ""}</div>`; }).join("")).join("");
+}
+function screenPlan() {
+  const start = S.debts.reduce((a, d) => a + d.start, 0), nowT = S.debts.reduce((a, d) => a + d.now, 0);
+  return head("Theme: accountability", "The plan", "Follow through, realistically, without burning out.") +
+    GOALS.map(g => `<h3>${g.name}</h3><p class="note" style="margin:0 0 10px">${g.note}</p><div class="rows">${g.items.map(i => row("goal", i[0], S.goals[i[0]], i[1])).join("")}</div>`).join("") +
+    `<h3>Debt payoff</h3>
+    ${S.debts.length ? `<div class="card"><div class="big">${money(Math.max(0, start - nowT))} paid off</div><div style="margin-top:12px">${bar(start - nowT, start)}</div><div class="progress-row"><span>${money(nowT)} left</span><span>Started at ${money(start)}</span></div></div>` : ""}
+    ${S.debts.map((d, i) => `<div class="card"><div class="debt-head"><b>${esc(d.name)}</b><button class="btn quiet" data-act="deldebt" data-id="${i}">Remove</button></div>
+      ${bar(d.start - d.now, d.start)}<label class="f">Balance now ($)<input type="number" inputmode="decimal" min="0" step="any" data-in="debt" data-id="${i}" value="${d.now}"></label></div>`).join("")}
+    <div class="card"><label class="f">Debt name<input id="dname" type="text" maxlength="60" autocomplete="off"></label>
+      <div class="inline"><label class="f">Balance today ($)<input id="dbal" type="number" inputmode="decimal" min="0" step="any"></label><button class="btn" data-act="adddebt">Add debt</button></div>
+      <p class="note">Saved on this device only. Use a nickname and never an account number.</p></div>
+    <h3>Weekly check-in</h3>${reviewCard()}
+    <h3>Backup</h3><div class="card"><p class="note" style="margin-top:0">Everything you enter stays in this browser. Copy a backup once a month, or to move to a new phone.</p>
+      <div class="inline" style="align-items:stretch"><button class="btn" style="flex:1" data-act="copy">Copy backup</button><button class="btn" style="flex:1" data-act="restore">Restore</button></div>
+      <label class="f">Backup text<textarea id="backup" autocomplete="off" spellcheck="false"></textarea></label><p class="note" id="bmsg" role="status"></p></div>`;
 }
 
-function renderAll() { renderSub(); renderProgress(); renderToday(); renderGrid(); }
-renderAll();
+/* ---------- Tabs ---------- */
+const ICON = {
+  today: '<path d="M9 12l2 2 4-5"/><circle cx="12" cy="12" r="9"/>',
+  train: '<path d="M3 12h4l3 7 4-14 3 7h4"/>',
+  study: '<rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M6 16v-4h12v4"/>',
+  books: '<path d="M12 6c-2-2-5-2-9-2v14c4 0 7 0 9 2 2-2 5-2 9-2V4c-4 0-7 0-9 2zM12 6v14"/>',
+  plan: '<path d="M5 21V4h13l-3 4 3 4H5"/>'
+};
+const TABS = { today: "Today", train: "Train", study: "Network+", books: "Books", plan: "Plan" };
+const SCREENS = { today: screenToday, train: screenTrain, study: screenStudy, books: screenBooks, plan: screenPlan };
+const app = document.getElementById("app");
+function render(top) {
+  const a = document.activeElement, keep = a && a.dataset && a.dataset.act ? `[data-act="${a.dataset.act}"]${a.dataset.id !== undefined ? `[data-id="${a.dataset.id}"]` : ""}` : "";
+  app.innerHTML = SCREENS[tab]();
+  document.getElementById("tabs").innerHTML = Object.keys(TABS).map(t => `<button data-tab="${t}" ${t === tab ? 'aria-current="page"' : ""}><svg viewBox="0 0 24 24" aria-hidden="true">${ICON[t]}</svg>${TABS[t]}</button>`).join("");
+  if (top) window.scrollTo(0, 0);
+  else if (keep) { const b = app.querySelector(keep); if (b) b.focus({ preventScroll: true }); }
+}
+function go(t) { tab = t; if (t === "today") { selected = clamp(today); month = selected.getMonth(); } history.replaceState(null, "", "#" + t); render(true); }
+document.getElementById("tabs").onclick = e => { const b = e.target.closest("[data-tab]"); if (b) go(b.dataset.tab); };
+
+const flip = (o, k) => { o[k] = !o[k]; };
+const ACT = {
+  train() { toggleTrained(selected); },
+  day(id) { selected = clamp(add(selected, +id)); month = selected.getMonth(); },
+  rough() { flip(S.rough, iso(selected)); },
+  habit(id) { const k = iso(selected); S.habits[k] = S.habits[k] || {}; flip(S.habits[k], id); },
+  month(id) { month = Math.max(0, Math.min(11, month + +id)); },
+  pick(id) { selected = parse(id); tab = "today"; history.replaceState(null, "", "#today"); return "top"; },
+  topic(id) { flip(S.topics, id); }, goal(id) { flip(S.goals, id); }, book(id) { flip(S.books, id); },
+  booked() { S.booked = !S.booked; },
+  score() { const v = document.getElementById("score").value, n = Number(v); if (v === "" || !(n >= 0 && n <= 100)) return "stay"; S.scores.push(Math.round(n)); },
+  delscore(id) { S.scores.splice(+id, 1); },
+  adddebt() {
+    const name = document.getElementById("dname").value.trim(), v = document.getElementById("dbal").value, b = Number(v);
+    if (!name || v === "" || !(b > 0)) return "stay";
+    S.debts.push({ name, start: b, now: b });
+  },
+  deldebt(id) { if (!confirm(`Remove "${S.debts[id].name}"?`)) return "stay"; S.debts.splice(+id, 1); },
+  copy() {
+    const t = JSON.stringify({ app: KEY, jan, data: S }), box = document.getElementById("backup"), m = document.getElementById("bmsg");
+    box.value = t;
+    const no = () => { box.select(); m.textContent = "Select the text above and copy it."; };
+    if (navigator.clipboard) navigator.clipboard.writeText(t).then(() => { m.textContent = "Copied. Paste it into a private note."; }, no); else no();
+    return "stay";
+  },
+  restore() {
+    const m = document.getElementById("bmsg"); let b;
+    try { b = JSON.parse(document.getElementById("backup").value); } catch (e) {}
+    if (!b || b.app !== KEY || !b.data) { m.textContent = "Paste a backup into the box first, then tap Restore."; return "stay"; }
+    if (!confirm("Replace everything on this device with the backup?")) return "stay";
+    jan = b.jan && typeof b.jan === "object" ? b.jan : {}; S = shape(b.data);
+  }
+};
+app.onclick = e => {
+  const b = e.target.closest("[data-act]"); if (!b) return;
+  const r = ACT[b.dataset.act](b.dataset.id);
+  if (r === "stay") return;
+  save(); render(r === "top");
+};
+app.oninput = e => {
+  const t = e.target, id = t.dataset.id;
+  if (t.dataset.in === "review") { S.reviews[id] = S.reviews[id] || {}; S.reviews[id][t.dataset.f] = t.value; save(); }
+  if (t.dataset.in === "lesson") { S.lessons[id] = t.value; save(); }
+};
+app.onchange = e => {
+  const t = e.target;
+  if (t.dataset.in === "exam" && t.value) { S.exam = t.value; save(); render(); }
+  if (t.dataset.in === "debt") { const n = Number(t.value); if (t.value !== "" && n >= 0) { S.debts[t.dataset.id].now = n; save(); } render(); }
+};
+document.addEventListener("visibilitychange", () => { // new day while the app was in the background
+  if (!document.hidden && iso(midnight()) !== iso(today)) { today = midnight(); selected = clamp(today); month = selected.getMonth(); render(); }
+});
+render();
 </script>
 </body>
 </html>
