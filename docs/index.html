@@ -39,6 +39,9 @@
   .today ul { padding-left: 20px; margin: 14px 0 0; }
   .today li { margin: 4px 0; }
   .note { color: var(--muted); font-size: 14px; margin-top: 12px; }
+  .alt { margin-top: 14px; padding: 12px 14px; border-radius: 12px; background: var(--surface-2);
+         border-left: 3px solid var(--bike); font-size: 14px; color: var(--text); }
+  .alt strong { color: var(--bike); }
   button.check {
     width: 100%; margin-top: 18px; padding: 14px; font-size: 17px; font-weight: 700; border: 0;
     border-radius: 12px; background: var(--accent); color: #0f1115; cursor: pointer;
@@ -114,6 +117,7 @@
     <p>Walk breaks are always allowed on runs. Finish the distance, not the pace.</p>
     <p>Bike rides count toward your Conqueror miles.</p>
     <p>Keep breathing on every rep. Don't hold your breath.</p>
+    <p>Rain or wind on a run day? Use the indoor bike swap. It still counts as done.</p>
     <p>Missed a day? Don't double up. Just do today's workout.</p>
   </div>
 
@@ -136,11 +140,13 @@ const RUN   = [1, 1.5, 2, 2.5];
 const BIKE  = [15, 20, 25, 30];
 const LBIKE = [20, 25, 30, 40];
 const ROUNDS = [2, 3, 3, 4];
+const ALT_BIKE = [15, 20, 25, 30]; // rainy-day swap for run days
 
 function plan(d) {
   if (d === 31) return { type: "final", label: "3-Mile Finale", tag: "Run", accent: "var(--final)",
     items: ["5 min easy walk to warm up", "3 miles. Walk breaks are fine", "5 min walk + stretch"],
-    note: "You made it. Finish strong 🎉" };
+    note: "You made it. Finish strong 🎉",
+    alt: "40 min bike ride + 2 rounds of kettlebells" };
   const dow = new Date(YEAR, MONTH, d).getDay(); // 0 Sun
   const w = weekFor(d);
   switch (dow) {
@@ -148,7 +154,8 @@ function plan(d) {
       items: KB_ROUND, note: `Do all 5 moves, rest 60–90 sec, repeat for ${ROUNDS[w]} rounds. Warm up with 2 min of marching or easy squats.` };
     case 2: case 5: return { type: "run", label: `Run ${RUN[w]} mile${RUN[w] === 1 ? "" : "s"}`, tag: "Run", accent: "var(--run)",
       items: ["5 min brisk walk warm-up", `${RUN[w]} mile${RUN[w] === 1 ? "" : "s"} run/walk at an easy pace`, "5 min walk cool-down"],
-      note: "Easy means you could still talk in short sentences." };
+      note: "Easy means you could still talk in short sentences.",
+      alt: `${ALT_BIKE[w]} min bike ride at a steady effort` };
     case 3: return { type: "bike", label: `Bike ${BIKE[w]} min`, tag: "Bike", accent: "var(--bike)",
       items: ["3 min easy spin", `${BIKE[w]} min steady ride`, "2 min easy spin"], note: "Steady effort. Count it toward Conqueror." };
     case 6: return { type: "bike", label: `Long ride ${LBIKE[w]} min`, tag: "Bike", accent: "var(--bike)",
@@ -207,6 +214,7 @@ function renderToday() {
     <span class="tag">${p.tag}</span>
     <ul>${p.items.map(i => `<li>${i}</li>`).join("")}</ul>
     <div class="note">${p.note}</div>
+    ${p.alt ? `<div class="alt"><strong>🌧️ Bad weather? Do this instead:</strong><br>${p.alt}</div>` : ""}
     <button class="check ${isDone ? "is-done" : ""}" id="checkBtn">${isDone ? "✓ Done. Tap to undo" : "Mark done"}</button>
     <div class="nav">
       <button id="prev" ${selected <= 1 ? "disabled" : ""}>← Previous day</button>
