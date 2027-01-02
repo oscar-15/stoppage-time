@@ -1,6 +1,6 @@
 # 2027
 
-A daily tracker for training, Network+ study, reading, drums and ASL.
+A daily tracker for training, Network+ study, reading and drums.
 Open the site, do today's workout and habits, and tap them done.
 
 What you enter is saved only in your browser, never in this repo. Use **Plan → Backup** to copy it or move it to another phone.

@@ -17,7 +17,7 @@
     --bg: #0f1115; --surface: #181b22; --surface-2: #20242d;
     --line: rgba(255,255,255,0.08); --text: #f2f3f5; --muted: #9aa1ad; --faint: #7b8290;
     --run: #ff8a3d; --bike: #4cc9f0; --kb: #c77dff; --rest: #7a8494; --final: #ffd166;
-    --net: #7aa7ff; --read: #ffd166; --drums: #ff7b93; --asl: #58d6c0;
+    --net: #7aa7ff; --read: #ffd166; --drums: #ff7b93;
     --done: #5fd99a;
   }
   * { box-sizing: border-box; }
@@ -188,8 +188,7 @@ function plan(date) {
 const HABITS = [
   { id: "net",   name: "Network+",  full: "45 min of study",          min: "10 min: one video or 5 subnetting problems", goal: 5, accent: "var(--net)" },
   { id: "read",  name: "Read",      full: "10 pages",                 min: "2 pages",            goal: 6, accent: "var(--read)" },
-  { id: "drums", name: "Drums",     full: "10–15 min on the pad",     min: "5 min on the pad",   goal: 4, accent: "var(--drums)" },
-  { id: "asl",   name: "ASL",       full: "10–15 min of practice",    min: "5 min: review signs you know", goal: 4, accent: "var(--asl)" }
+  { id: "drums", name: "Drums",     full: "10–15 min on the pad",     min: "5 min on the pad",   goal: 4, accent: "var(--drums)" }
 ];
 const BOOKS = [
   ["Discipline Equals Freedom", "Jocko Willink"],
@@ -226,7 +225,7 @@ const GOALS = [
     ["g-jan","Finish the January Challenge"],["g-conq","Conqueror Cursed Vessel by Jan 18"],["g-debtlist","List every debt and pick a payoff order"],["g-rhythm","Keep the weekly rhythm through February and March"]] },
   { name: "Growth · Mar 20 – Dec 31", note: "The real kickoff starts on the spring equinox.", items: [
     ["g-net","Pass Network+"],["g-next","Pick the next cert"],["g-5k","Race a 5K"],["g-10k","Race a 10K"],["g-half","Half marathon to close the year"],
-    ["g-song","Play a full song on drums"],["g-asl","Hold a basic conversation in ASL"],["g-107","Pass the Part 107 drone test (after Network+)"],["g-drone","First paid drone job"]] }
+    ["g-song","Play a full song on drums"],["g-107","Pass the Part 107 drone test (after Network+)"],["g-drone","First paid drone job"]] }
 ];
 
 /* ---------- Storage (this device only) ---------- */
